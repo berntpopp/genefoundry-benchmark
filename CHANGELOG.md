@@ -1,6 +1,21 @@
 # Changelog
 
-## [0.1.3] - 2026-12-28
+## [0.1.3] - 2027-01-01
+
+First public release. The same version was tagged in the private repository on 2026-12-28; see
+[data availability](docs/data-availability.md) for the differences.
+
+### Added
+
+- `benchmark.toml` defines question sets, models, tool servers and result files.
+- `scripts/benchmark.py` builds `README.md` and its figures from it, and prints or starts runs.
+- Results workflow: rebuilds the README on `main` and publishes a release for each `v*` tag.
+- MIT licence, citation file, rules for agents, data availability page with SHA-256 of withheld files.
+
+### Changed
+
+- Upgrade cryptography to 51.0.1, `astral-sh/setup-uv` to v10.4.2 and `github/codeql-action` to v4.39.7.
+- Dependabot updates both CodeQL actions in one pull request.
 
 ### Security & Maintenance
 
