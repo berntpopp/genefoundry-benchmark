@@ -55,4 +55,7 @@ jobs:
         run: |
           uv run python scripts/benchmark.py report --check
           test "$GITHUB_REF_NAME" = "v$(uv version --short)"
-          gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes benchmark.toml docs/figures/*.svg
+          awk -v v="[${GITHUB_REF_NAME#v}]" '/^## /{on=($2==v); next} on' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          test -s "$RUNNER_TEMP/notes.md"
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "GeneFoundry Benchmark $GITHUB_REF_NAME" \
+            --notes-file "$RUNNER_TEMP/notes.md" benchmark.toml docs/figures/*.svg

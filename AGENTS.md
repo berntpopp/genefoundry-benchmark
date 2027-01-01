@@ -46,7 +46,8 @@ Do not weaken `.gitignore` or `tests/test_public_tree.py`, and do not use `git a
   Show results where another server is level or ahead just as plainly.
 - Preview with `uv run python scripts/benchmark.py report`. On `main` the Results workflow rebuilds and
   commits the files, so run `git pull` after a push.
-- Release: raise the version in `pyproject.toml` and `CITATION.cff`, then tag `v<version>`. Ask the owner
+- Release: raise the version in `pyproject.toml` and `CITATION.cff`, add a `CHANGELOG.md` section (it
+  becomes the release notes), then tag `v<version>`. Ask the owner
   first. Workflows never call a model, load a secret or start an evaluation.
 
 ## Before a commit
