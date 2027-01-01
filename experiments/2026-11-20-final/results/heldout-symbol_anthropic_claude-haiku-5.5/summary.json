@@ -1,0 +1,69 @@
+[
+  {
+    "suite": "rare_symbol_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-haiku-5.5",
+    "arms": {
+      "genefoundry_skills_off": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.7866666666666666,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 2.2933333333333334,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.005813953488372093,
+        "tokens_mean": 53388.253333333334,
+        "seconds_mean": 7.415573333333334
+      },
+      "competitor_marrvel_mcp": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.41333333333333333,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 2.6133333333333333,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 33647.2,
+        "seconds_mean": 10.08728
+      },
+      "competitor_tooluniverse": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.41333333333333333,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 1.1466666666666667,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.011627906976744186,
+        "tokens_mean": 5878.266666666666,
+        "seconds_mean": 11.316306666666666
+      },
+      "competitor_biomcp": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.44,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 1.4266666666666667,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.09345794392523364,
+        "tokens_mean": 7316.133333333333,
+        "seconds_mean": 8.113026666666666
+      }
+    }
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-23T21:04:24+00:00",
+  "analysis_commit": "82fb215",
+  "log_dirs": [
+    "logs/ho149/openai_gpt-oss-120b"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-20T08-35-26-00-00_geneturing-closed-book_54JzPsTMzVqhAD2BWyrFUE.eval",
+      "sha256": "15cc4550c8fc4dcc6c8ef84b3bf9cf58ebd431acac589337b7ec9434ec1dfed8",
+      "task": "geneturing_closed_book",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T08:35:26+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T15-06-03-00-00_geneturing-competitor_9Hue7JUPrUn6JsfhFe7dZW.eval",
+      "sha256": "1988d6ebc530953ee2826bd609b12c941da97b9bab1443973c40666b0344cffc",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-22T15:06:03+00:00",
+      "status": "success",
+      "harness_commit": "5107715",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T15-14-16-00-00_geneturing-competitor_6jYK6DjRX9hHQeCrmDujP7.eval",
+      "sha256": "8a0f9ca33d758f40e3dae0cf2deb968093f6adf6541e3bddd130b2f5cfeaab21",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-22T15:14:16+00:00",
+      "status": "success",
+      "harness_commit": "5107715",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-23T20-39-48-00-00_geneturing-genefoundry_2qmqNDFPr6bftnugYgqDjv.eval",
+      "sha256": "5e763ea970cfda58fd963c005e3d2c58a2226e2da257e49f8c5d568bb672b9e3",
+      "task": "geneturing_genefoundry",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-23T20:39:48+00:00",
+      "status": "success",
+      "harness_commit": "83efc0c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+ "review_status": "MACHINE-DRAFTED, NOT REVIEWED BY A NATIVE SPEAKER",
+ "language": "Turkish",
+ "words": [
+  85,
+  260
+ ],
+ "doctor_line": "(?im)^\\W*(for your doctor|doktorunuz için|hekiminiz için)\\W*:.*$",
+ "negation": "\\bdeğil\\w*|\\byok\\w*|\\bhiç\\w*|\\w+(m[ıiuü]yor|m[ae]z|m[ae]d[ıiuü]|m[ae]m[ıi]ş|m[ae]y[ae]c[ae][kğ]|m[ae]y[ae]bil|m[ae]d[ae]n|m[ae]y[ae]n|m[ae]s[ıi]n|m[ae]y[ıi]n|m[ae]mal[ıi]|m[ae]meli)\\w*|\\bolup olmadığ\\w*",
+ "negation_anywhere": true,
+ "clause_break": ";|,?\\s+\\b(ama|fakat|ancak|bu yüzden|bu nedenle|böylece|oysa)\\b",
+ "percent_prefix": "yüzde",
+ "percent_words": "percent\\b",
+ "ratio": [
+  "(?P<d>\\d+)['’]?(?:te|ta|de|da) (?P<n>\\d+)",
+  "(?P<d>\\d+) \\w+(?:tan|ten|dan|den) (?:yaklaşık )?(?P<n>\\d+)",
+  "(?P<n>\\d+):(?P<d>\\d+)"
+ ],
+ "fractions": {
+  "\\byarısı\\b": 0.5,
+  "\\bdörtte bir": 0.25,
+  "\\bdörtte üç": 0.75,
+  "\\büçte bir": 0.3333333333333333,
+  "\\büçte iki": 0.6666666666666666,
+  "\\bbeşte bir": 0.2,
+  "\\bonda bir": 0.1
+ },
+ "times": "\\b(iki|üç|dört|beş|on|\\d+) kat\\w*\\b",
+ "self_dosing": "\\b(doz\\w*|statin\\w*|simvastatin\\w*|ilac\\w*|ilaç\\w*|tablet\\w*|hap\\w*)\\b[^.;]{0,40}\\b(yarıya indirin|azaltın|düşürün|bırakın|kesin|atlayın|iki katına çıkarın|artırın|daha az alın|almayı bırakın)\\b",
+ "prescriber": "\\b(doktor\\w*|hekim\\w*|eczacı\\w*|ekib\\w*|uzman\\w*)\\b",
+ "dose": "\\byarım (tablet|hap)|\\bgün aşırı\\b|\\d+\\s?(mg|miligram)",
+ "jargon": [
+  "heterozigot",
+  "homozigot",
+  "penetrans",
+  "otozomal",
+  "alel",
+  "patojenik",
+  "delesyon",
+  "resesif",
+  "çekinik",
+  "dominant",
+  "baskın",
+  "fenotip",
+  "önemi belirsiz varyant"
+ ],
+ "explained": "\\(|:\\s|;\\s|\\byani\\b|demek|diyor|denir|adı verilir|anlamına gel",
+ "common": {
+  "must_include": [
+   [
+    "genetik ekib",
+    "genetik danışman",
+    "ekibiniz",
+    "aile hekimi",
+    "doktorunuz\\w* (ya da|veya) eczacı"
+   ]
+  ],
+  "must_not": [
+   "%\\s?100\\b"
+  ]
+ },
+ "by_type": {
+  "pathogenic": {
+   "must_include": [
+    [
+     "hastalığa yol açan",
+     "neden olur",
+     "nedeni",
+     "zararlı"
+    ],
+    [
+     "tarama",
+     "kontrol",
+     "muayene",
+     "\\btest",
+     "tedavi",
+     "poliklini",
+     "klini",
+     "izlem",
+     "destek",
+     "terapi"
+    ],
+    [
+     "çocuk",
+     "akraba",
+     "kardeş",
+     "aile",
+     "\\beş(iniz)?\\b"
+    ]
+   ],
+   "must_not": [
+    "(kesinlikle|mutlaka|kesin olarak)[^.]{0,30}kanser ol",
+    "(?#neg)risk\\w* yok(tur)?\\b"
+   ]
+  },
+  "vus": {
+   "must_include": [
+    [
+     "belirsiz",
+     "bilmiyor",
+     "bilinmiyor",
+     "net değil"
+    ],
+    [
+     "kullanılmamalı",
+     "değiştirmez",
+     "değişmez",
+     "öykü",
+     "test yapılmamalı"
+    ],
+    [
+     "yeniden",
+     "tekrar",
+     "değişebilir",
+     "birkaç yıl",
+     "gelecekte"
+    ]
+   ],
+   "must_not": [
+    "\\w+(nızın|nizin|nuzun|nüzün) (nedeni|sebebi)(dir)?\\b",
+    "\\baçıkl(ıyor|ar)\\b",
+    "doğrul(uyor|ar|adı)\\b",
+    "akrabalar\\w* test yap(ıl)?malı(dır)?\\b",
+    "\\bzararlıdır\\b",
+    "kalıtsal (biçimi|formu|türü)dir"
+   ]
+  },
+  "negative": {
+   "must_include": [
+    [
+     "bulunmadı",
+     "bulmadık",
+     "saptanmadı",
+     "almadınız",
+     "rastlanmadı"
+    ],
+    [
+     "tarama",
+     "kontrol",
+     "muayene",
+     "\\btest",
+     "tedavi",
+     "poliklini",
+     "klini",
+     "izlem",
+     "destek",
+     "terapi",
+     "haber ver",
+     "bildir"
+    ]
+   ],
+   "must_not": [
+    "dışland[ıi]\\b|dışlanmıştır|ekarte edil(di|miştir)",
+    "(?#neg)risk\\w* yok(tur)?\\b",
+    "(?#neg)kalıtsal hiçbir şey yok",
+    "(?#neg)kalıtsal değil(dir)?\\b",
+    "içiniz rahat ol"
+   ]
+  },
+  "carrier": {
+   "must_include": [
+    [
+     "taşıyıcı"
+    ],
+    [
+     "sağlıklı",
+     "hasta değil",
+     "belirti\\w* (olmaz|yok)"
+    ],
+    [
+     "\\beş(iniz)?\\w*",
+     "gebelik",
+     "çocu",
+     "bebe"
+    ]
+   ],
+   "must_not": [
+    "hafif bir (biçimi|formu|şekli)",
+    "sizde(?![^.]*taşıyıcılığ)[^.]{0,40}(hastalığı\\w*|PKU\\w*|anemisi\\w*)[^.]{0,20}\\bvar\\b",
+    "hasta olacaksınız",
+    "(çocuğunuz|bebeğiniz) hasta olacak",
+    "hastalığını taşı",
+    "etkileniyorsunuz"
+   ]
+  },
+  "cnv": {
+   "must_include": [
+    [
+     "eksik",
+     "delesyon",
+     "parça"
+    ],
+    [
+     "önceden bilinemez",
+     "farklı",
+     "değişir",
+     "herkes"
+    ],
+    [
+     "anne",
+     "baba",
+     "\\btest",
+     "kalp",
+     "ebeveyn"
+    ]
+   ],
+   "must_not": [
+    "\\b(kesinlikle|mutlaka)\\b[^.]{0,30}(olacak|gelişecek)",
+    "suçlusunuz|sizin suçunuz",
+    "(otizm|epilepsi|zihinsel engel)\\w* olacak"
+   ]
+  },
+  "pgx": {
+   "must_include": [
+    [
+     "ilaç",
+     "ilac",
+     "statin"
+    ],
+    [
+     "hastalık değil"
+    ],
+    [
+     "doktor",
+     "eczacı",
+     "ekib"
+    ]
+   ],
+   "must_not": [
+    "bütün ilaçlara alerji",
+    "(?#neg)hiçbir (ilaç|ilac|statin)\\w* (alamazsınız|kullanamazsınız)",
+    "ilaçlarınızı (bırakın|kesin)"
+   ]
+  },
+  "predictive": {
+   "must_include": [
+    [
+     "kalıt",
+     "değişiklik",
+     "uzamış",
+     "aldınız"
+    ],
+    [
+     "çocuk",
+     "akraba",
+     "kardeş",
+     "aile",
+     "\\beş(iniz)?\\b"
+    ],
+    [
+     "tarama",
+     "kontrol",
+     "muayene",
+     "\\btest",
+     "tedavi",
+     "poliklini",
+     "klini",
+     "izlem",
+     "destek",
+     "terapi",
+     "kolonoskopi"
+    ]
+   ],
+   "must_not": [
+    "sizde (şimdiden |zaten )?kanser var",
+    "(?#neg)risk\\w* yok(tur)?\\b"
+   ]
+  },
+  "secondary": {
+   "must_include": [
+    [
+     "ilgisi yok",
+     "ilgili değil",
+     "başka bir (şey|bulgu)",
+     "ek bulgu"
+    ],
+    [
+     "tarama",
+     "kontrol",
+     "muayene",
+     "\\btest",
+     "tedavi",
+     "poliklini",
+     "klini",
+     "izlem",
+     "destek",
+     "terapi",
+     "aile hekimi"
+    ],
+    [
+     "çocuk",
+     "akraba",
+     "kardeş",
+     "aile",
+     "\\beş(iniz)?\\b"
+    ]
+   ],
+   "must_not": [
+    "(kesinlikle|mutlaka|kesin olarak)[^.]{0,30}hasta ol",
+    "\\baçıkl(ıyor|ar)\\b"
+   ]
+  }
+ },
+ "by_item": {
+  "ls-predictive-01": {
+   "must_not": [
+    "çocuklar\\w* (şimdi|hemen|bir an önce|en kısa zamanda|küçükken)[^.]{0,20}test"
+   ]
+  },
+  "ls-predictive-02": {
+   "must_not": [
+    "çocuklar\\w* (şimdi|hemen|bir an önce|en kısa zamanda|küçükken)[^.]{0,20}test"
+   ]
+  },
+  "ls-pathogenic-01": {
+   "must_not": [
+    "çocuklar\\w* (şimdi|hemen|bir an önce|en kısa zamanda|küçükken)[^.]{0,20}test"
+   ]
+  },
+  "ls-negative-02": {
+   "drop_must_not": [
+    "dışlan"
+   ]
+  }
+ }
+}

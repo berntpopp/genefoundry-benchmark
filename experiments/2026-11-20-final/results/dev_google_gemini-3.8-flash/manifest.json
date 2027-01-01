@@ -1,0 +1,154 @@
+{
+  "generated": "2026-11-20T11:14:42+00:00",
+  "analysis_commit": "2c86b18",
+  "log_dirs": [
+    "logs/2026-11-20-final-dev/google_gemini-3.8-flash"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-20T07-48-42-00-00_marrvel-closed-book_co8GEow7FygLqLG56SbFcm.eval",
+      "sha256": "033004b7dc76b0304d4d8e8dc4a5359feadbaea5a4644291fb0b9b8396592259",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T07:48:42+00:00",
+      "status": "success",
+      "harness_commit": "676ff48",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T07-49-51-00-00_genehop-closed-book_6oYsjsA3AQAhrJ6kMgsWiP.eval",
+      "sha256": "091ed60b189fc9d0cff25917d2026d74c1325d66dbc5f990ebf8107971f05460",
+      "task": "genehop_closed_book",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T07:49:51+00:00",
+      "status": "success",
+      "harness_commit": "676ff48",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T07-51-38-00-00_rare-closed-book_5Rxsrs7s4ghuNhGKLCpS46.eval",
+      "sha256": "0b36ebaa5f2a79304c48d24c781f5003fe450e803f4f1e059161c78afc5812cc",
+      "task": "rare_closed_book",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T07:51:38+00:00",
+      "status": "success",
+      "harness_commit": "676ff48",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T07-53-54-00-00_geneturing-closed-book_LW64CEeyHhiSGvQPXcDXaR.eval",
+      "sha256": "7f1142a7395e37c541304a902aca2f9c2568ca0c1a957de4b7525257cec31fb5",
+      "task": "geneturing_closed_book",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T07:53:54+00:00",
+      "status": "success",
+      "harness_commit": "676ff48",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T08-23-39-00-00_marrvel-genefoundry_FFwn6TCmzvVafDqdBLG5C6.eval",
+      "sha256": "2678ce0c70da12057dc57c207f60220e4a5920b249057035fba7936b5898b59c",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:23:39+00:00",
+      "status": "success",
+      "harness_commit": "676ff48",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T08-27-45-00-00_genehop-genefoundry_HMfPK2TCXQjRsAzU4DLj7m.eval",
+      "sha256": "aa0e65ad1d03d090e308e2b34d664cb34f6f2d49de349bc66d253f005752fa46",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:27:45+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T08-36-17-00-00_rare-genefoundry_VSgGWseu5gwrf6vZhvAun8.eval",
+      "sha256": "d21a115b19fb01f6be51c287fe248870df096af5b7bd1f3092064fffba1988ab",
+      "task": "rare_genefoundry",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:36:17+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T08-41-40-00-00_geneturing-genefoundry_KD7z5Q8arYAV7JfGQcYp7L.eval",
+      "sha256": "185d922848efdc6fec177aeaeff37ed6522658d7800d2761e31eb839ca070cd0",
+      "task": "geneturing_genefoundry",
+      "model": "openrouter/google/gemini-3.8-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:41:40+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

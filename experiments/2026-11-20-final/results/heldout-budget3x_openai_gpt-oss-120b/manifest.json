@@ -1,0 +1,67 @@
+{
+  "generated": "2026-11-26T00:51:47+00:00",
+  "analysis_commit": "9d13bea",
+  "log_dirs": [
+    "logs/2026-11-20-final-heldout-budget3x/openai_gpt-oss-120b"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-25T23-57-52-00-00_rare-competitor_PaUNyatc38aCubwAbC4jb7.eval",
+      "sha256": "9a5bf09c7887a40ce0fed36026411d4a2fce910c70483232bb3d56eaac75116a",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-25T23:57:52+00:00",
+      "status": "success",
+      "harness_commit": "0c026d5",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-26T00-26-02-00-00_rare-competitor_JWkBarhbkvzT9UqppNESYj.eval",
+      "sha256": "8973e542fff0463ac9b3db0e4f5a7621604dcf4793ef9f45021c7ab33143c36d",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-26T00:26:02+00:00",
+      "status": "success",
+      "harness_commit": "9d13bea",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-26T00-43-49-00-00_rare-genefoundry_9ounEQ26DnDVPaEebULHjY.eval",
+      "sha256": "45c688603f05cfa5b3d3bec477e21e61b2a6fcfe34f35fff40438f2907fb143c",
+      "task": "rare_genefoundry",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "genefoundry_skills_off",
+      "created": "2026-11-26T00:43:49+00:00",
+      "status": "success",
+      "harness_commit": "9d13bea",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

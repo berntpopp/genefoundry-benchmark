@@ -1,0 +1,156 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-6-luna",
+    "arms": {
+      "genefoundry_pins_default_schema_standard": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.7962962962962963,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.07407407407407407,
+        "blank_rate": 0.07407407407407407,
+        "tool_calls_mean": 7.777777777777778,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.047619047619047616,
+        "tokens_mean": 80057.48148148147,
+        "seconds_mean": 19.930851851851852
+      },
+      "genefoundry_pins_default_schema_slim": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.7962962962962963,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 6.111111111111111,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.07878787878787878,
+        "tokens_mean": 43752.37037037037,
+        "seconds_mean": 23.93025925925926
+      },
+      "genefoundry_pins_minimal_schema_standard": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8148148148148148,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.037037037037037035,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 7.37037037037037,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.06030150753768844,
+        "tokens_mean": 44631.59259259259,
+        "seconds_mean": 20.01525925925926
+      },
+      "genefoundry_pins_minimal_schema_slim": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8148148148148148,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.037037037037037035,
+        "blank_rate": 0.037037037037037035,
+        "tool_calls_mean": 9.37037037037037,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.07905138339920949,
+        "tokens_mean": 48301.81481481482,
+        "seconds_mean": 27.053148148148146
+      },
+      "genefoundry_pins_none_schema_standard": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8148148148148148,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.07407407407407407,
+        "blank_rate": 0.07407407407407407,
+        "tool_calls_mean": 8.962962962962964,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.08264462809917356,
+        "tokens_mean": 53556.77777777778,
+        "seconds_mean": 29.106037037037037
+      }
+    }
+  },
+  {
+    "suite": "marrvel_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-6-luna",
+    "arms": {
+      "genefoundry_pins_default_schema_standard": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9523809523809523,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 3.4285714285714284,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.09722222222222222,
+        "tokens_mean": 64785.857142857145,
+        "seconds_mean": 14.029047619047619
+      },
+      "genefoundry_pins_default_schema_slim": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9523809523809523,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 3.0952380952380953,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.06153846153846154,
+        "tokens_mean": 36452.42857142857,
+        "seconds_mean": 12.414
+      },
+      "genefoundry_pins_minimal_schema_standard": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9523809523809523,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 3.4761904761904763,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0547945205479452,
+        "tokens_mean": 24223.285714285714,
+        "seconds_mean": 11.693666666666667
+      },
+      "genefoundry_pins_minimal_schema_slim": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9523809523809523,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 3.6666666666666665,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.06493506493506493,
+        "tokens_mean": 20867.333333333332,
+        "seconds_mean": 13.441
+      },
+      "genefoundry_pins_none_schema_standard": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9523809523809523,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 3.619047619047619,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.05263157894736842,
+        "tokens_mean": 17937.904761904763,
+        "seconds_mean": 14.642857142857142
+      }
+    }
+  }
+]

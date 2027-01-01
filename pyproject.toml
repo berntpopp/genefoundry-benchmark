@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gfbench"
+version = "0.1.3"
+description = "Benchmark of language models with and without GeneFoundry"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=50,<51",
+    "httpx>=0.28,<1",
+    "inspect-ai==0.3.298",
+    "mcp==2.4.1",
+    "openai>=1.0,<4",
+]
+
+[dependency-groups]
+dev = [
+    "mypy",
+    "pyyaml>=6,<7",
+    "pytest",
+    "ruff",
+    "jinja2>=3.1,<4",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gfbench"]
+
+[tool.ruff]
+# one-off experiment scripts are kept as run, next to their results
+extend-exclude = ["experiments"]
+exclude = ["docs"]
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+disallow_untyped_defs = true

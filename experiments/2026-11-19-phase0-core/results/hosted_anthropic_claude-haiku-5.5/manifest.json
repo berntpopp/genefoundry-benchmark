@@ -1,0 +1,153 @@
+{
+  "generated": "2026-11-19T10:31:18+00:00",
+  "analysis_commit": "bf445ef",
+  "log_dirs": [
+    "logs/2026-11-19-phase0-hosted/anthropic_claude-haiku-5.5"
+  ],
+  "logs": [
+    {
+      "log": "2026-11-19T01-40-37-00-00_marrvel-genefoundry_YW9gBhzEMECDzQ9wVg2i7y.eval",
+      "sha256": "ccad80dfea498d683ded5c3519d00a481f244848f113f4e0dd144987c0c06714",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T01:40:37+00:00",
+      "status": "success",
+      "harness_commit": "9f91cca",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T02-13-58-00-00_genehop-genefoundry_PN92LWM5mxjgDpyiat7NV2.eval",
+      "sha256": "abc2821cceed4f481521f9b63e114d87611824f524132ae6cb63dfd265446eca",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T02:13:58+00:00",
+      "status": "success",
+      "harness_commit": "9f91cca",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T05-37-19-00-00_marrvel-closed-book_5dXST8LAQ7GPCwjhAnErJQ.eval",
+      "sha256": "1f0b8b059947dd04fd9d14fff4a3fd8ea9d27aad0a657ea65160441ff5da9318",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T05:37:19+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T05-42-06-00-00_genehop-closed-book_Tup8xxhSjNroTVwWrb5JRz.eval",
+      "sha256": "ef09b37360d083b9897c572ff2831961abc573457abd97197ddee8a2f5221576",
+      "task": "genehop_closed_book",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T05:42:06+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T07-11-52-00-00_marrvel-web-search_FYCEBSC9C3CvPxY7FqDhrx.eval",
+      "sha256": "aa0db72192091c3387b8950920f8ce4b6559c40c4d7220aa17cedfc0fedad6e5",
+      "task": "marrvel_web_search",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "web_search",
+      "created": "2026-11-19T07:11:52+00:00",
+      "status": "success",
+      "harness_commit": "77b3e85",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T07-15-53-00-00_genehop-web-search_izw8XuLR9XW2N3SKxu4mvA.eval",
+      "sha256": "8ff101b47c7060c29e546106bf365b6da3fac76feffd4d3f0911c391759c5859",
+      "task": "genehop_web_search",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "web_search",
+      "created": "2026-11-19T07:15:53+00:00",
+      "status": "success",
+      "harness_commit": "77b3e85",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T10-19-22-00-00_marrvel-web-search-blocked_oUZx2H2fVEsR6P3BoCmqh4.eval",
+      "sha256": "c9060af12919b0013180736f393bd761932ec2a931c8f38091dc1b0c569c5ccb",
+      "task": "marrvel_web_search_blocked",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "web_search_blocked",
+      "created": "2026-11-19T10:19:22+00:00",
+      "status": "success",
+      "harness_commit": "bf445ef",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T10-23-23-00-00_genehop-web-search-blocked_nvvBu8jE5tdtiLwzUn8GWS.eval",
+      "sha256": "4f4693b31619cf7243e8008a8213051b2aa95dcfcc415fe0054a87318e154674",
+      "task": "genehop_web_search_blocked",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "web_search_blocked",
+      "created": "2026-11-19T10:23:23+00:00",
+      "status": "success",
+      "harness_commit": "bf445ef",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

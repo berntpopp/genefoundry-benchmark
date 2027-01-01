@@ -1,0 +1,3223 @@
+# Numbers for the manuscript, curated from this experiment (2026-11-20 final panel and the
+# rounds that followed). Read by the manuscript build; the
+# manuscript prints no number that is not here.
+#
+# - Entries with `summary` are copied from the analysis tool's summary.json and are checked
+#   against it by tests/test_manuscript_results.py. All other entries are transcribed from
+#   the result card (README.md) or docs/LOGBOOK.md; `source` names the place.
+# - Value names: n / *_n counts, *_pct percentages, diff* paired differences with *_lo and
+#   *_hi 95% bootstrap bounds, *_k thousands of tokens, *_calls tool calls per case,
+#   *_usd US dollars; everything else is an accuracy or mean score between 0 and 1.
+# - split: dev = development items, heldout = held-out items (run once, totals only).
+# - Not included: the ClinGen gene-disease validity figure of the conference abstract
+#   (44 of 55 genes); it comes from a separate curation project, not from this repository.
+schema: 1
+tool_servers:
+  marrvel_mcp: "MARRVEL-MCP (commit 81a3eba)"
+  tooluniverse: "ToolUniverse 1.5.10, compact mode"
+  biomcp: "BioMCP 0.9.3 (biomcp-cli), keyless, default sources"
+entries:
+# ---- analysis-backed entries (gfbench.analysis summary.json) ----
+- id: dev.haiku55.genehop
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-haiku-5.5
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.4136
+    gf: 0.8457
+    marrvel_mcp: 0.6728
+    tooluniverse: 0.7099
+    diff_gf_closed: 0.4321
+    diff_gf_closed_lo: 0.2593
+    diff_gf_closed_hi: 0.6049
+    diff_gf_marrvel_mcp: 0.1728
+    diff_gf_marrvel_mcp_lo: 0.0617
+    diff_gf_marrvel_mcp_hi: 0.2901
+    diff_gf_tooluniverse: 0.1358
+    diff_gf_tooluniverse_lo: 0.0556
+    diff_gf_tooluniverse_hi: 0.2284
+    n: 27
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 5.4
+    gf_calls: 6.0
+    gf_tokens_k: 129
+    closed_tokens_k: 0.8
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 5.7
+    marrvel_mcp_tokens_k: 39
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 9.0
+    tooluniverse_tokens_k: 82
+    tooluniverse_limit_pct: 1.2
+    tooluniverse_failed_calls_pct: 11.1
+    biomcp: 0.6173
+    diff_gf_biomcp: 0.2284
+    diff_gf_biomcp_lo: 0.1235
+    diff_gf_biomcp_hi: 0.3333
+    biomcp_calls: 7.8
+    biomcp_tokens_k: 32
+    biomcp_limit_pct: 2.5
+    biomcp_failed_calls_pct: 6.0
+- id: dev.haiku55.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Claude Haiku 5.5
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-haiku-5.5
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.26
+    gf: 0.9486
+    tooluniverse: 0.8714
+    diff_gf_closed: 0.6886
+    diff_gf_closed_lo: 0.62
+    diff_gf_closed_hi: 0.7543
+    diff_gf_tooluniverse: 0.0771
+    diff_gf_tooluniverse_lo: 0.0343
+    diff_gf_tooluniverse_hi: 0.1229
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 21.1
+    gf_calls: 3.5
+    gf_tokens_k: 73
+    closed_tokens_k: 0.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    tooluniverse_calls: 4.8
+    tooluniverse_tokens_k: 25
+    tooluniverse_limit_pct: 0.0
+    tooluniverse_failed_calls_pct: 22.7
+    biomcp: 0.7457
+    diff_gf_biomcp: 0.2029
+    diff_gf_biomcp_lo: 0.1429
+    diff_gf_biomcp_hi: 0.2657
+    biomcp_calls: 2.9
+    biomcp_tokens_k: 13
+    biomcp_limit_pct: 0.0
+    biomcp_failed_calls_pct: 14.6
+- id: dev.haiku55.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-haiku-5.5
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.4762
+    gf: 0.9524
+    marrvel_mcp: 1.0
+    tooluniverse: 0.9683
+    diff_gf_closed: 0.4762
+    diff_gf_closed_lo: 0.2857
+    diff_gf_closed_hi: 0.6667
+    diff_gf_marrvel_mcp: -0.0476
+    diff_gf_marrvel_mcp_lo: -0.1429
+    diff_gf_marrvel_mcp_hi: 0.0
+    diff_gf_tooluniverse: -0.0159
+    diff_gf_tooluniverse_lo: -0.127
+    diff_gf_tooluniverse_hi: 0.0635
+    n: 21
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 10.1
+    gf_calls: 3.2
+    gf_tokens_k: 85
+    closed_tokens_k: 0.5
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 2.6
+    marrvel_mcp_tokens_k: 28
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 2.4
+    tooluniverse_calls: 4.8
+    tooluniverse_tokens_k: 42
+    tooluniverse_limit_pct: 0.0
+    tooluniverse_failed_calls_pct: 19.0
+    biomcp: 0.8095
+    diff_gf_biomcp: 0.1429
+    diff_gf_biomcp_lo: -0.0476
+    diff_gf_biomcp_hi: 0.3333
+    biomcp_calls: 3.1
+    biomcp_tokens_k: 18
+    biomcp_limit_pct: 0.0
+    biomcp_failed_calls_pct: 9.2
+- id: dev.haiku55.rare
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-haiku-5.5
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.2
+    gf: 0.8
+    marrvel_mcp: 0.6133
+    tooluniverse: 0.44
+    diff_gf_closed: 0.6
+    diff_gf_closed_lo: 0.4133
+    diff_gf_closed_hi: 0.7733
+    diff_gf_marrvel_mcp: 0.1867
+    diff_gf_marrvel_mcp_lo: 0.0667
+    diff_gf_marrvel_mcp_hi: 0.32
+    diff_gf_tooluniverse: 0.36
+    diff_gf_tooluniverse_lo: 0.2133
+    diff_gf_tooluniverse_hi: 0.52
+    n: 25
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 14.6
+    gf_calls: 3.9
+    gf_tokens_k: 92
+    closed_tokens_k: 1.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 15.8
+    marrvel_mcp_tokens_k: 47
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 12.8
+    tooluniverse_tokens_k: 34
+    tooluniverse_limit_pct: 24.0
+    tooluniverse_failed_calls_pct: 12.1
+    biomcp: 0.3733
+    diff_gf_biomcp: 0.4267
+    diff_gf_biomcp_lo: 0.2533
+    diff_gf_biomcp_hi: 0.6
+    biomcp_calls: 24.4
+    biomcp_tokens_k: 67
+    biomcp_limit_pct: 30.7
+    biomcp_failed_calls_pct: 59.0
+- id: dev.gptoss120b.genehop
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_openai_gpt-oss-120b
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.3951
+    gf: 0.8704
+    marrvel_mcp: 0.5741
+    tooluniverse: 0.5432
+    diff_gf_closed: 0.4753
+    diff_gf_closed_lo: 0.3025
+    diff_gf_closed_hi: 0.6481
+    diff_gf_marrvel_mcp: 0.2963
+    diff_gf_marrvel_mcp_lo: 0.2037
+    diff_gf_marrvel_mcp_hi: 0.3951
+    diff_gf_tooluniverse: 0.3272
+    diff_gf_tooluniverse_lo: 0.1852
+    diff_gf_tooluniverse_hi: 0.4753
+    n: 27
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 5.6
+    gf_calls: 4.6
+    gf_tokens_k: 84
+    closed_tokens_k: 0.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 5.7
+    marrvel_mcp_tokens_k: 38
+    marrvel_mcp_limit_pct: 7.4
+    marrvel_mcp_failed_calls_pct: 2.6
+    tooluniverse_calls: 7.8
+    tooluniverse_tokens_k: 108
+    tooluniverse_limit_pct: 14.8
+    tooluniverse_failed_calls_pct: 1.3
+- id: dev.gptoss120b.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: gpt-oss 120B (hosted)
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_openai_gpt-oss-120b
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.2743
+    gf: 0.9057
+    tooluniverse: 0.91
+    diff_gf_closed: 0.6314
+    diff_gf_closed_lo: 0.5543
+    diff_gf_closed_hi: 0.7057
+    diff_gf_tooluniverse: -0.0043
+    diff_gf_tooluniverse_lo: -0.0457
+    diff_gf_tooluniverse_hi: 0.0343
+    n: 175
+    gf_limit_pct: 1.1
+    gf_failed_calls_pct: 20.1
+    gf_calls: 3.5
+    gf_tokens_k: 62
+    closed_tokens_k: 0.5
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    tooluniverse_calls: 4.8
+    tooluniverse_tokens_k: 74
+    tooluniverse_limit_pct: 1.7
+    tooluniverse_failed_calls_pct: 0.6
+- id: dev.gptoss120b.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_openai_gpt-oss-120b
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.5397
+    gf: 0.873
+    marrvel_mcp: 0.9524
+    tooluniverse: 0.9048
+    diff_gf_closed: 0.3333
+    diff_gf_closed_lo: 0.1429
+    diff_gf_closed_hi: 0.5397
+    diff_gf_marrvel_mcp: -0.0794
+    diff_gf_marrvel_mcp_lo: -0.1905
+    diff_gf_marrvel_mcp_hi: 0.0
+    diff_gf_tooluniverse: -0.0317
+    diff_gf_tooluniverse_lo: -0.2063
+    diff_gf_tooluniverse_hi: 0.127
+    n: 21
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 6.9
+    gf_calls: 2.8
+    gf_tokens_k: 56
+    closed_tokens_k: 0.5
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 2.7
+    marrvel_mcp_tokens_k: 18
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 5.0
+    tooluniverse_tokens_k: 91
+    tooluniverse_limit_pct: 1.6
+    tooluniverse_failed_calls_pct: 0.0
+    biomcp: 0.7619
+    diff_gf_biomcp: 0.1111
+    diff_gf_biomcp_lo: -0.0635
+    diff_gf_biomcp_hi: 0.2857
+    biomcp_calls: 8.3
+    biomcp_tokens_k: 29
+    biomcp_limit_pct: 6.3
+    biomcp_failed_calls_pct: 49.7
+- id: dev.gptoss120b.rare
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_openai_gpt-oss-120b
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.1067
+    gf: 0.7467
+    marrvel_mcp: 0.0667
+    tooluniverse: 0.1867
+    diff_gf_closed: 0.64
+    diff_gf_closed_lo: 0.48
+    diff_gf_closed_hi: 0.7867
+    diff_gf_marrvel_mcp: 0.68
+    diff_gf_marrvel_mcp_lo: 0.5333
+    diff_gf_marrvel_mcp_hi: 0.8133
+    diff_gf_tooluniverse: 0.56
+    diff_gf_tooluniverse_lo: 0.4133
+    diff_gf_tooluniverse_hi: 0.7067
+    n: 25
+    gf_limit_pct: 1.3
+    gf_failed_calls_pct: 12.7
+    gf_calls: 4.7
+    gf_tokens_k: 116
+    closed_tokens_k: 2.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 18.5
+    marrvel_mcp_tokens_k: 152
+    marrvel_mcp_limit_pct: 85.3
+    marrvel_mcp_failed_calls_pct: 0.1
+    tooluniverse_calls: 13.3
+    tooluniverse_tokens_k: 422
+    tooluniverse_limit_pct: 33.3
+    tooluniverse_failed_calls_pct: 0.1
+- id: dev.gpt6luna.genehop
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: GPT-6 Luna
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_openai_gpt-6-luna
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.6235
+    gf: 0.8519
+    diff_gf_closed: 0.2284
+    diff_gf_closed_lo: 0.0617
+    diff_gf_closed_hi: 0.4074
+    n: 27
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 6.0
+    gf_calls: 4.9
+    gf_tokens_k: 86
+    closed_tokens_k: 0.8
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.gpt6luna.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: GPT-6 Luna
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_openai_gpt-6-luna
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.3114
+    gf: 0.9571
+    tooluniverse: 0.9714
+    diff_gf_closed: 0.6457
+    diff_gf_closed_lo: 0.5714
+    diff_gf_closed_hi: 0.72
+    diff_gf_tooluniverse: -0.0143
+    diff_gf_tooluniverse_lo: -0.0457
+    diff_gf_tooluniverse_hi: 0.0171
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 13.1
+    gf_calls: 3.6
+    gf_tokens_k: 68
+    closed_tokens_k: 0.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    tooluniverse_calls: 5.0
+    tooluniverse_tokens_k: 32
+    tooluniverse_limit_pct: 0.6
+    tooluniverse_failed_calls_pct: 0.0
+- id: dev.gpt6luna.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: GPT-6 Luna
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_openai_gpt-6-luna
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.5556
+    gf: 0.9524
+    marrvel_mcp: 1.0
+    tooluniverse: 1.0
+    diff_gf_closed: 0.3968
+    diff_gf_closed_lo: 0.1905
+    diff_gf_closed_hi: 0.619
+    diff_gf_marrvel_mcp: -0.0476
+    diff_gf_marrvel_mcp_lo: -0.1429
+    diff_gf_marrvel_mcp_hi: 0.0
+    diff_gf_tooluniverse: -0.0476
+    diff_gf_tooluniverse_lo: -0.1429
+    diff_gf_tooluniverse_hi: 0.0
+    n: 21
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 7.4
+    gf_calls: 3.2
+    gf_tokens_k: 72
+    closed_tokens_k: 0.5
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 2.7
+    marrvel_mcp_tokens_k: 16
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 4.4
+    tooluniverse_tokens_k: 36
+    tooluniverse_limit_pct: 0.0
+    tooluniverse_failed_calls_pct: 0.0
+    biomcp: 0.8571
+    diff_gf_biomcp: 0.0952
+    diff_gf_biomcp_lo: 0.0
+    diff_gf_biomcp_hi: 0.2381
+    biomcp_calls: 4.7
+    biomcp_tokens_k: 23
+    biomcp_limit_pct: 0.0
+    biomcp_failed_calls_pct: 29.6
+  caveat: 'arms differ in passes: closed book 3, GeneFoundry 3, MARRVEL-MCP 1, ToolUniverse 1'
+- id: dev.gpt6luna.rare
+  group: hosted_dev
+  split: dev
+  passes: 3
+  model: GPT-6 Luna
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_openai_gpt-6-luna
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.4267
+    gf: 0.8667
+    diff_gf_closed: 0.44
+    diff_gf_closed_lo: 0.28
+    diff_gf_closed_hi: 0.6
+    n: 25
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 9.5
+    gf_calls: 3.9
+    gf_tokens_k: 82
+    closed_tokens_k: 4.0
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.sonnet55.genehop
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Claude Sonnet 5.5
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-sonnet-5.5
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_anthropic_claude-sonnet-5.5/summary.json
+  values:
+    closed: 0.7222
+    gf: 0.8519
+    diff_gf_closed: 0.1296
+    diff_gf_closed_lo: -0.037
+    diff_gf_closed_hi: 0.2963
+    n: 27
+    gf_limit_pct: 7.4
+    gf_failed_calls_pct: 4.1
+    gf_calls: 6.4
+    gf_tokens_k: 126
+    closed_tokens_k: 0.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.sonnet55.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Claude Sonnet 5.5
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-sonnet-5.5
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_anthropic_claude-sonnet-5.5/summary.json
+  values:
+    closed: 0.1629
+    gf: 0.9557
+    diff_gf_closed: 0.7929
+    diff_gf_closed_lo: 0.7314
+    diff_gf_closed_hi: 0.85
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 20.0
+    gf_calls: 3.1
+    gf_tokens_k: 69
+    closed_tokens_k: 0.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.sonnet55.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Claude Sonnet 5.5
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-sonnet-5.5
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_anthropic_claude-sonnet-5.5/summary.json
+  values:
+    closed: 0.5714
+    gf: 1.0
+    diff_gf_closed: 0.4286
+    diff_gf_closed_lo: 0.2381
+    diff_gf_closed_hi: 0.619
+    n: 21
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 11.1
+    gf_calls: 3
+    gf_tokens_k: 84
+    closed_tokens_k: 0.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.sonnet55.rare
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Claude Sonnet 5.5
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_anthropic_claude-sonnet-5.5
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_anthropic_claude-sonnet-5.5/summary.json
+  values:
+    closed: 0.72
+    gf: 0.8
+    diff_gf_closed: 0.08
+    diff_gf_closed_lo: -0.12
+    diff_gf_closed_hi: 0.28
+    n: 25
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 0.0
+    gf_calls: 2.5
+    gf_tokens_k: 62
+    closed_tokens_k: 1.3
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.gemini38flash.genehop
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Gemini 3.8 Flash
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_google_gemini-3.8-flash
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_google_gemini-3.8-flash/summary.json
+  values:
+    closed: 0.6852
+    gf: 0.5556
+    diff_gf_closed: -0.1296
+    diff_gf_closed_lo: -0.3333
+    diff_gf_closed_hi: 0.0926
+    n: 27
+    gf_limit_pct: 48.1
+    gf_failed_calls_pct: 2.5
+    gf_calls: 14.9
+    gf_tokens_k: 329
+    closed_tokens_k: 1.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.gemini38flash.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Gemini 3.8 Flash
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_google_gemini-3.8-flash
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_google_gemini-3.8-flash/summary.json
+  values:
+    closed: 0.4057
+    gf: 0.8743
+    diff_gf_closed: 0.4686
+    diff_gf_closed_lo: 0.3743
+    diff_gf_closed_hi: 0.56
+    n: 175
+    gf_limit_pct: 12.6
+    gf_failed_calls_pct: 16.6
+    gf_calls: 7.0
+    gf_tokens_k: 116
+    closed_tokens_k: 2.1
+    closed_truncated_pct: 0.6
+    closed_limit_pct: 0.0
+- id: dev.gemini38flash.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Gemini 3.8 Flash
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_google_gemini-3.8-flash
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_google_gemini-3.8-flash/summary.json
+  values:
+    closed: 0.619
+    gf: 1.0
+    diff_gf_closed: 0.381
+    diff_gf_closed_lo: 0.1905
+    diff_gf_closed_hi: 0.5714
+    n: 21
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 14.3
+    gf_calls: 7
+    gf_tokens_k: 127
+    closed_tokens_k: 0.8
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.gemini38flash.rare
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Gemini 3.8 Flash
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_google_gemini-3.8-flash
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_google_gemini-3.8-flash/summary.json
+  values:
+    closed: 0.44
+    gf: 0.8
+    diff_gf_closed: 0.36
+    diff_gf_closed_lo: 0.16
+    diff_gf_closed_hi: 0.56
+    n: 25
+    gf_limit_pct: 16.0
+    gf_failed_calls_pct: 1.1
+    gf_calls: 7.2
+    gf_tokens_k: 188
+    closed_tokens_k: 2.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.musesparkopen.genehop
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Muse Spark Open
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_meta_muse-spark-open
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_meta_muse-spark-open/summary.json
+  values:
+    closed: 0.6852
+    gf: 0.7778
+    diff_gf_closed: 0.0926
+    diff_gf_closed_lo: -0.0926
+    diff_gf_closed_hi: 0.2963
+    n: 27
+    gf_limit_pct: 14.8
+    gf_failed_calls_pct: 11.2
+    gf_calls: 15.8
+    gf_tokens_k: 188
+    closed_tokens_k: 1.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.musesparkopen.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Muse Spark Open
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_meta_muse-spark-open
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_meta_muse-spark-open/summary.json
+  values:
+    closed: 0.3971
+    gf: 0.9314
+    diff_gf_closed: 0.5343
+    diff_gf_closed_lo: 0.4543
+    diff_gf_closed_hi: 0.6143
+    n: 175
+    gf_limit_pct: 5.7
+    gf_failed_calls_pct: 17.3
+    gf_calls: 7.5
+    gf_tokens_k: 111
+    closed_tokens_k: 2.3
+    closed_truncated_pct: 2.9
+    closed_limit_pct: 0.0
+- id: dev.musesparkopen.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Muse Spark Open
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_meta_muse-spark-open
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_meta_muse-spark-open/summary.json
+  values:
+    closed: 0.4762
+    gf: 0.9524
+    diff_gf_closed: 0.4762
+    diff_gf_closed_lo: 0.2857
+    diff_gf_closed_hi: 0.6667
+    n: 21
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 24.8
+    gf_calls: 6.7
+    gf_tokens_k: 143
+    closed_tokens_k: 1.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.musesparkopen.rare
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Muse Spark Open
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_meta_muse-spark-open
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_meta_muse-spark-open/summary.json
+  values:
+    closed: 0.28
+    gf: 0.76
+    diff_gf_closed: 0.48
+    diff_gf_closed_lo: 0.28
+    diff_gf_closed_hi: 0.68
+    n: 25
+    gf_limit_pct: 20.0
+    gf_failed_calls_pct: 7.6
+    gf_calls: 11.1
+    gf_tokens_k: 168
+    closed_tokens_k: 13.3
+    closed_truncated_pct: 56.0
+    closed_limit_pct: 0.0
+- id: dev.mistrallarge4.genehop
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Mistral Large 4.0
+  suite: genehop
+  router: 0.13.12
+  summary: results/dev_mistralai_mistral-large-4-0
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/dev_mistralai_mistral-large-4-0/summary.json
+  values:
+    closed: 0.5
+    gf: 0.7778
+    diff_gf_closed: 0.2778
+    diff_gf_closed_lo: 0.1296
+    diff_gf_closed_hi: 0.4259
+    n: 27
+    gf_limit_pct: 11.1
+    gf_failed_calls_pct: 6.3
+    gf_calls: 14.1
+    gf_tokens_k: 185
+    closed_tokens_k: 3.8
+    closed_truncated_pct: 3.7
+    closed_limit_pct: 0.0
+- id: dev.mistrallarge4.geneturing
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Mistral Large 4.0
+  suite: geneturing
+  router: 0.13.12
+  summary: results/dev_mistralai_mistral-large-4-0
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/dev_mistralai_mistral-large-4-0/summary.json
+  values:
+    closed: 0.3186
+    gf: 0.9086
+    diff_gf_closed: 0.59
+    diff_gf_closed_lo: 0.5014
+    diff_gf_closed_hi: 0.6757
+    n: 175
+    gf_limit_pct: 9.1
+    gf_failed_calls_pct: 15.7
+    gf_calls: 7.7
+    gf_tokens_k: 109
+    closed_tokens_k: 1.8
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 5.1
+- id: dev.mistrallarge4.marrvel
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Mistral Large 4.0
+  suite: marrvel
+  router: 0.13.12
+  summary: results/dev_mistralai_mistral-large-4-0
+  summary_suite: marrvel_core
+  source: gfbench.analysis, results/dev_mistralai_mistral-large-4-0/summary.json
+  values:
+    closed: 0.4286
+    gf: 0.9524
+    diff_gf_closed: 0.5238
+    diff_gf_closed_lo: 0.3333
+    diff_gf_closed_hi: 0.7143
+    n: 21
+    gf_limit_pct: 4.8
+    gf_failed_calls_pct: 5.4
+    gf_calls: 6.2
+    gf_tokens_k: 110
+    closed_tokens_k: 1.6
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+- id: dev.mistrallarge4.rare
+  group: hosted_dev
+  split: dev
+  passes: 1
+  model: Mistral Large 4.0
+  suite: rare
+  router: 0.13.12
+  summary: results/dev_mistralai_mistral-large-4-0
+  summary_suite: rare_core
+  source: gfbench.analysis, results/dev_mistralai_mistral-large-4-0/summary.json
+  values:
+    closed: 0.04
+    gf: 0.44
+    diff_gf_closed: 0.4
+    diff_gf_closed_lo: 0.2
+    diff_gf_closed_hi: 0.6
+    n: 25
+    gf_limit_pct: 56.0
+    gf_failed_calls_pct: 3.1
+    gf_calls: 24.4
+    gf_tokens_k: 161
+    closed_tokens_k: 8.8
+    closed_truncated_pct: 52.0
+    closed_limit_pct: 44.0
+- id: heldout.haiku55.genehop
+  group: hosted_heldout
+  split: heldout
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: genehop
+  router: 0.13.12
+  summary: results/heldout_anthropic_claude-haiku-5.5
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/heldout_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.5435
+    gf: 0.9493
+    marrvel_mcp: 0.7899
+    tooluniverse: 0.6739
+    diff_gf_closed: 0.4058
+    diff_gf_closed_lo: 0.2101
+    diff_gf_closed_hi: 0.5942
+    diff_gf_marrvel_mcp: 0.1594
+    diff_gf_marrvel_mcp_lo: 0.0362
+    diff_gf_marrvel_mcp_hi: 0.2899
+    diff_gf_tooluniverse: 0.2754
+    diff_gf_tooluniverse_lo: 0.1377
+    diff_gf_tooluniverse_hi: 0.413
+    n: 23
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 5.7
+    gf_calls: 6.4
+    gf_tokens_k: 124
+    closed_tokens_k: 0.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 4.7
+    marrvel_mcp_tokens_k: 41
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 8.4
+    tooluniverse_tokens_k: 70
+    tooluniverse_limit_pct: 4.3
+    tooluniverse_failed_calls_pct: 8.9
+    biomcp: 0.6449
+    diff_gf_biomcp: 0.3043
+    diff_gf_biomcp_lo: 0.1594
+    diff_gf_biomcp_hi: 0.4565
+    biomcp_calls: 6.8
+    biomcp_tokens_k: 31
+    biomcp_limit_pct: 0.0
+    biomcp_failed_calls_pct: 4.7
+- id: heldout.haiku55.geneturing
+  group: hosted_heldout
+  split: heldout
+  passes: 1
+  model: Claude Haiku 5.5
+  suite: geneturing
+  router: 0.13.12
+  summary: results/heldout_anthropic_claude-haiku-5.5
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/heldout_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.3143
+    gf: 0.9029
+    marrvel_mcp: 0.8467
+    tooluniverse: 0.8552
+    diff_gf_closed: 0.5886
+    diff_gf_closed_lo: 0.5086
+    diff_gf_closed_hi: 0.6629
+    diff_gf_marrvel_mcp: 0.0562
+    diff_gf_marrvel_mcp_lo: -0.0086
+    diff_gf_marrvel_mcp_hi: 0.1257
+    diff_gf_tooluniverse: 0.0476
+    diff_gf_tooluniverse_lo: -0.0105
+    diff_gf_tooluniverse_hi: 0.1086
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 27.0
+    gf_calls: 4.1
+    gf_tokens_k: 87
+    closed_tokens_k: 0.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 3.0
+    marrvel_mcp_tokens_k: 24
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 5.1
+    tooluniverse_tokens_k: 30
+    tooluniverse_limit_pct: 0.0
+    tooluniverse_failed_calls_pct: 21.4
+    biomcp: 0.699
+    diff_gf_biomcp: 0.2038
+    diff_gf_biomcp_lo: 0.1343
+    diff_gf_biomcp_hi: 0.2752
+    biomcp_calls: 3.1
+    biomcp_tokens_k: 14
+    biomcp_limit_pct: 0.0
+    biomcp_failed_calls_pct: 17.9
+- id: heldout.haiku55.rare
+  group: hosted_heldout
+  split: heldout
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: rare
+  router: 0.13.12
+  summary: results/heldout_anthropic_claude-haiku-5.5
+  summary_suite: rare_core
+  source: gfbench.analysis, results/heldout_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.0533
+    gf: 0.8667
+    marrvel_mcp: 0.4533
+    tooluniverse: 0.5067
+    diff_gf_closed: 0.8133
+    diff_gf_closed_lo: 0.6667
+    diff_gf_closed_hi: 0.9467
+    diff_gf_marrvel_mcp: 0.4133
+    diff_gf_marrvel_mcp_lo: 0.2267
+    diff_gf_marrvel_mcp_hi: 0.6
+    diff_gf_tooluniverse: 0.36
+    diff_gf_tooluniverse_lo: 0.2
+    diff_gf_tooluniverse_hi: 0.5067
+    diff_gf_tool_alone: 0.0267
+    diff_gf_tool_alone_lo: -0.1067
+    diff_gf_tool_alone_hi: 0.16
+    n: 25
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 14.6
+    gf_calls: 3.6
+    gf_tokens_k: 88
+    closed_tokens_k: 1.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 16.7
+    marrvel_mcp_tokens_k: 56
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 15
+    tooluniverse_tokens_k: 50
+    tooluniverse_limit_pct: 13.3
+    tooluniverse_failed_calls_pct: 10.9
+    biomcp: 0.0933
+    diff_gf_biomcp: 0.7733
+    diff_gf_biomcp_lo: 0.6
+    diff_gf_biomcp_hi: 0.92
+    biomcp_calls: 23.1
+    biomcp_tokens_k: 63
+    biomcp_limit_pct: 26.7
+    biomcp_failed_calls_pct: 60.9
+- id: heldout.gptoss120b.genehop
+  group: hosted_heldout
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: genehop
+  router: 0.13.12
+  summary: results/heldout_openai_gpt-oss-120b
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/heldout_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.3841
+    gf: 0.8623
+    marrvel_mcp: 0.6087
+    tooluniverse: 0.558
+    diff_gf_closed: 0.4783
+    diff_gf_closed_lo: 0.3188
+    diff_gf_closed_hi: 0.6522
+    diff_gf_marrvel_mcp: 0.2536
+    diff_gf_marrvel_mcp_lo: 0.1377
+    diff_gf_marrvel_mcp_hi: 0.3696
+    diff_gf_tooluniverse: 0.3043
+    diff_gf_tooluniverse_lo: 0.1739
+    diff_gf_tooluniverse_hi: 0.442
+    n: 23
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 7.5
+    gf_calls: 5.8
+    gf_tokens_k: 106
+    closed_tokens_k: 0.7
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 6.0
+    marrvel_mcp_tokens_k: 47
+    marrvel_mcp_limit_pct: 10.1
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 6.9
+    tooluniverse_tokens_k: 88
+    tooluniverse_limit_pct: 4.3
+    tooluniverse_failed_calls_pct: 0.8
+    biomcp: 0.471
+    diff_gf_biomcp: 0.3913
+    diff_gf_biomcp_lo: 0.2681
+    diff_gf_biomcp_hi: 0.5217
+    biomcp_calls: 11.4
+    biomcp_tokens_k: 45
+    biomcp_limit_pct: 14.5
+    biomcp_failed_calls_pct: 50.4
+- id: heldout.gptoss120b.geneturing
+  group: hosted_heldout
+  split: heldout
+  passes: 1
+  model: gpt-oss 120B (hosted)
+  suite: geneturing
+  router: 0.13.12
+  summary: results/heldout_openai_gpt-oss-120b
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/heldout_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.2771
+    gf: 0.8514
+    marrvel_mcp: 0.819
+    tooluniverse: 0.8914
+    diff_gf_closed: 0.5743
+    diff_gf_closed_lo: 0.4971
+    diff_gf_closed_hi: 0.6486
+    diff_gf_marrvel_mcp: 0.0324
+    diff_gf_marrvel_mcp_lo: -0.0286
+    diff_gf_marrvel_mcp_hi: 0.0943
+    diff_gf_tooluniverse: -0.04
+    diff_gf_tooluniverse_lo: -0.0886
+    diff_gf_tooluniverse_hi: 0.0029
+    n: 175
+    gf_limit_pct: 1.1
+    gf_failed_calls_pct: 22.7
+    gf_calls: 3.9
+    gf_tokens_k: 69
+    closed_tokens_k: 0.5
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 3.5
+    marrvel_mcp_tokens_k: 19
+    marrvel_mcp_limit_pct: 1.1
+    marrvel_mcp_failed_calls_pct: 1.1
+    tooluniverse_calls: 5.1
+    tooluniverse_tokens_k: 80
+    tooluniverse_limit_pct: 1.7
+    tooluniverse_failed_calls_pct: 0.9
+    biomcp: 0.6823
+    diff_gf_biomcp: 0.1691
+    diff_gf_biomcp_lo: 0.0977
+    diff_gf_biomcp_hi: 0.2411
+    biomcp_calls: 7.1
+    biomcp_tokens_k: 17
+    biomcp_limit_pct: 10.3
+    biomcp_failed_calls_pct: 52.5
+- id: heldout.gptoss120b.rare
+  group: hosted_heldout
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: rare
+  router: 0.13.12
+  summary: results/heldout_openai_gpt-oss-120b
+  summary_suite: rare_core
+  source: gfbench.analysis, results/heldout_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.04
+    gf: 0.8
+    marrvel_mcp: 0.0533
+    tooluniverse: 0.1467
+    diff_gf_closed: 0.76
+    diff_gf_closed_lo: 0.6133
+    diff_gf_closed_hi: 0.8933
+    diff_gf_marrvel_mcp: 0.7467
+    diff_gf_marrvel_mcp_lo: 0.56
+    diff_gf_marrvel_mcp_hi: 0.8933
+    diff_gf_tooluniverse: 0.6533
+    diff_gf_tooluniverse_lo: 0.4667
+    diff_gf_tooluniverse_hi: 0.8133
+    diff_gf_tool_alone: -0.04
+    diff_gf_tool_alone_lo: -0.1067
+    diff_gf_tool_alone_hi: 0.0267
+    n: 25
+    gf_limit_pct: 2.7
+    gf_failed_calls_pct: 9.5
+    gf_calls: 5.0
+    gf_tokens_k: 119
+    closed_tokens_k: 2.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 18.1
+    marrvel_mcp_tokens_k: 141
+    marrvel_mcp_limit_pct: 86.7
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 13.7
+    tooluniverse_tokens_k: 430
+    tooluniverse_limit_pct: 36.0
+    tooluniverse_failed_calls_pct: 0.4
+    biomcp: 0.0533
+    diff_gf_biomcp: 0.7467
+    diff_gf_biomcp_lo: 0.6
+    diff_gf_biomcp_hi: 0.88
+    biomcp_calls: 15.5
+    biomcp_tokens_k: 57
+    biomcp_limit_pct: 49.3
+    biomcp_failed_calls_pct: 57.1
+- id: heldout.gpt6luna.genehop
+  group: hosted_heldout
+  split: heldout
+  passes: 3
+  model: GPT-6 Luna
+  suite: genehop
+  router: 0.13.12
+  summary: results/heldout_openai_gpt-6-luna
+  summary_suite: genehop_core
+  source: gfbench.analysis, results/heldout_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.587
+    gf: 0.9203
+    marrvel_mcp: 0.7174
+    tooluniverse: 0.8478
+    diff_gf_closed: 0.3333
+    diff_gf_closed_lo: 0.1739
+    diff_gf_closed_hi: 0.5
+    diff_gf_marrvel_mcp: 0.2029
+    diff_gf_marrvel_mcp_lo: 0.0725
+    diff_gf_marrvel_mcp_hi: 0.3551
+    diff_gf_tooluniverse: 0.0725
+    diff_gf_tooluniverse_lo: -0.0362
+    diff_gf_tooluniverse_hi: 0.2029
+    n: 23
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 6.4
+    gf_calls: 5.4
+    gf_tokens_k: 100
+    closed_tokens_k: 0.8
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 6.5
+    marrvel_mcp_tokens_k: 28
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 8.4
+    tooluniverse_tokens_k: 69
+    tooluniverse_limit_pct: 4.3
+    tooluniverse_failed_calls_pct: 0.0
+    biomcp: 0.558
+    diff_gf_biomcp: 0.3623
+    diff_gf_biomcp_lo: 0.2681
+    diff_gf_biomcp_hi: 0.4638
+    biomcp_calls: 10.0
+    biomcp_tokens_k: 42
+    biomcp_limit_pct: 4.3
+    biomcp_failed_calls_pct: 26.0
+  caveat: 'arms differ in passes: closed book 3, GeneFoundry 3, MARRVEL-MCP 1, ToolUniverse 1'
+- id: heldout.gpt6luna.geneturing
+  group: hosted_heldout
+  split: heldout
+  passes: 1
+  model: GPT-6 Luna
+  suite: geneturing
+  router: 0.13.12
+  summary: results/heldout_openai_gpt-6-luna
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/heldout_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.3238
+    gf: 0.9229
+    marrvel_mcp: 0.841
+    tooluniverse: 0.9467
+    diff_gf_closed: 0.599
+    diff_gf_closed_lo: 0.5238
+    diff_gf_closed_hi: 0.6733
+    diff_gf_marrvel_mcp: 0.0819
+    diff_gf_marrvel_mcp_lo: 0.0219
+    diff_gf_marrvel_mcp_hi: 0.1448
+    diff_gf_tooluniverse: -0.0238
+    diff_gf_tooluniverse_lo: -0.0619
+    diff_gf_tooluniverse_hi: 0.0143
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 9.7
+    gf_calls: 3.6
+    gf_tokens_k: 71
+    closed_tokens_k: 0.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 3.1
+    marrvel_mcp_tokens_k: 15
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 5.3
+    tooluniverse_tokens_k: 34
+    tooluniverse_limit_pct: 2.3
+    tooluniverse_failed_calls_pct: 0.1
+    biomcp: 0.7362
+    diff_gf_biomcp: 0.1867
+    diff_gf_biomcp_lo: 0.1229
+    diff_gf_biomcp_hi: 0.2543
+    biomcp_calls: 4.4
+    biomcp_tokens_k: 16
+    biomcp_limit_pct: 0.0
+    biomcp_failed_calls_pct: 24.6
+- id: heldout.gpt6luna.rare
+  group: hosted_heldout
+  split: heldout
+  passes: 3
+  model: GPT-6 Luna
+  suite: rare
+  router: 0.13.12
+  summary: results/heldout_openai_gpt-6-luna
+  summary_suite: rare_core
+  source: gfbench.analysis, results/heldout_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.16
+    gf: 0.8533
+    marrvel_mcp: 0.32
+    tooluniverse: 0.7333
+    diff_gf_closed: 0.6933
+    diff_gf_closed_lo: 0.4667
+    diff_gf_closed_hi: 0.8933
+    diff_gf_marrvel_mcp: 0.5333
+    diff_gf_marrvel_mcp_lo: 0.36
+    diff_gf_marrvel_mcp_hi: 0.7067
+    diff_gf_tooluniverse: 0.12
+    diff_gf_tooluniverse_lo: -0.04
+    diff_gf_tooluniverse_hi: 0.2933
+    diff_gf_tool_alone: 0.0133
+    diff_gf_tool_alone_lo: -0.1067
+    diff_gf_tool_alone_hi: 0.1333
+    n: 25
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 6.2
+    gf_calls: 3.7
+    gf_tokens_k: 79
+    closed_tokens_k: 4.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 31.3
+    marrvel_mcp_tokens_k: 129
+    marrvel_mcp_limit_pct: 53.3
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 18.9
+    tooluniverse_tokens_k: 118
+    tooluniverse_limit_pct: 18.7
+    tooluniverse_failed_calls_pct: 0.1
+    biomcp: 0.0933
+    diff_gf_biomcp: 0.76
+    diff_gf_biomcp_lo: 0.6
+    diff_gf_biomcp_hi: 0.8933
+    biomcp_calls: 34.1
+    biomcp_tokens_k: 31
+    biomcp_limit_pct: 90.7
+    biomcp_failed_calls_pct: 58.2
+- id: heldout_r0149.haiku55.geneturing
+  group: hosted_heldout_r0149
+  split: heldout
+  passes: 1
+  model: Claude Haiku 5.5
+  suite: geneturing
+  router: 0.14.9
+  summary: results/heldout-r0149_anthropic_claude-haiku-5.5
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/heldout-r0149_anthropic_claude-haiku-5.5/summary.json
+  values:
+    closed: 0.3143
+    gf: 0.9143
+    marrvel_mcp: 0.8467
+    tooluniverse: 0.8552
+    diff_gf_closed: 0.6
+    diff_gf_closed_lo: 0.5257
+    diff_gf_closed_hi: 0.6743
+    diff_gf_marrvel_mcp: 0.0676
+    diff_gf_marrvel_mcp_lo: 0.0067
+    diff_gf_marrvel_mcp_hi: 0.1314
+    diff_gf_tooluniverse: 0.059
+    diff_gf_tooluniverse_lo: 0.0067
+    diff_gf_tooluniverse_hi: 0.1143
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 19.2
+    gf_calls: 3.4
+    gf_tokens_k: 87
+    closed_tokens_k: 0.4
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 3.0
+    marrvel_mcp_tokens_k: 24
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 5.1
+    tooluniverse_tokens_k: 30
+    tooluniverse_limit_pct: 0.0
+    tooluniverse_failed_calls_pct: 21.4
+- id: heldout_r0149.gptoss120b.geneturing
+  group: hosted_heldout_r0149
+  split: heldout
+  passes: 1
+  model: gpt-oss 120B (hosted)
+  suite: geneturing
+  router: 0.14.9
+  summary: results/heldout-r0149_openai_gpt-oss-120b
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/heldout-r0149_openai_gpt-oss-120b/summary.json
+  values:
+    closed: 0.2771
+    gf: 0.8819
+    marrvel_mcp: 0.819
+    tooluniverse: 0.8914
+    diff_gf_closed: 0.6048
+    diff_gf_closed_lo: 0.5305
+    diff_gf_closed_hi: 0.6762
+    diff_gf_marrvel_mcp: 0.0629
+    diff_gf_marrvel_mcp_lo: 0.0029
+    diff_gf_marrvel_mcp_hi: 0.1257
+    diff_gf_tooluniverse: -0.0095
+    diff_gf_tooluniverse_lo: -0.0543
+    diff_gf_tooluniverse_hi: 0.0343
+    n: 175
+    gf_limit_pct: 1.1
+    gf_failed_calls_pct: 15.9
+    gf_calls: 3.6
+    gf_tokens_k: 72
+    closed_tokens_k: 0.5
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 3.5
+    marrvel_mcp_tokens_k: 19
+    marrvel_mcp_limit_pct: 1.1
+    marrvel_mcp_failed_calls_pct: 1.1
+    tooluniverse_calls: 5.1
+    tooluniverse_tokens_k: 80
+    tooluniverse_limit_pct: 1.7
+    tooluniverse_failed_calls_pct: 0.9
+- id: heldout_r0149.gpt6luna.geneturing
+  group: hosted_heldout_r0149
+  split: heldout
+  passes: 1
+  model: GPT-6 Luna
+  suite: geneturing
+  router: 0.14.9
+  summary: results/heldout-r0149_openai_gpt-6-luna
+  summary_suite: geneturing_core
+  source: gfbench.analysis, results/heldout-r0149_openai_gpt-6-luna/summary.json
+  values:
+    closed: 0.3238
+    gf: 0.9267
+    marrvel_mcp: 0.841
+    tooluniverse: 0.9467
+    diff_gf_closed: 0.6029
+    diff_gf_closed_lo: 0.5286
+    diff_gf_closed_hi: 0.6743
+    diff_gf_marrvel_mcp: 0.0857
+    diff_gf_marrvel_mcp_lo: 0.0343
+    diff_gf_marrvel_mcp_hi: 0.1371
+    diff_gf_tooluniverse: -0.02
+    diff_gf_tooluniverse_lo: -0.0514
+    diff_gf_tooluniverse_hi: 0.0114
+    n: 175
+    gf_limit_pct: 0.0
+    gf_failed_calls_pct: 10.0
+    gf_calls: 3.6
+    gf_tokens_k: 77
+    closed_tokens_k: 0.9
+    closed_truncated_pct: 0.0
+    closed_limit_pct: 0.0
+    marrvel_mcp_calls: 3.1
+    marrvel_mcp_tokens_k: 15
+    marrvel_mcp_limit_pct: 0.0
+    marrvel_mcp_failed_calls_pct: 0.0
+    tooluniverse_calls: 5.3
+    tooluniverse_tokens_k: 34
+    tooluniverse_limit_pct: 2.3
+    tooluniverse_failed_calls_pct: 0.1
+# ---- curated entries: numbers that exist only in the logbook or the result card ----
+- id: system
+  group: system
+  split: none
+  source: "live router tool list read 2026-11-23 (service account); docs/LOGBOOK.md 2026-11-22 (router 0.13.17: 30 backends, 345 tools) and 2026-11-23 10:55Z"
+  caveat: "tools counts the federated catalogue (345 on router 0.13.17 and again read live on 0.14.9); listed tools and pins are those of router 0.14.9 (31 pins, search, call and skill tool); the router of the main held-out run (0.13.12) listed 33 entries (31 pins, search and call tool; docs/LOGBOOK.md line 233 and result card). read_only_tools_n, security_reviews_n, security_review_backends_n and mcp_protocol are from the router repository and live service as recorded in the manuscript fact sheet (2026-11-23). bootstrap_draws_n is _BOOTSTRAP_DRAWS in src/gfbench/analysis.py. cli_timeout_s_n is CLI_TIMEOUT in src/gfbench/tasks/cli_agent.py. Inference server and context lengths are from the cluster run metadata (131,072 tokens for gpt-oss 120B, 65,536 otherwise). Local parameter range is from the model names (Gemma 4 12B to Ornith 1.5 122B)"
+  values: {backends_n: 30, tools_n: 345, listed_tools_n: 34, pinned_tools_n: 31, skills_n: 7, router_version: "0.14.9", router_version_heldout: "0.13.12", router_version_delivery: "0.14.5", protocol: "v3", output_budget_tokens_n: 16384, message_limit_n: 40, working_limit_s_n: 300, listed_tools_heldout_n: 33, read_only_tools_n: 343, security_reviews_n: 2, security_review_backends_n: 21, bootstrap_draws_n: 10000, cli_timeout_s_n: 600, speed_tolerance_pct: 20, inference_server: "Ollama 0.40.13", context_tokens_n: 65536, context_large_tokens_n: 131072, local_params_min_b_n: 12, local_params_max_b_n: 122, marrvel_mcp_version: "commit 81a3eba", tooluniverse_version: "1.5.10", mcp_protocol: "2025-11-25"}
+- id: items
+  group: items
+  split: none
+  source: "experiments/2026-11-20-final/README.md, Design; gfbench.datasets loaders"
+  values: {marrvel_dev_n: 21, marrvel_heldout_n: 0, genehop_dev_n: 27, genehop_heldout_n: 23, rare_dev_n: 25, rare_heldout_n: 25, geneturing_dev_n: 175, geneturing_heldout_n: 175, dev_total_n: 248, classification_dev_n: 70, somatic_dev_n: 34, somatic_heldout_n: 16, literature_dev_n: 47, literature_heldout_n: 18, laysummary_dev_n: 16, reportreview_reports_n: 30, reportreview_dev_n: 20, reportreview_heldout_n: 10, reportreview_planted_errors_n: 76, reportreview_controls_n: 6, hosted_models_n: 7}
+- id: hosted_dev_summary
+  group: hosted_dev
+  split: dev
+  source: "experiments/2026-11-20-final/README.md, Summary across hosted models"
+  caveat: "seven hosted models; three with 3 passes, four with 1 pass. Token ranges are the minimum and maximum of the per-model, per-suite means in this file. The supported counts include models whose closed-book baseline was truncated (Muse Spark Open, Mistral Large on patient gene detection)"
+  values: {marrvel_gf_min: 0.87, marrvel_gf_max: 1.00, marrvel_closed_min: 0.43, marrvel_closed_max: 0.62, marrvel_supported_n: 7, geneturing_gf_min: 0.87, geneturing_gf_max: 0.96, geneturing_closed_min: 0.16, geneturing_closed_max: 0.41, geneturing_supported_n: 7, rare_gf_min: 0.44, rare_gf_max: 0.87, rare_closed_min: 0.04, rare_closed_max: 0.72, rare_supported_n: 6, genehop_gf_min: 0.56, genehop_gf_max: 0.87, genehop_closed_min: 0.40, genehop_closed_max: 0.72, genehop_supported_n: 4, tokens_gf_min_k: 56, tokens_gf_max_k: 329, tokens_closed_max_k: 13.3, tokens_closed_min_k: 0.4}
+- id: heldout_r0149.change.haiku55
+  group: hosted_heldout_r0149
+  split: heldout
+  passes: 1
+  model: Claude Haiku 5.5
+  suite: geneturing
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 21:10Z (hand bootstrap over items, totals only)"
+  values: {old: 0.903, new: 0.914, diff: 0.011, diff_lo: -0.020, diff_hi: 0.043, failed_calls_pct: 19.2, at_limit_n: 0, skill_loaded_n: 0, n: 175}
+- id: heldout_r0149.change.gpt6luna
+  group: hosted_heldout_r0149
+  split: heldout
+  passes: 1
+  model: GPT-6 Luna
+  suite: geneturing
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 21:10Z (hand bootstrap over items, totals only)"
+  values: {old: 0.923, new: 0.927, diff: 0.004, diff_lo: -0.028, diff_hi: 0.034, failed_calls_pct: 10.0, at_limit_n: 0, skill_loaded_n: 59, n: 175}
+- id: heldout_r0149.change.gptoss120b
+  group: hosted_heldout_r0149
+  split: heldout
+  passes: 1
+  model: gpt-oss 120B (hosted)
+  suite: geneturing
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 21:10Z (hand bootstrap over items, totals only)"
+  values: {old: 0.851, new: 0.882, diff: 0.030, diff_lo: -0.010, diff_hi: 0.072, failed_calls_pct: 15.9, at_limit_n: 2, skill_loaded_n: 1, n: 175}
+- id: heldout_extra.gpt6luna.genehop_tool_servers
+  group: hosted_heldout
+  split: heldout
+  passes: 1
+  model: GPT-6 Luna
+  suite: genehop
+  router: 0.13.12
+  source: "docs/LOGBOOK.md 2026-11-22 (16:30 local), tool-server arms on held-out items"
+  caveat: "tool-server arms one pass, GeneFoundry arm three passes"
+  values: {gf: 0.920, marrvel_mcp: 0.717, tooluniverse: 0.848, diff_gf_marrvel_mcp: 0.203, diff_gf_tooluniverse: 0.072, diff_gf_tooluniverse_lo: -0.036, diff_gf_tooluniverse_hi: 0.203, n: 23}
+- id: rate_limited
+  group: data_quality
+  split: none
+  source: "experiments/2026-11-20-final/README.md, rate-limited share table (scripts/rate_limited_share.py)"
+  caveat: "share of GeneTuring GeneFoundry samples with a rate_limited or upstream_unavailable tool error; 0 to 1% on other suites"
+  values: {haiku55_dev_pct: 9, haiku55_heldout_pct: 15, gptoss120b_dev_pct: 14, gptoss120b_heldout_pct: 18, gpt6luna_dev_pct: 9, gpt6luna_heldout_pct: 6}
+- id: vep403
+  group: data_quality
+  split: dev
+  source: "experiments/2026-11-20-final/README.md, VEP on GRCh38 was refused upstream"
+  values: {vep_calls_failed_min_pct: 40, vep_calls_failed_max_pct: 55, acc_affected: 0.94, affected_n: 128, acc_clean: 0.92, clean_n: 1097}
+- id: rare_suite_check
+  group: benchmark_validity
+  split: dev
+  source: "experiments/2026-11-20-final/README.md, What the rare suite measures"
+  caveat: "model-free check with the current HPO release, development cases only. Candidate-list sizes and chance (mean of 1/list size) are computed from the 25 development cases (gfbench.datasets.load_rare_samples(dev), 2026-11-23)"
+  tool_alone_source: "experiments/2026-11-20-final/rank_tool_alone.py, one hpo_score_genes_for_phenotypes call per case with the case HPO terms and its candidates as HGNC symbols (data/biomni/rare_ensembl_to_hgnc_symbol.json), rank 1 = answer; run once per split 2026-11-26, router 0.14.9, HPO 2026-09-01, skills off; held-out totals only (bench issue #66). Circularity: the tool ranks by HPO annotations and the case sources are not checked against them. The keys diff_gf_tool_alone(_lo/_hi) in heldout.<model>.rare are GeneFoundry (existing held-out arm, router 0.13.12, item means over 3 passes) minus tool alone, paired bootstrap over the 25 cases, 10,000 draws, seed 20261126"
+  values: {terms_annotated_exact_pct: 41, terms_annotated_ancestors_pct: 49, overlap_top1_n: 21, cases_n: 25, overlap_top1: 0.84, gf_min: 0.75, gf_max: 0.87, candidates_min_n: 8, candidates_median_n: 13, candidates_max_n: 20, chance: 0.077, dev_tool_alone_top1_n: 20, dev_close_call_n: 6, heldout_overlap_top1_n: 21, heldout_overlap_top1: 0.84, heldout_close_call_n: 6, heldout_top1_in_close_call_n: 3, heldout_cases_n: 25, tool_router: "0.14.9", tool_hpo_version: "2026-09-01"}
+- id: failure_triage
+  group: benchmark_validity
+  split: dev
+  source: "experiments/2026-11-20-final/README.md, Failure triage"
+  caveat: "items failing with GeneFoundry in at least 5 of 7 hosted models"
+  values: {failing_items_n: 16, dev_items_n: 248, gold_or_question_n: 5, tool_gap_n: 6, annotation_limit_n: 2, discovery_n: 1, model_error_n: 2, scorer_n: 0}
+- id: costs
+  group: costs
+  split: none
+  source: "experiments/2026-11-20-final/README.md (spend); docs/LOGBOOK.md 2026-11-22 16:30 local and 2026-11-23 21:10Z, 21:25Z"
+  values: {hosted_panel_usd: 170, tool_server_heldout_run_usd: 2.10, openrouter_total_usd: 213.24, opus_notional_usd: 8.42}
+
+# ---- open-weight models, cluster ----
+- id: cluster3.gptoss120b
+  group: cluster_fixed_fleet
+  split: dev
+  passes: 3
+  model: gpt-oss 120B (cluster, H200)
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, open-weight models on the cluster (3 passes)"
+  values: {marrvel_gf: 0.86, genehop_gf: 0.86, geneturing_gf: 0.90, rare_gf: 0.77, marrvel_diff: 0.35, genehop_diff: 0.50, geneturing_diff: 0.63, rare_diff: 0.68, rare_diff_lo: 0.52, rare_diff_hi: 0.83, rare_closed: 0.093}
+- id: cluster3.gemma431b
+  group: cluster_fixed_fleet
+  split: dev
+  passes: 3
+  model: Gemma 4 31B (cluster, L40)
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, open-weight models on the cluster (3 passes)"
+  caveat: "differences against a closed-book arm at 4,096 tokens (11 to 71% truncated): upper bounds"
+  values: {marrvel_gf: 1.00, genehop_gf: 0.83, geneturing_gf: 0.86, rare_gf: 0.69, marrvel_diff: 0.52, genehop_diff: 0.71, geneturing_diff: 0.66, rare_diff: 0.68}
+- id: cluster3.gemma426b
+  group: cluster_fixed_fleet
+  split: dev
+  passes: 3
+  model: Gemma 4 26B (cluster, V100)
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, open-weight models on the cluster (3 passes)"
+  caveat: "19% of rare and 11% of GeneHop samples end at the 300 s working limit on this GPU"
+  values: {marrvel_gf: 0.97, genehop_gf: 0.75, geneturing_gf: 0.88, rare_gf: 0.75}
+- id: cluster3.gemma412b
+  group: cluster_fixed_fleet
+  split: dev
+  passes: 3
+  model: Gemma 4 12B (cluster, V100)
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, open-weight models on the cluster (3 passes)"
+  caveat: "47% of rare samples end at the 300 s working limit on this GPU: rare is a lower bound"
+  values: {marrvel_gf: 0.94, genehop_gf: 0.69, geneturing_gf: 0.89, rare_gf: 0.45}
+- id: cluster3.qwen35122b
+  group: cluster_fixed_fleet
+  split: dev
+  passes: 3
+  model: Qwen 3.5 122B (cluster, H200)
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, open-weight models on the cluster (3 passes)"
+  values: {marrvel_gf: 0.86, genehop_gf: 0.76, geneturing_gf: 0.84, rare_gf: 0.77}
+- id: local_all_arms.gemma431b.marrvel
+  group: local_all_arms
+  split: dev
+  passes: 3
+  model: Gemma 4 31B (local RTX 5090)
+  suite: marrvel
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, All four arms on one open-weight model"
+  values: {closed: 0.51, gf: 1.00, marrvel_mcp: 1.00, tooluniverse: 1.00, n: 21}
+- id: local_all_arms.gemma431b.genehop
+  group: local_all_arms
+  split: dev
+  passes: 3
+  model: Gemma 4 31B (local RTX 5090)
+  suite: genehop
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, All four arms on one open-weight model"
+  values: {closed: 0.10, gf: 0.81, marrvel_mcp: 0.44, tooluniverse: 0.67, diff_gf_marrvel_mcp: 0.37, diff_gf_marrvel_mcp_lo: 0.24, diff_gf_marrvel_mcp_hi: 0.48, diff_gf_tooluniverse: 0.14, diff_gf_tooluniverse_lo: 0.04, diff_gf_tooluniverse_hi: 0.25, n: 27}
+- id: local_all_arms.gemma431b.rare
+  group: local_all_arms
+  split: dev
+  passes: 3
+  model: Gemma 4 31B (local RTX 5090)
+  suite: rare
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/README.md, All four arms on one open-weight model"
+  caveat: "MARRVEL-MCP and ToolUniverse end at a limit in 85% and 64% of samples"
+  values: {closed: 0.15, gf: 0.67, marrvel_mcp: 0.07, tooluniverse: 0.13, diff_gf_marrvel_mcp: 0.60, diff_gf_marrvel_mcp_lo: 0.43, diff_gf_marrvel_mcp_hi: 0.77, diff_gf_tooluniverse: 0.53, diff_gf_tooluniverse_lo: 0.37, diff_gf_tooluniverse_hi: 0.69, gf_limit_pct: 12, marrvel_mcp_limit_pct: 85, tooluniverse_limit_pct: 64, n: 25}
+- id: cluster1.gemma431b
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Gemma 4 31B
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round"
+  values: {marrvel_closed: 0.524, marrvel_gf: 1.000, genehop_closed: 0.093, genehop_gf: 0.815, geneturing_closed: 0.210, geneturing_gf: 0.891, rare_closed: 0.080, rare_gf: 0.600}
+- id: cluster1.qwen3827b
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Qwen 3.8 27B
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round"
+  values: {marrvel_closed: 0.333, marrvel_gf: 1.000, genehop_closed: 0.185, genehop_gf: 0.759, geneturing_closed: 0.229, geneturing_gf: 0.960, rare_closed: 0.000, rare_gf: 0.800}
+- id: cluster1.ornith122b
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Ornith 1.5 122B
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round"
+  caveat: "rare gain not quotable: closed-book rare ends at the time limit in 64% of cases"
+  values: {marrvel_closed: 0.429, marrvel_gf: 0.952, genehop_closed: 0.204, genehop_gf: 0.852, geneturing_closed: 0.223, geneturing_gf: 0.966, rare_closed: 0.000, rare_gf: 0.760, rare_closed_limit_pct: 64, rare_not_quotable: "yes"}
+- id: cluster1.nemotron120b
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Nemotron 3.5 Super 120B
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round"
+  caveat: "rare gain not quotable: closed-book rare ends at the time limit in 68% of cases; GeneTuring tool arm ran with 5 s extra per outside connection (20 of 175 at the limit)"
+  values: {marrvel_closed: 0.333, marrvel_gf: 0.952, genehop_closed: 0.352, genehop_gf: 0.778, geneturing_closed: 0.269, geneturing_gf: 0.869, rare_closed: 0.000, rare_gf: 0.800, rare_closed_limit_pct: 68, rare_not_quotable: "yes"}
+- id: cluster1.mistralsmall
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Mistral Small 3.2 24B
+  router: "0.13.17 to 0.14.5"
+  source: "docs/LOGBOOK.md 2026-11-23 00:40Z; experiments/2026-11-20-final/README.md, BIH cluster round"
+  caveat: "the model calls the gateway's call tool without a tool name and does not recover: a model limit"
+  values: {marrvel_closed: 0.381, marrvel_gf: 0.381, genehop_closed: 0.167, genehop_gf: 0.111, geneturing_closed: 0.220, geneturing_gf: 0.491, rare_closed: 0.120, rare_gf: 0.720, geneturing_failed_calls_pct: 54}
+- id: cluster1.gptoss20b
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: gpt-oss 20B
+  router: "0.13.17 to 0.14.5"
+  source: "docs/LOGBOOK.md 2026-11-23 01:14Z; experiments/2026-11-20-final/README.md, BIH cluster round"
+  caveat: "closed book gives no answer in 32% of rare and GeneTuring cases; GeneHop three-pass mean on router 0.14.9 is .630"
+  values: {marrvel_closed: 0.429, marrvel_gf: 0.810, genehop_closed: 0.278, genehop_gf: 0.741, geneturing_closed: 0.230, geneturing_gf: 0.850, rare_closed: 0.160, rare_gf: 0.600, genehop_gf_three_pass: 0.630, geneturing_gf_r0149: 0.861}
+- id: cluster1.museglimmer
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Muse Glimmer 30B
+  router: "0.13.17 to 0.14.5"
+  source: "docs/LOGBOOK.md 2026-11-23 04:23Z and 20:40Z; experiments/2026-11-20-final/README.md, BIH cluster round"
+  caveat: "closed-book rare at the 300 s limit in 76% of cases; with a 1,200 s limit it is .120, so the rare gain is .120 to .800"
+  values: {marrvel_closed: 0.476, marrvel_gf: 0.952, genehop_closed: 0.259, genehop_gf: 0.759, geneturing_closed: 0.267, geneturing_gf: 0.891, rare_closed: 0.000, rare_gf: 0.800, rare_closed_limit_pct: 76, rare_closed_long_limit: 0.120}
+- id: cluster1.granite
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Granite 4.2 30B
+  router: "0.13.17 to 0.14.5"
+  source: "docs/LOGBOOK.md 2026-11-23 08:34Z"
+  caveat: "rare gain not quotable: closed-book rare 0 of 25 with 40% no answer; closed-book GeneTuring 33% no answer"
+  values: {marrvel_closed: 0.286, marrvel_gf: 0.667, marrvel_diff: 0.381, marrvel_diff_lo: 0.095, marrvel_diff_hi: 0.667, genehop_closed: 0.056, genehop_gf: 0.704, genehop_diff: 0.648, genehop_diff_lo: 0.444, genehop_diff_hi: 0.833, geneturing_closed: 0.151, geneturing_gf: 0.873, geneturing_diff: 0.721, geneturing_diff_lo: 0.647, geneturing_diff_hi: 0.794, rare_closed: 0.000, rare_gf: 0.720, rare_diff: 0.720, rare_diff_lo: 0.520, rare_diff_hi: 0.880, rare_not_quotable: "yes"}
+- id: cluster1.nanbeige
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Nanbeige 4.3 33B
+  router: "0.14.5 (MARRVEL, GeneHop, rare) and 0.14.9 (GeneTuring)"
+  source: "docs/LOGBOOK.md 2026-11-23 16:45Z (gfbench.analysis)"
+  caveat: "rare gain not quotable: closed-book rare ends at the limit in 88% of cases"
+  values: {marrvel_closed: 0.238, marrvel_gf: 0.857, marrvel_diff: 0.619, marrvel_diff_lo: 0.429, marrvel_diff_hi: 0.810, genehop_closed: 0.056, genehop_gf: 0.852, genehop_diff: 0.796, genehop_diff_lo: 0.630, genehop_diff_hi: 0.926, geneturing_closed: 0.177, geneturing_gf: 0.920, geneturing_diff: 0.743, geneturing_diff_lo: 0.669, geneturing_diff_hi: 0.811, rare_closed: 0.080, rare_gf: 0.680, rare_diff: 0.600, rare_diff_lo: 0.360, rare_diff_hi: 0.800, rare_closed_limit_pct: 88, rare_not_quotable: "yes"}
+- id: cluster1.ornith35b
+  group: cluster_one_pass
+  split: dev
+  passes: 1
+  model: Ornith 1.5 35B
+  router: 0.14.5
+  source: "docs/LOGBOOK.md 2026-11-23 05:58Z"
+  caveat: "tool arm on GeneTuring only"
+  values: {geneturing_gf: 0.924, geneturing_n: 175, geneturing_failed_calls_pct: 15.5}
+- id: closed_book_limit
+  group: benchmark_validity
+  split: dev
+  passes: 1
+  source: "docs/LOGBOOK.md 2026-11-23 17:15Z, 20:10Z, 20:40Z; 2026-11-24 00:50Z"
+  caveat: "closed-book rare, 25 cases; a single generation call cut at the working-time limit; with the 1,200 s limit Nanbeige was still cut in 20 of 25 cases, so its closed-book level is not measurable on this hardware"
+  values: {nanbeige_cut_n: 22, museglimmer_cut_n: 19, gptoss20b_cut_n: 8, granite_cut_n: 2, mistralsmall_cut_n: 0, cases_n: 25, long_limit_s_n: 1200, gptoss20b_short: 0.160, gptoss20b_long: 0.040, gptoss20b_long_cut_n: 0, museglimmer_short: 0.000, museglimmer_long: 0.120, museglimmer_long_cut_n: 0, nanbeige_short: 0.080, geneturing_nanbeige_cut_n: 29, geneturing_granite_cut_n: 16, geneturing_gptoss20b_cut_n: 6, geneturing_museglimmer_cut_n: 4, nanbeige_long_cut_n: 20, nanbeige_long: 0.0}
+
+
+# ---- three-pass local panel on the frozen router 0.14.9 (analysis-backed) ----
+- id: local3.gemma431b.marrvel
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: Gemma 4 31B
+  suite: marrvel
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gemma4-31b
+  summary_suite: marrvel_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gemma4-31b/summary.json; job 32009796, one L40; docs/LOGBOOK.md 2026-11-24 14:10Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.4286, gf: 0.9683, diff_gf_closed: 0.5397, diff_gf_closed_lo: 0.3333, diff_gf_closed_hi: 0.746, n: 21, gf_limit_pct: 3.2, gf_failed_calls_pct: 6.2, gf_calls: 3.3, gf_tokens_k: 74, closed_tokens_k: 4.0, closed_truncated_pct: 19.0, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 2, runs_n: 63, closed_no_answer_pct: 0.0, closed_speed_tps: 58.0, gf_speed_tps: 35.7}
+- id: local3.gemma431b.genehop
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: Gemma 4 31B
+  suite: genehop
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gemma4-31b
+  summary_suite: genehop_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gemma4-31b/summary.json; job 32009796, one L40; docs/LOGBOOK.md 2026-11-24 14:10Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.1173, gf: 0.8704, diff_gf_closed: 0.7531, diff_gf_closed_lo: 0.5926, diff_gf_closed_hi: 0.9012, n: 27, gf_limit_pct: 1.2, gf_failed_calls_pct: 5.2, gf_calls: 6.4, gf_tokens_k: 140, closed_tokens_k: 2.3, closed_truncated_pct: 7.4, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 1, runs_n: 81, closed_no_answer_pct: 0.0, closed_speed_tps: 51.9, gf_speed_tps: 33.4}
+- id: local3.gemma431b.geneturing
+  group: cluster_frozen_router
+  split: dev
+  passes: 1
+  model: Gemma 4 31B
+  suite: geneturing
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gemma4-31b
+  summary_suite: geneturing_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gemma4-31b/summary.json; job 32009796, one L40; docs/LOGBOOK.md 2026-11-24 14:10Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.1986, gf: 0.88, diff_gf_closed: 0.6814, diff_gf_closed_lo: 0.6057, diff_gf_closed_hi: 0.7557, n: 175, gf_limit_pct: 6.3, gf_failed_calls_pct: 11.4, gf_calls: 4.2, gf_tokens_k: 89, closed_tokens_k: 3.2, closed_truncated_pct: 16.6, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 11, runs_n: 175, closed_no_answer_pct: 18.9, closed_speed_tps: 53.9, gf_speed_tps: 31.1}
+- id: local3.gemma431b.rare
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: Gemma 4 31B
+  suite: rare
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gemma4-31b
+  summary_suite: rare_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gemma4-31b/summary.json; job 32009796, one L40; docs/LOGBOOK.md 2026-11-24 14:10Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.12, gf: 0.5467, diff_gf_closed: 0.4267, diff_gf_closed_lo: 0.1867, diff_gf_closed_hi: 0.6533, n: 25, gf_limit_pct: 18.7, gf_failed_calls_pct: 2.1, gf_calls: 7.1, gf_tokens_k: 232, closed_tokens_k: 7.1, closed_truncated_pct: 8.0, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 14, runs_n: 75, closed_no_answer_pct: 8.0, closed_speed_tps: 63.1, gf_speed_tps: 43.2, skill_loaded_n: 54}
+- id: local3.gptoss120b.marrvel
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: gpt-oss 120B
+  suite: marrvel
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gpt-oss-120b
+  summary_suite: marrvel_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gpt-oss-120b/summary.json; job 32009797, one H200; docs/LOGBOOK.md 2026-11-24 03:50Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.4762, gf: 0.8889, diff_gf_closed: 0.4127, diff_gf_closed_lo: 0.2063, diff_gf_closed_hi: 0.619, n: 21, gf_limit_pct: 0.0, gf_failed_calls_pct: 10.3, gf_calls: 3.2, gf_tokens_k: 65, closed_tokens_k: 0.5, closed_truncated_pct: 0.0, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 0, runs_n: 63, closed_no_answer_pct: 0.0, closed_speed_tps: 72.7, gf_speed_tps: 58.7}
+- id: local3.gptoss120b.genehop
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: gpt-oss 120B
+  suite: genehop
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gpt-oss-120b
+  summary_suite: genehop_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gpt-oss-120b/summary.json; job 32009797, one H200; docs/LOGBOOK.md 2026-11-24 03:50Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.4259, gf: 0.8272, diff_gf_closed: 0.4012, diff_gf_closed_lo: 0.2099, diff_gf_closed_hi: 0.5926, n: 27, gf_limit_pct: 0.0, gf_failed_calls_pct: 2.3, gf_calls: 3.2, gf_tokens_k: 62, closed_tokens_k: 0.7, closed_truncated_pct: 0.0, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 0, runs_n: 81, closed_no_answer_pct: 0.0, closed_speed_tps: 71.4, gf_speed_tps: 57.6}
+- id: local3.gptoss120b.geneturing
+  group: cluster_frozen_router
+  split: dev
+  passes: 1
+  model: gpt-oss 120B
+  suite: geneturing
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gpt-oss-120b
+  summary_suite: geneturing_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gpt-oss-120b/summary.json; job 32009797, one H200; docs/LOGBOOK.md 2026-11-24 03:50Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.2743, gf: 0.9186, diff_gf_closed: 0.6443, diff_gf_closed_lo: 0.5714, diff_gf_closed_hi: 0.7171, n: 175, gf_limit_pct: 0.0, gf_failed_calls_pct: 11.4, gf_calls: 3.0, gf_tokens_k: 58, closed_tokens_k: 0.5, closed_truncated_pct: 0.0, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 0, runs_n: 175, closed_no_answer_pct: 29.7, closed_speed_tps: 74.2, gf_speed_tps: 57.7}
+- id: local3.gptoss120b.rare
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: gpt-oss 120B
+  suite: rare
+  router: 0.14.9
+  summary: results/dev-r0149_cluster_gpt-oss-120b
+  summary_suite: rare_core
+  source: "gfbench.analysis, results/dev-r0149_cluster_gpt-oss-120b/summary.json; job 32009797, one H200; docs/LOGBOOK.md 2026-11-24 03:50Z"
+  caveat: "development items; router as served (skill tool listed); closed-book arm had no case at a limit"
+  values: {closed: 0.08, gf: 0.8, diff_gf_closed: 0.72, diff_gf_closed_lo: 0.5467, diff_gf_closed_hi: 0.8667, n: 25, gf_limit_pct: 0.0, gf_failed_calls_pct: 21.1, gf_calls: 4.1, gf_tokens_k: 84, closed_tokens_k: 3.3, closed_truncated_pct: 0.0, closed_limit_pct: 0.0, closed_limit_n: 0, gf_limit_n: 0, runs_n: 75, closed_no_answer_pct: 1.3, closed_speed_tps: 74.8, gf_speed_tps: 56.1}
+- id: local3.gemma431b.rare_skill_cost
+  group: cluster_frozen_router
+  split: dev
+  passes: 3
+  model: Gemma 4 31B
+  suite: rare
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-24 14:10Z (hand bootstrap over 25 items)"
+  caveat: "development items; pooled runs with the skill tool listed against runs with skills hidden; the third run with the tool was part of the model panel on another node (speed within 6%) and was not planned for this comparison, so this is supporting evidence, not a pre-specified test; one of the runs with the tool used a local stand-in on router 0.14.5"
+  values: {all_off: 0.693, all_tool: 0.582, all_diff: -0.111, all_diff_lo: -0.202, all_diff_hi: -0.031, live_off: 0.720, live_tool: 0.593, live_diff: -0.127, live_diff_lo: -0.233, live_diff_hi: -0.033, tool_runs_n: 3, off_runs_n: 2, panel_run: 0.547, panel_loaded_n: 54, cases_n: 75, n: 25}
+
+# ---- skills ----
+- id: skill.phenotype.heldout.gemma431b
+  group: skills
+  split: heldout
+  passes: 3
+  model: Gemma 4 31B
+  suite: rare
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round, held-out table"
+  caveat: "frozen skill 0bac2ea8, text in front of the prompt"
+  values: {none: 0.573, skill: 0.813, diff: 0.240, diff_lo: 0.080, diff_hi: 0.400, n: 25, samples_n: 75, none_tool_call_n: 75, skill_tool_call_n: 75, none_ranking_call_n: 72, skill_ranking_call_n: 72}
+  mechanism_source: "automated count over logs/cluster/charite-rare-heldout-gemma4-31b (samples = 25 cases x 3 passes; ranking = a call of hpo_score_genes_for_phenotypes, direct or through call_tool), 2026-11-25, totals only"
+- id: skill.phenotype.dev.gemma431b
+  group: skills
+  split: dev
+  passes: 3
+  model: Gemma 4 31B (local)
+  suite: rare
+  router: 0.13.14
+  source: "experiments/2026-11-20-final/README.md, Fleet change check and skill tests"
+  caveat: "development items the skill was written on"
+  values: {none: 0.667, skill: 0.827, diff: 0.160, diff_lo: 0.053, diff_hi: 0.280, none_calls: 8.2, skill_calls: 3.7, none_tokens_k: 272, skill_tokens_k: 119, none_limit_pct: 20, skill_limit_pct: 5, n: 25}
+- id: skill.phenotype.heldout.opus55
+  group: subscription_client
+  split: heldout
+  passes: 1
+  model: Claude Opus 5.5 (subscription command-line client)
+  suite: rare
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 21:25Z (hand bootstrap, totals only)"
+  caveat: "separate condition, not pooled with API or cluster arms; without the skill 15 of 25 cases were answered without a tool call"
+  values: {none: 0.720, skill: 0.920, diff: 0.200, diff_lo: 0.080, diff_hi: 0.360, none_no_tool_call_n: 15, none_turns: 1, skill_turns: 3, n: 25, none_tool_call_n: 10, skill_tool_call_n: 25}
+  mechanism_source: "automated count over logs/2026-11-23-cli-heldout/claude-opus-5-5 (a case with a tool call = more than one client turn), 2026-11-25, totals only; the client ran with --output-format json, which does not record tool names, so ranking-tool calls are not available for this arm"
+- id: skill.somatic.heldout.opus55
+  group: subscription_client
+  split: heldout
+  passes: 1
+  model: Claude Opus 5.5 (subscription command-line client)
+  suite: somatic
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 21:25Z"
+  caveat: "at the ceiling in both arms; separate condition"
+  values: {none: 1.000, skill: 1.000, diff: 0.000, n: 16, cases_total_n: 82}
+- id: skill.somatic.heldout.gptoss120b
+  group: skills
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B
+  suite: somatic
+  router: 0.13.17
+  source: "docs/LOGBOOK.md 2026-11-22 19:25Z; results/skills-heldout_somatic_gpt-oss-120b"
+  caveat: "frozen skill f3d19e6d; interval includes zero"
+  values: {none: 0.688, skill: 0.812, diff: 0.125, diff_lo: -0.083, diff_hi: 0.333, none_calls: 3.7, skill_calls: 7.5, none_tokens_k: 68, skill_tokens_k: 161, n: 16}
+- id: skill.somatic.heldout.gemma431b
+  group: skills
+  split: heldout
+  passes: 3
+  model: Gemma 4 31B
+  suite: somatic
+  router: "0.13.17 with a backend deploy during the last part of both arms"
+  source: "docs/LOGBOOK.md 2026-11-22 19:25Z; results/skills-heldout_somatic_gemma4-31b"
+  caveat: "frozen skill f3d19e6d; interval includes zero"
+  values: {none: 0.875, skill: 0.896, diff: 0.021, diff_lo: -0.062, diff_hi: 0.104, none_calls: 6.8, skill_calls: 8.2, none_tokens_k: 171, skill_tokens_k: 124, n: 16}
+- id: skill.somatic.dev
+  group: skills
+  split: dev
+  passes: 1
+  suite: somatic
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round, skill arms on development items"
+  caveat: "skill version 18bcdac8, development items the skill was tuned on; Gemma arm with 6 of 34 cases at the time limit"
+  values: {gptoss120b_none: 0.676, gptoss120b_skill: 0.941, gptoss120b_closed: 0.676, gemma431b_none: 0.941, gemma431b_skill: 0.853, n: 34}
+- id: skill.reportreview.heldout.gemma431b_local
+  group: skills
+  split: heldout
+  passes: 1
+  model: Gemma 4 31B (local)
+  suite: reportreview
+  router: 0.13.14
+  source: "experiments/2026-11-20-final/README.md, Report-review skill"
+  caveat: "the development gain did not transfer; the skill costs 64% more tokens"
+  values: {none: 0.883, skill: 0.825, diff: -0.058, diff_lo: -0.225, diff_hi: 0.075, reports_n: 10, planted_errors_n: 23, controls_n: 3, none_tokens_k: 128, skill_tokens_k: 210, more_tokens_pct: 64}
+- id: skill.reportreview.dev.gemma431b_local
+  group: skills
+  split: dev
+  passes: 1
+  model: Gemma 4 31B (local)
+  suite: reportreview
+  router: 0.13.14
+  source: "experiments/2026-11-20-final/README.md, Report-review skill"
+  caveat: "versions v2 to v4 were written against named development errors; v1 is the least fitted estimate"
+  values: {none: 0.782, v1: 0.873, v1_diff: 0.092, v1_diff_lo: 0.008, v1_diff_hi: 0.175, v4: 0.923, v4_diff: 0.142, v4_diff_lo: 0.058, v4_diff_hi: 0.233, reports_n: 20, planted_errors_n: 53}
+- id: skill.reportreview.heldout.sets23
+  group: skills
+  split: heldout
+  passes: 1
+  suite: reportreview
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round, held-out table"
+  caveat: "skill 3c845092, per-report score, held-out sets 2 and 3; no supported benefit"
+  values: {gemma431b_set2_diff: -0.042, gemma431b_set2_diff_lo: -0.142, gemma431b_set2_diff_hi: 0.050, gemma431b_set3_diff: 0.108, gemma431b_set3_diff_lo: 0.000, gemma431b_set3_diff_hi: 0.208, gptoss120b_set2_diff: 0.042, gptoss120b_set2_diff_lo: -0.167, gptoss120b_set2_diff_hi: 0.250, gptoss120b_set3_diff: -0.179, gptoss120b_set3_diff_lo: -0.492, gptoss120b_set3_diff_hi: 0.100}
+- id: skill.literature.dev
+  group: skills
+  split: dev
+  passes: 1
+  suite: literature
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round, skill arms on development items"
+  caveat: "skill 08aafc18, development items the skill was tuned on; not frozen, no held-out run"
+  values: {gemma431b_closed: 0.447, gemma431b_none: 0.894, gemma431b_skill: 0.957, gptoss120b_closed: 0.468, gptoss120b_none: 0.681, gptoss120b_skill: 0.766, n: 47}
+- id: skill.laysummary.dev
+  group: skills
+  split: dev
+  passes: 1
+  suite: laysummary
+  router: 0.13.15
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round, skill arms on development items"
+  caveat: "skill d301c361, 16 items, near ceiling, tuned on"
+  values: {gemma431b_none: 0.942, gemma431b_skill: 0.975, gptoss120b_none: 0.881, gptoss120b_skill: 0.947, n: 16}
+- id: skill.classification.dev.text_in_prompt
+  group: skills
+  split: dev
+  passes: 1
+  suite: classification
+  router: "0.13.15 and 0.13.17"
+  source: "experiments/2026-11-20-final/README.md, Charité cluster round; docs/LOGBOOK.md 2026-11-22 15:00Z"
+  caveat: "development variants the skill was tuned on; with all tools the expert-panel class can be looked up"
+  values: {gemma431b_none: 0.871, gptoss120b_none: 0.814, skill: 1.000, new_fleet_none: 0.857, new_fleet_diff: 0.143, new_fleet_diff_lo: 0.063, new_fleet_diff_hi: 0.238, new_fleet_n: 63, withheld_none: 0.500, withheld_skill_min: 0.26, withheld_skill_max: 0.39, n: 70}
+- id: skill.classification.dev.live_r0149
+  group: skill_delivery
+  split: dev
+  passes: 1
+  model: Gemma 4 31B
+  suite: classification
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 16:45Z (hand bootstrap over items)"
+  caveat: "development variants the skill was tuned on; same node, equal generation speed"
+  values: {skills_off: 0.900, live: 1.000, diff: 0.100, diff_lo: 0.029, diff_hi: 0.171, loaded_n: 70, n: 70, skills_off_calls: 9.0, live_calls: 4.6, skills_off_tokens_k: 188, live_tokens_k: 122}
+- id: skill_delivery.classification.gemma431b
+  group: skill_delivery
+  split: dev
+  passes: 1
+  model: Gemma 4 31B
+  suite: classification
+  router: 0.14.5
+  source: "docs/LOGBOOK.md 2026-11-23 00:40Z to 05:58Z; experiments/2026-11-20-final/README.md, BIH cluster round"
+  caveat: "70 development variants the skill was tuned on; differences against skills off, hand bootstrap; the gain of the listed-tools arm with zero loads is pass-to-pass noise"
+  values: {skills_off: 0.829, skills_off_calls: 9.0, skills_off_tokens_k: 195, pointer: 0.871, pointer_loaded_n: 0, pointer_diff: 0.043, pointer_diff_lo: -0.043, pointer_diff_hi: 0.129, instructions: 0.886, instructions_loaded_n: 0, instructions_diff: 0.057, instructions_diff_lo: -0.043, instructions_diff_hi: 0.171, listed: 0.943, listed_loaded_n: 0, listed_diff: 0.114, listed_diff_lo: 0.029, listed_diff_hi: 0.200, short_tool: 0.800, short_tool_loaded_n: 5, short_tool_diff: -0.029, longer_tool: 1.000, longer_tool_loaded_n: 70, longer_tool_calls: 4.5, longer_tool_tokens_k: 117, host_style_tool: 1.000, host_style_tool_loaded_n: 70, host_style_tool_calls: 4.1, host_style_tool_tokens_k: 106, host_tool: 1.000, host_tool_loaded_n: 70, host_tool_calls: 4.6, host_tool_tokens_k: 120, tool_diff: 0.171, tool_diff_lo: 0.086, tool_diff_hi: 0.257, pushed: 1.000, pushed_calls: 3.4, pushed_tokens_k: 77, n: 70}
+- id: skill_delivery.classification.gptoss120b
+  group: skill_delivery
+  split: dev
+  passes: 1
+  model: gpt-oss 120B
+  suite: classification
+  router: 0.14.5
+  source: "docs/LOGBOOK.md 2026-11-23 02:00Z to 05:58Z; experiments/2026-11-20-final/README.md, BIH cluster round"
+  caveat: "70 development variants the skill was tuned on; differences against the unchanged arm, hand bootstrap"
+  values: {as_is: 0.857, as_is_calls: 3.7, as_is_tokens_k: 63, listed: 0.886, listed_loaded_n: 1, pushed: 0.914, pushed_diff: 0.057, pushed_diff_lo: -0.043, pushed_diff_hi: 0.157, short_tool: 0.929, short_tool_loaded_n: 8, short_tool_diff: 0.071, short_tool_diff_lo: 0.000, short_tool_diff_hi: 0.157, longer_tool: 0.929, longer_tool_loaded_n: 30, longer_tool_diff: 0.071, longer_tool_diff_lo: -0.029, longer_tool_diff_hi: 0.171, host_style_tool: 0.971, host_style_tool_loaded_n: 44, host_style_tool_diff: 0.114, host_style_tool_diff_lo: 0.043, host_style_tool_diff_hi: 0.186, host_style_tool_p: 0.008, n: 70}
+- id: skill_delivery.rare.gptoss120b
+  group: skill_delivery
+  split: dev
+  passes: 3
+  model: gpt-oss 120B
+  suite: rare
+  router: 0.14.5
+  source: "docs/LOGBOOK.md 2026-11-23 06:30Z to 07:43Z"
+  values: {skills_off: 0.733, tool: 0.787, tool_loaded_n: 0, tool_diff: 0.053, tool_diff_lo: -0.013, tool_diff_hi: 0.133, tool_plus_sentence: 0.760, tool_plus_sentence_loaded_n: 7, tool_plus_sentence_diff: 0.027, tool_plus_sentence_diff_lo: -0.040, tool_plus_sentence_diff_hi: 0.107, cases_n: 75, n: 25}
+- id: skill_delivery.rare.gemma431b_standin
+  group: skill_delivery
+  split: dev
+  passes: 3
+  model: Gemma 4 31B
+  suite: rare
+  router: 0.14.5
+  source: "docs/LOGBOOK.md 2026-11-23 08:56Z and 14:35Z"
+  caveat: "confounded: an old skill pointer in one tool description suppressed loading (2 of 75)"
+  values: {skills_off: 0.667, tool: 0.560, tool_loaded_n: 2, tool_diff: -0.107, tool_diff_lo: -0.240, tool_diff_hi: 0.013, cases_n: 75, n: 25}
+- id: skill_delivery.rare.gemma431b_live
+  group: skill_delivery
+  split: dev
+  passes: 3
+  model: Gemma 4 31B
+  suite: rare
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 14:35Z and 18:25Z (hand bootstrap over 25 items)"
+  caveat: "known limit: on this router the phenotype skill, current or revised, gives this model no gain on development cases; within this pre-specified test a loss of .04 to .08 could not be separated from noise with 25 cases; a later pooled comparison with one more run (local3.gemma431b.rare_skill_cost, 2026-11-24) has an interval below zero"
+  values: {skills_off: 0.720, skills_off_calls: 6.9, skills_off_tokens_k: 231, live: 0.640, live_loaded_n: 55, live_calls: 8.0, live_tokens_k: 256, live_diff: -0.080, live_diff_lo: -0.173, live_diff_hi: 0.000, loaded_acc: 0.709, loaded_acc_off_same_cases: 0.758, unlisted: 0.680, unlisted_loaded_n: 0, unlisted_calls: 6.8, unlisted_diff: -0.040, unlisted_diff_lo: -0.133, unlisted_diff_hi: 0.040, revised: 0.640, revised_loaded_n: 57, revised_calls: 7.2, revised_diff: -0.080, revised_diff_lo: -0.213, revised_diff_hi: 0.040, pooled_off: 0.693, pooled_tool: 0.600, pooled_diff: -0.093, pooled_diff_lo: -0.187, pooled_diff_hi: -0.013, cases_n: 75, n: 25, skills_off_ranking_calls: 0.97, live_ranking_calls: 0.97, unlisted_ranking_calls: 0.97, revised_ranking_calls: 0.99, discarded_arm_cut_n: 25, discarded_arm_speed_tps: 22.7, reference_arm_speed_tps: 44.3}
+- id: skill_delivery.genehop.gptoss20b
+  group: skill_delivery
+  split: dev
+  passes: 3
+  model: gpt-oss 20B
+  suite: genehop
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 14:55Z"
+  caveat: "the skill tool was listed and never loaded"
+  values: {skills_off: 0.630, skills_on: 0.605, skills_on_loaded_n: 0, diff: -0.025, diff_lo: -0.130, diff_hi: 0.074, cases_n: 81, n: 27}
+
+# ---- failed calls ----
+- id: failed_calls.mistralsmall
+  group: failed_calls
+  split: dev
+  passes: 1
+  model: Mistral Small 3.2 24B
+  suite: geneturing
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 15:10Z"
+  values: {calls_n: 659, client_rejected_n: 310, router_errors_n: 68, router_data_misses_n: 66, call_tool_without_name_n: 261, query_only_n: 238, repeated_n: 176, submitted_n: 68, stopped_n: 16, call_tool_success_n: 0, failed_calls_pct: 57.4, geneturing_old: 0.491, geneturing_new: 0.429, genehop_old: 0.111, genehop_new: 0.167, call_tool_without_name_before_n: 219}
+- id: failed_calls.gptoss20b
+  group: failed_calls
+  split: dev
+  passes: 1
+  model: gpt-oss 20B
+  suite: geneturing
+  router: 0.14.9
+  source: "docs/LOGBOOK.md 2026-11-23 01:14Z and 13:20Z"
+  values: {calls_n: 715, failed_n: 147, failed_calls_pct: 20.6, client_rejected_n: 63, direct_unlisted_n: 50, router_errors_n: 84, router_data_misses_n: 80, old_run_calls_n: 1067, old_run_direct_unlisted_n: 116, geneturing_old: 0.850, geneturing_new: 0.861, geneturing_diff: 0.011, geneturing_diff_lo: -0.046, geneturing_diff_hi: 0.069}
+
+# ---- additions for the manuscript revision (2026-11-23) ----
+- id: web_arm.dev
+  group: benchmark_validity
+  split: dev
+  passes: 3
+  source: "experiments/2026-11-19-phase0-core/README.md, web search with benchmark-file hosts excluded; docs/LOGBOOK.md lines 380-388 and 424-428"
+  caveat: "earlier experiment (2026-11-19) on an earlier version of the system, run before the held-out split on all 21 MARRVEL and 50 GeneHop items, totals only; open web search retrieved the published answer files (6 of 63 MARRVEL samples cite one), so only the arm with 11 code and dataset hosts excluded is a baseline; the open and blocked arms use different search engines"
+  values: {marrvel_luna_closed: 0.540, marrvel_luna_web_open: 0.889, marrvel_luna_web_blocked: 0.508, marrvel_luna_gf: 0.810, marrvel_luna_diff_gf_web: 0.302, marrvel_luna_diff_gf_web_lo: 0.079, marrvel_luna_diff_gf_web_hi: 0.524, marrvel_haiku_closed: 0.476, marrvel_haiku_web_open: 0.603, marrvel_haiku_web_blocked: 0.460, marrvel_haiku_gf: 0.714, marrvel_haiku_diff_gf_web: 0.254, marrvel_haiku_diff_gf_web_lo: 0.048, marrvel_haiku_diff_gf_web_hi: 0.460, genehop_luna_closed: 0.623, genehop_luna_web_open: 0.947, genehop_luna_web_blocked: 0.843, genehop_luna_gf: 0.767, genehop_luna_diff_gf_web: -0.077, genehop_luna_diff_gf_web_lo: -0.193, genehop_luna_diff_gf_web_hi: 0.033, genehop_haiku_closed: 0.473, genehop_haiku_web_open: 0.820, genehop_haiku_web_blocked: 0.863, genehop_haiku_gf: 0.657, genehop_haiku_diff_gf_web: -0.207, genehop_haiku_diff_gf_web_lo: -0.337, genehop_haiku_diff_gf_web_hi: -0.080, blocked_hosts_n: 11, marrvel_items_n: 21, genehop_items_n: 50, leak_samples_n: 6, leak_samples_of_n: 63, omim_cited_n: 264, omim_cited_of_n: 300}
+- id: contamination
+  group: benchmark_validity
+  split: dev
+  source: "experiments/2026-11-20-final/README.md, Failure triage (contamination note)"
+  caveat: "one literature search returned a passage that quotes a development question with its answer; one model's pass rests on it"
+  values: {leaked_items_n: 1}
+- id: provenance.heldout.haiku55
+  group: provenance
+  split: heldout
+  model: Claude Haiku 5.5
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/provenance_check.py (frozen bea4df1) --split heldout logs/2026-11-20-final-heldout/*; docs/LOGBOOK.md 2026-11-25; totals only"
+  caveat: "GeneFoundry arms of the main held-out run (GeneHop and patient gene detection 3 passes, GeneTuring 1 pass). n = answers stating at least one fact (abstentions left out). grounded = every key token of the answer occurs in a data-tool result of the same sample; traceable = and in a result carrying a record identifier or data release; grounded_control = the answer against another item's tool results (chance level); cited is fixed by the answer format (rare answers are Ensembl ids; other formats leave no room for an identifier) and is not model behaviour. A one-character answer (chromosome) is grounded almost by chance"
+  values: {genehop_n: 69, genehop_grounded: 1.0, genehop_traceable: 0.319, genehop_cited: 0.029, genehop_grounded_control: 0.0, genehop_correct_n: 64, genehop_correct_grounded: 1.0, genehop_correct_traceable: 0.312, geneturing_n: 150, geneturing_grounded: 1.0, geneturing_traceable: 0.68, geneturing_cited: 0.027, geneturing_grounded_control: 0.02, geneturing_correct_n: 131, geneturing_correct_grounded: 1.0, geneturing_correct_traceable: 0.664, rare_n: 75, rare_grounded: 1.0, rare_traceable: 1.0, rare_cited: 1.0, rare_grounded_control: 0.0, rare_correct_n: 65, rare_correct_grounded: 1.0, rare_correct_traceable: 1.0}
+- id: provenance.heldout.gpt6luna
+  group: provenance
+  split: heldout
+  model: GPT-6 Luna
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/provenance_check.py (frozen bea4df1) --split heldout logs/2026-11-20-final-heldout/*; docs/LOGBOOK.md 2026-11-25; totals only"
+  caveat: "GeneFoundry arms of the main held-out run (GeneHop and patient gene detection 3 passes, GeneTuring 1 pass). n = answers stating at least one fact (abstentions left out). grounded = every key token of the answer occurs in a data-tool result of the same sample; traceable = and in a result carrying a record identifier or data release; grounded_control = the answer against another item's tool results (chance level); cited is fixed by the answer format (rare answers are Ensembl ids; other formats leave no room for an identifier) and is not model behaviour. A one-character answer (chromosome) is grounded almost by chance"
+  values: {genehop_n: 68, genehop_grounded: 1.0, genehop_traceable: 1.0, genehop_cited: 0.0, genehop_grounded_control: 0.0, genehop_correct_n: 60, genehop_correct_grounded: 1.0, genehop_correct_traceable: 1.0, geneturing_n: 148, geneturing_grounded: 1.0, geneturing_traceable: 0.736, geneturing_cited: 0.007, geneturing_grounded_control: 0.014, geneturing_correct_n: 135, geneturing_correct_grounded: 1.0, geneturing_correct_traceable: 0.719, rare_n: 75, rare_grounded: 1.0, rare_traceable: 1.0, rare_cited: 1.0, rare_grounded_control: 0.0, rare_correct_n: 64, rare_correct_grounded: 1.0, rare_correct_traceable: 1.0}
+- id: provenance.heldout.gptoss120b
+  group: provenance
+  split: heldout
+  model: gpt-oss 120B (hosted)
+  router: 0.13.12
+  source: "experiments/2026-11-20-final/provenance_check.py (frozen bea4df1) --split heldout logs/2026-11-20-final-heldout/*; docs/LOGBOOK.md 2026-11-25; totals only"
+  caveat: "GeneFoundry arms of the main held-out run (GeneHop and patient gene detection 3 passes, GeneTuring 1 pass). n = answers stating at least one fact (abstentions left out). grounded = every key token of the answer occurs in a data-tool result of the same sample; traceable = and in a result carrying a record identifier or data release; grounded_control = the answer against another item's tool results (chance level); cited is fixed by the answer format (rare answers are Ensembl ids; other formats leave no room for an identifier) and is not model behaviour. A one-character answer (chromosome) is grounded almost by chance"
+  values: {genehop_n: 69, genehop_grounded: 1.0, genehop_traceable: 0.87, genehop_cited: 0.0, genehop_grounded_control: 0.0, genehop_correct_n: 55, genehop_correct_grounded: 1.0, genehop_correct_traceable: 0.891, geneturing_n: 145, geneturing_grounded: 0.993, geneturing_traceable: 0.628, geneturing_cited: 0.007, geneturing_grounded_control: 0.007, geneturing_correct_n: 124, geneturing_correct_grounded: 1.0, geneturing_correct_traceable: 0.653, rare_n: 75, rare_grounded: 1.0, rare_traceable: 1.0, rare_cited: 1.0, rare_grounded_control: 0.0, rare_correct_n: 60, rare_correct_grounded: 1.0, rare_correct_traceable: 1.0}
+- id: spread.heldout.rare
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 25, gf_model_range: 0.0667, marrvel_mcp_model_range: 0.4, diff_range_marrvel_mcp: 0.3333, diff_range_marrvel_mcp_lo: 0.1333, diff_range_marrvel_mcp_hi: 0.48, tooluniverse_model_range: 0.5867, diff_range_tooluniverse: 0.52, diff_range_tooluniverse_lo: 0.2933, diff_range_tooluniverse_hi: 0.6667}
+- id: variance.heldout.rare
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.6557, server_share_lo: 0.4496, server_share_hi: 0.788, model_share: 0.222, model_share_lo: 0.1046, model_share_hi: 0.3931, interaction_share: 0.1223, interaction_share_lo: 0.0674, interaction_share_hi: 0.2198, p_server_gt_model: 0.989, server_share_loo_min: 0.1684, server_share_loo_max: 0.866, server_share_with_closed: 0.7764, server_share_with_closed_lo: 0.64, server_share_with_closed_hi: 0.8584, model_share_with_closed: 0.1242, model_share_with_closed_lo: 0.0571, model_share_with_closed_hi: 0.2283, interaction_share_with_closed: 0.0994, interaction_share_with_closed_lo: 0.0694, interaction_share_with_closed_hi: 0.1636, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.4453, server_share_with_closed_loo_max: 0.9391}
+- id: spread.heldout.genehop
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 23, gf_model_range: 0.087, marrvel_mcp_model_range: 0.1812, diff_range_marrvel_mcp: 0.0942, diff_range_marrvel_mcp_lo: -0.058, diff_range_marrvel_mcp_hi: 0.2319, tooluniverse_model_range: 0.2899, diff_range_tooluniverse: 0.2029, diff_range_tooluniverse_lo: 0.029, diff_range_tooluniverse_hi: 0.348}
+- id: variance.heldout.genehop
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.5866, server_share_lo: 0.3819, server_share_hi: 0.7276, model_share: 0.2628, model_share_lo: 0.1127, model_share_hi: 0.409, interaction_share: 0.1506, interaction_share_lo: 0.0444, interaction_share_hi: 0.3629, p_server_gt_model: 0.9797, server_share_loo_min: 0.0037, server_share_loo_max: 0.768, server_share_with_closed: 0.7422, server_share_with_closed_lo: 0.5082, server_share_with_closed_hi: 0.8614, model_share_with_closed: 0.1859, model_share_with_closed_lo: 0.063, model_share_with_closed_hi: 0.3543, interaction_share_with_closed: 0.0719, interaction_share_with_closed_lo: 0.0294, interaction_share_with_closed_hi: 0.1974, p_server_gt_model_with_closed: 0.9979, server_share_with_closed_loo_min: 0.4804, server_share_with_closed_loo_max: 0.8774}
+- id: spread.heldout.geneturing
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 175, gf_model_range: 0.0714, marrvel_mcp_model_range: 0.0276, diff_range_marrvel_mcp: -0.0438, diff_range_marrvel_mcp_lo: -0.0924, diff_range_marrvel_mcp_hi: 0.0114, tooluniverse_model_range: 0.0914, diff_range_tooluniverse: 0.02, diff_range_tooluniverse_lo: -0.0324, diff_range_tooluniverse_hi: 0.0752}
+- id: variance.heldout.geneturing
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.4914, server_share_lo: 0.1418, server_share_hi: 0.7398, model_share: 0.2687, model_share_lo: 0.1017, model_share_hi: 0.5211, interaction_share: 0.24, interaction_share_lo: 0.0881, interaction_share_hi: 0.5017, p_server_gt_model: 0.7932, server_share_loo_min: 0.0062, server_share_loo_max: 0.6535, server_share_with_closed: 0.9885, server_share_with_closed_lo: 0.9747, server_share_with_closed_hi: 0.9941, model_share_with_closed: 0.0064, model_share_with_closed_lo: 0.0024, model_share_with_closed_hi: 0.0139, interaction_share_with_closed: 0.0051, interaction_share_with_closed_lo: 0.0019, interaction_share_with_closed_hi: 0.0142, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.4914, server_share_with_closed_loo_max: 0.9937}
+- id: spread.dev.marrvel
+  group: mechanism
+  split: dev
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/dev_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 21, gf_model_range: 0.0794, marrvel_mcp_model_range: 0.0476, diff_range_marrvel_mcp: -0.0317, diff_range_marrvel_mcp_lo: -0.1746, diff_range_marrvel_mcp_hi: 0.0, tooluniverse_model_range: 0.0952, diff_range_tooluniverse: 0.0159, diff_range_tooluniverse_lo: -0.1429, diff_range_tooluniverse_hi: 0.127}
+- id: variance.dev.marrvel
+  group: mechanism
+  split: dev
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse; results/dev_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.3285, server_share_lo: 0.0976, server_share_hi: 0.5823, model_share: 0.6209, model_share_lo: 0.2344, model_share_hi: 0.7096, interaction_share: 0.0505, interaction_share_lo: 0.0385, interaction_share_hi: 0.4502, p_server_gt_model: 0.224, server_share_loo_min: 0.1445, server_share_loo_max: 0.8235, server_share_with_closed: 0.9683, server_share_with_closed_lo: 0.8418, server_share_with_closed_hi: 0.9871, model_share_with_closed: 0.0162, model_share_with_closed_lo: 0.0037, model_share_with_closed_hi: 0.0703, interaction_share_with_closed: 0.0156, interaction_share_with_closed_lo: 0.0045, interaction_share_with_closed_hi: 0.1143, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.3285, server_share_with_closed_loo_max: 0.9888}
+- id: spread.heldout.rare_with_biomcp
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 25, gf_model_range: 0.0667, marrvel_mcp_model_range: 0.4, diff_range_marrvel_mcp: 0.3333, diff_range_marrvel_mcp_lo: 0.1333, diff_range_marrvel_mcp_hi: 0.48, tooluniverse_model_range: 0.5867, diff_range_tooluniverse: 0.52, diff_range_tooluniverse_lo: 0.2933, diff_range_tooluniverse_hi: 0.6667, biomcp_model_range: 0.04, diff_range_biomcp: -0.0267, diff_range_biomcp_lo: -0.16, diff_range_biomcp_hi: 0.0933}
+- id: variance.heldout.rare_with_biomcp
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.783, server_share_lo: 0.6605, server_share_hi: 0.8599, model_share: 0.1143, model_share_lo: 0.0503, model_share_hi: 0.2104, interaction_share: 0.1027, interaction_share_lo: 0.0683, interaction_share_hi: 0.1638, p_server_gt_model: 1.0, server_share_loo_min: 0.4583, server_share_loo_max: 0.9489, server_share_with_closed: 0.8168, server_share_with_closed_lo: 0.7024, server_share_with_closed_hi: 0.8827, model_share_with_closed: 0.088, model_share_with_closed_lo: 0.0366, model_share_with_closed_hi: 0.1705, interaction_share_with_closed: 0.0952, interaction_share_with_closed_lo: 0.0688, interaction_share_with_closed_hi: 0.1495, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.5274, server_share_with_closed_loo_max: 0.9561}
+- id: spread.heldout.genehop_with_biomcp
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 23, gf_model_range: 0.087, marrvel_mcp_model_range: 0.1812, diff_range_marrvel_mcp: 0.0942, diff_range_marrvel_mcp_lo: -0.058, diff_range_marrvel_mcp_hi: 0.2319, tooluniverse_model_range: 0.2899, diff_range_tooluniverse: 0.2029, diff_range_tooluniverse_lo: 0.029, diff_range_tooluniverse_hi: 0.348, biomcp_model_range: 0.1739, diff_range_biomcp: 0.087, diff_range_biomcp_lo: -0.1159, diff_range_biomcp_hi: 0.2971}
+- id: variance.heldout.genehop_with_biomcp
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.7088, server_share_lo: 0.5494, server_share_hi: 0.7899, model_share: 0.1882, model_share_lo: 0.072, model_share_hi: 0.3081, interaction_share: 0.103, interaction_share_lo: 0.0494, interaction_share_hi: 0.2364, p_server_gt_model: 1.0, server_share_loo_min: 0.3508, server_share_loo_max: 0.8407, server_share_with_closed: 0.7469, server_share_with_closed_lo: 0.5281, server_share_with_closed_hi: 0.8543, model_share_with_closed: 0.1791, model_share_with_closed_lo: 0.0603, model_share_with_closed_hi: 0.3246, interaction_share_with_closed: 0.074, interaction_share_with_closed_lo: 0.0398, interaction_share_with_closed_hi: 0.1954, p_server_gt_model_with_closed: 0.9996, server_share_with_closed_loo_min: 0.4781, server_share_with_closed_loo_max: 0.8836}
+- id: spread.heldout.geneturing_with_biomcp
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 175, gf_model_range: 0.0714, marrvel_mcp_model_range: 0.0276, diff_range_marrvel_mcp: -0.0438, diff_range_marrvel_mcp_lo: -0.0924, diff_range_marrvel_mcp_hi: 0.0114, tooluniverse_model_range: 0.0914, diff_range_tooluniverse: 0.02, diff_range_tooluniverse_lo: -0.0324, diff_range_tooluniverse_hi: 0.0752, biomcp_model_range: 0.0539, diff_range_biomcp: -0.0175, diff_range_biomcp_lo: -0.0794, diff_range_biomcp_hi: 0.051}
+- id: variance.heldout.geneturing_with_biomcp
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.8895, server_share_lo: 0.7544, server_share_hi: 0.9468, model_share: 0.0672, model_share_lo: 0.0254, model_share_hi: 0.145, interaction_share: 0.0433, interaction_share_lo: 0.0167, interaction_share_hi: 0.1307, p_server_gt_model: 1.0, server_share_loo_min: 0.4914, server_share_loo_max: 0.9485, server_share_with_closed: 0.9865, server_share_with_closed_lo: 0.9717, server_share_with_closed_hi: 0.9923, model_share_with_closed: 0.0084, model_share_with_closed_lo: 0.0035, model_share_with_closed_hi: 0.0167, interaction_share_with_closed: 0.0051, interaction_share_with_closed_lo: 0.0025, interaction_share_with_closed_hi: 0.015, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.8895, server_share_with_closed_loo_max: 0.9934}
+- id: spread.dev.marrvel_with_biomcp
+  group: mechanism
+  split: dev
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/dev_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 21, gf_model_range: 0.0794, marrvel_mcp_model_range: 0.0476, diff_range_marrvel_mcp: -0.0317, diff_range_marrvel_mcp_lo: -0.1746, diff_range_marrvel_mcp_hi: 0.0, tooluniverse_model_range: 0.0952, diff_range_tooluniverse: 0.0159, diff_range_tooluniverse_lo: -0.1429, diff_range_tooluniverse_hi: 0.127, biomcp_model_range: 0.0952, diff_range_biomcp: 0.0159, diff_range_biomcp_lo: -0.1429, diff_range_biomcp_hi: 0.1429}
+- id: variance.dev.marrvel_with_biomcp
+  group: mechanism
+  split: dev
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp; results/dev_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.781, server_share_lo: 0.3232, server_share_hi: 0.8929, model_share: 0.1999, model_share_lo: 0.0604, model_share_hi: 0.4528, interaction_share: 0.0191, interaction_share_lo: 0.0164, interaction_share_hi: 0.3022, p_server_gt_model: 0.9502, server_share_loo_min: 0.3285, server_share_loo_max: 0.9542, server_share_with_closed: 0.9587, server_share_with_closed_lo: 0.8293, server_share_with_closed_hi: 0.9789, model_share_with_closed: 0.0249, model_share_with_closed_lo: 0.0081, model_share_with_closed_hi: 0.084, interaction_share_with_closed: 0.0165, interaction_share_with_closed_lo: 0.0075, interaction_share_with_closed_hi: 0.1136, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.781, server_share_with_closed_loo_max: 0.9855}
+- id: symbol.heldout.haiku55.rare
+  group: comparators
+  split: heldout
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: rare
+  router: 0.14.9
+  source: "results/heldout-symbol_anthropic_claude-haiku-5.5 (gfbench.analysis) paired with results/heldout_anthropic_claude-haiku-5.5 by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #69; totals only"
+  caveat: "gene-symbol variant of held-out patient gene detection: candidates as approved HGNC symbols (pinned HGNC file of 2026-11-23; two retired Ensembl ids left as given), answer the symbol; everything else as protocol v3. <arm>_ensembl and change_<arm> pair with the existing Ensembl-format arm of the same server and model (GeneFoundry: router 0.13.12, skills not yet on the router; symbol arm: router 0.14.9 with skills off, so its change mixes format and router). diff_gf_<arm> = GeneFoundry minus that server, both in the symbol format"
+  values: {gf: 0.7867, gf_ensembl: 0.8667, change_gf: -0.08, change_gf_lo: -0.2, change_gf_hi: 0.0133, gf_calls: 2.3, gf_tokens_k: 53, gf_limit_pct: 0.0, gf_failed_calls_pct: 0.6, marrvel_mcp: 0.4133, marrvel_mcp_ensembl: 0.4533, change_marrvel_mcp: -0.04, change_marrvel_mcp_lo: -0.1733, change_marrvel_mcp_hi: 0.1067, marrvel_mcp_calls: 2.6, marrvel_mcp_tokens_k: 34, marrvel_mcp_limit_pct: 0.0, marrvel_mcp_failed_calls_pct: 0.0, diff_gf_marrvel_mcp: 0.3733, diff_gf_marrvel_mcp_lo: 0.24, diff_gf_marrvel_mcp_hi: 0.5067, tooluniverse: 0.4133, tooluniverse_ensembl: 0.5067, change_tooluniverse: -0.0933, change_tooluniverse_lo: -0.2533, change_tooluniverse_hi: 0.08, tooluniverse_calls: 1.1, tooluniverse_tokens_k: 6, tooluniverse_limit_pct: 0.0, tooluniverse_failed_calls_pct: 1.2, diff_gf_tooluniverse: 0.3733, diff_gf_tooluniverse_lo: 0.2, diff_gf_tooluniverse_hi: 0.5337, biomcp: 0.44, biomcp_ensembl: 0.0933, change_biomcp: 0.3467, change_biomcp_lo: 0.1467, change_biomcp_hi: 0.5467, biomcp_calls: 1.4, biomcp_tokens_k: 7, biomcp_limit_pct: 0.0, biomcp_failed_calls_pct: 9.3, diff_gf_biomcp: 0.3467, diff_gf_biomcp_lo: 0.1867, diff_gf_biomcp_hi: 0.5067, n: 25}
+- id: ablation.rank.heldout.haiku55
+  group: mechanism
+  split: heldout
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: rare
+  router: 0.14.9
+  source: "logs/2026-11-26-phaseA/a3-heldout-claude-haiku-5.5/analysis (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #67; totals only"
+  caveat: "full = GeneFoundry skills off; without = the same with hpo_score_genes_for_phenotypes withheld (not listed, refused through call_tool; tool search may still name it, refused_calls_n counts those calls); 25 held-out cases x 3 passes"
+  values: {full: 0.8667, without: 0.4933, diff: 0.3733, diff_lo: 0.2267, diff_hi: 0.52, full_calls: 3.8, without_calls: 6.7, calls_ratio: 1.8, full_tokens_k: 90, without_tokens_k: 119, full_limit_pct: 0.0, without_limit_pct: 0.0, refused_calls_n: 21, n: 25}
+- id: transplant.heldout.haiku55
+  group: mechanism
+  split: heldout
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: rare
+  router: 0.14.9
+  source: "logs/2026-11-26-phaseA/a3-heldout-claude-haiku-5.5/analysis (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #67; totals only"
+  caveat: "marrvel_plus_rank = MARRVEL-MCP (81a3eba) plus only hpo_score_genes_for_phenotypes and hpo_search_terms from GeneFoundry; marrvel_mcp = the existing held-out MARRVEL-MCP arm (2026-11-20); gf = the full arm of ablation.rank.heldout (skills off, router 0.14.9)"
+  values: {marrvel_mcp: 0.4533, marrvel_plus_rank: 0.84, gf: 0.8667, diff_transplant_marrvel_mcp: 0.3867, diff_transplant_marrvel_mcp_lo: 0.2133, diff_transplant_marrvel_mcp_hi: 0.56, diff_gf_transplant: 0.0267, diff_gf_transplant_lo: 0.0, diff_gf_transplant_hi: 0.0667, marrvel_plus_rank_calls: 15.5, marrvel_plus_rank_tokens_k: 50, marrvel_plus_rank_limit_pct: 0.0, n: 25}
+- id: ablation.rank.heldout.gptoss120b
+  group: mechanism
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: rare
+  router: 0.14.9
+  source: "logs/2026-11-26-phaseA/a3-heldout-gpt-oss-120b/analysis (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #67; totals only"
+  caveat: "full = GeneFoundry skills off; without = the same with hpo_score_genes_for_phenotypes withheld (not listed, refused through call_tool; tool search may still name it, refused_calls_n counts those calls); 25 held-out cases x 3 passes"
+  values: {full: 0.7067, without: 0.4267, diff: 0.28, diff_lo: 0.16, diff_hi: 0.4133, full_calls: 5.9, without_calls: 8.5, calls_ratio: 1.4, full_tokens_k: 142, without_tokens_k: 209, full_limit_pct: 8.0, without_limit_pct: 9.3, refused_calls_n: 0, n: 25}
+- id: transplant.heldout.gptoss120b
+  group: mechanism
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B (hosted)
+  suite: rare
+  router: 0.14.9
+  source: "logs/2026-11-26-phaseA/a3-heldout-gpt-oss-120b/analysis (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #67; totals only"
+  caveat: "marrvel_plus_rank = MARRVEL-MCP (81a3eba) plus only hpo_score_genes_for_phenotypes and hpo_search_terms from GeneFoundry; marrvel_mcp = the existing held-out MARRVEL-MCP arm (2026-11-20); gf = the full arm of ablation.rank.heldout (skills off, router 0.14.9)"
+  values: {marrvel_mcp: 0.0533, marrvel_plus_rank: 0.4933, gf: 0.7067, diff_transplant_marrvel_mcp: 0.44, diff_transplant_marrvel_mcp_lo: 0.24, diff_transplant_marrvel_mcp_hi: 0.64, diff_gf_transplant: 0.2133, diff_gf_transplant_lo: 0.04, diff_gf_transplant_hi: 0.4, marrvel_plus_rank_calls: 16.1, marrvel_plus_rank_tokens_k: 127, marrvel_plus_rank_limit_pct: 46.7, n: 25}
+- id: ablation.rank.heldout.gpt6luna
+  group: mechanism
+  split: heldout
+  passes: 3
+  model: GPT-6 Luna
+  suite: rare
+  router: 0.14.9
+  source: "logs/2026-11-26-phaseA/a3-heldout-gpt-6-luna/analysis (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #67; totals only"
+  caveat: "full = GeneFoundry skills off; without = the same with hpo_score_genes_for_phenotypes withheld (not listed, refused through call_tool; tool search may still name it, refused_calls_n counts those calls); 25 held-out cases x 3 passes"
+  values: {full: 0.88, without: 0.6667, diff: 0.2133, diff_lo: 0.08, diff_hi: 0.36, full_calls: 3.9, without_calls: 12.3, calls_ratio: 3.2, full_tokens_k: 84, without_tokens_k: 177, full_limit_pct: 0.0, without_limit_pct: 4.0, refused_calls_n: 79, n: 25}
+- id: transplant.heldout.gpt6luna
+  group: mechanism
+  split: heldout
+  passes: 3
+  model: GPT-6 Luna
+  suite: rare
+  router: 0.14.9
+  source: "logs/2026-11-26-phaseA/a3-heldout-gpt-6-luna/analysis (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py; docs/LOGBOOK.md 2026-11-26; bench issue #67; totals only"
+  caveat: "marrvel_plus_rank = MARRVEL-MCP (81a3eba) plus only hpo_score_genes_for_phenotypes and hpo_search_terms from GeneFoundry; marrvel_mcp = the existing held-out MARRVEL-MCP arm (2026-11-20); gf = the full arm of ablation.rank.heldout (skills off, router 0.14.9)"
+  values: {marrvel_mcp: 0.32, marrvel_plus_rank: 0.92, gf: 0.88, diff_transplant_marrvel_mcp: 0.6, diff_transplant_marrvel_mcp_lo: 0.4267, diff_transplant_marrvel_mcp_hi: 0.7733, diff_gf_transplant: -0.04, diff_gf_transplant_lo: -0.12, diff_gf_transplant_hi: 0.0, marrvel_plus_rank_calls: 16.8, marrvel_plus_rank_tokens_k: 39, marrvel_plus_rank_limit_pct: 0.0, n: 25}
+- id: ablation.rank.control
+  group: mechanism
+  split: none
+  source: "count by script over the GeneFoundry arms in logs/2026-11-20-final-dev and -heldout (all hosted models), 2026-11-26; docs/LOGBOOK.md; bench issue #67"
+  caveat: "share of GeneFoundry samples that call hpo_score_genes_for_phenotypes (directly or through call_tool); under 1%, so withholding it cannot move these suites and no run was made"
+  values: {geneturing_rank_calls_pct: 0.06, genehop_rank_calls_pct: 0.31, geneturing_samples_n: 1750, genehop_samples_n: 639}
+- id: budget3x.heldout.gptoss120b.rare
+  group: comparators
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B
+  suite: rare
+  router: 0.14.9
+  limits: "120 messages, 900 s (3x protocol v3)"
+  source: "results/heldout-budget3x_openai_gpt-oss-120b (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py against results/heldout_openai_gpt-oss-120b; docs/LOGBOOK.md 2026-11-26; bench issue #68; totals only"
+  caveat: "comparators at 3x the limits; GeneFoundry (skills off) also at 3x limits; <arm>_standard and <arm>_change = same arm at protocol v3 limits, paired on cases; lead_holds = interval of GeneFoundry minus comparator excludes zero; within_010 = comparator within .10 of GeneFoundry (#68 rule: report the higher-limit value, recompute A1)"
+  values: {gf: 0.7467, marrvel_mcp: 0.4667, diff_gf_marrvel_mcp: 0.28, diff_gf_marrvel_mcp_lo: 0.08, diff_gf_marrvel_mcp_hi: 0.4667, marrvel_mcp_standard: 0.0533, marrvel_mcp_change: 0.4133, marrvel_mcp_change_lo: 0.2533, marrvel_mcp_change_hi: 0.5733, marrvel_mcp_calls: 30.5, marrvel_mcp_tokens_k: 381, marrvel_mcp_limit_pct: 2.7, marrvel_mcp_failed_calls_pct: 3.8, marrvel_mcp_lead_holds: true, marrvel_mcp_within_010: false, tooluniverse: 0.1333, diff_gf_tooluniverse: 0.6133, diff_gf_tooluniverse_lo: 0.44, diff_gf_tooluniverse_hi: 0.7733, tooluniverse_standard: 0.1467, tooluniverse_change: -0.0133, tooluniverse_change_lo: -0.1467, tooluniverse_change_hi: 0.1067, tooluniverse_calls: 14.1, tooluniverse_tokens_k: 489, tooluniverse_limit_pct: 2.7, tooluniverse_failed_calls_pct: 6.7, tooluniverse_lead_holds: true, tooluniverse_within_010: false, gf_standard: 0.8, gf_change: -0.0533, gf_change_lo: -0.1867, gf_change_hi: 0.0533, gf_calls: 6.8, gf_tokens_k: 193, gf_limit_pct: 1.3, n: 25}
+- id: budget3x.heldout.gpt6luna.rare
+  group: comparators
+  split: heldout
+  passes: 3
+  model: GPT-6 Luna
+  suite: rare
+  router: 0.14.9
+  limits: "120 messages, 900 s (3x protocol v3)"
+  source: "results/heldout-budget3x_openai_gpt-6-luna (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py against results/heldout_openai_gpt-6-luna; docs/LOGBOOK.md 2026-11-26; bench issue #68; totals only"
+  caveat: "comparators at 3x the limits; GeneFoundry at standard limits (0% at a limit there, reused per #68); <arm>_standard and <arm>_change = same arm at protocol v3 limits, paired on cases; lead_holds = interval of GeneFoundry minus comparator excludes zero; within_010 = comparator within .10 of GeneFoundry (#68 rule: report the higher-limit value, recompute A1)"
+  values: {gf: 0.8533, marrvel_mcp: 0.7733, diff_gf_marrvel_mcp: 0.08, diff_gf_marrvel_mcp_lo: -0.0267, diff_gf_marrvel_mcp_hi: 0.2, marrvel_mcp_standard: 0.32, marrvel_mcp_change: 0.4533, marrvel_mcp_change_lo: 0.2933, marrvel_mcp_change_hi: 0.6133, marrvel_mcp_calls: 36.7, marrvel_mcp_tokens_k: 323, marrvel_mcp_limit_pct: 0.0, marrvel_mcp_failed_calls_pct: 0.0, marrvel_mcp_lead_holds: false, marrvel_mcp_within_010: true, tooluniverse: 0.84, diff_gf_tooluniverse: 0.0133, diff_gf_tooluniverse_lo: -0.12, diff_gf_tooluniverse_hi: 0.1467, tooluniverse_standard: 0.7333, tooluniverse_change: 0.1067, tooluniverse_change_lo: 0.04, tooluniverse_change_hi: 0.1733, tooluniverse_calls: 19.8, tooluniverse_tokens_k: 147, tooluniverse_limit_pct: 0.0, tooluniverse_failed_calls_pct: 0.0, tooluniverse_lead_holds: false, tooluniverse_within_010: true, gf_calls: 3.7, gf_tokens_k: 79, gf_limit_pct: 0.0, n: 25}
+- id: budget3x.heldout.haiku55.rare
+  group: comparators
+  split: heldout
+  passes: 3
+  model: Claude Haiku 5.5
+  suite: rare
+  router: 0.14.9
+  limits: "120 messages, 900 s (3x protocol v3)"
+  source: "results/heldout-budget3x_anthropic_claude-haiku-5.5 (gfbench.analysis), paired by experiments/2026-11-20-final/pair_arms.py against results/heldout_anthropic_claude-haiku-5.5; docs/LOGBOOK.md 2026-11-26; bench issue #68; totals only"
+  caveat: "comparators at 3x the limits; GeneFoundry at standard limits (0% at a limit there, reused per #68); <arm>_standard and <arm>_change = same arm at protocol v3 limits, paired on cases; lead_holds = interval of GeneFoundry minus comparator excludes zero; within_010 = comparator within .10 of GeneFoundry (#68 rule: report the higher-limit value, recompute A1)"
+  values: {gf: 0.8667, tooluniverse: 0.5467, diff_gf_tooluniverse: 0.32, diff_gf_tooluniverse_lo: 0.16, diff_gf_tooluniverse_hi: 0.48, tooluniverse_standard: 0.5067, tooluniverse_change: 0.04, tooluniverse_change_lo: -0.1067, tooluniverse_change_hi: 0.1867, tooluniverse_calls: 15.8, tooluniverse_tokens_k: 55, tooluniverse_limit_pct: 0.0, tooluniverse_failed_calls_pct: 8.7, tooluniverse_lead_holds: true, tooluniverse_within_010: false, gf_calls: 3.6, gf_tokens_k: 88, gf_limit_pct: 0.0, n: 25}
+- id: spread.heldout.rare_budget3x
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse --budget3x openai_gpt-6-luna:marrvel_mcp,openai_gpt-6-luna:tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "GPT-6 Luna MARRVEL-MCP and ToolUniverse cells at 3x limits (#68 rule triggered); three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 25, gf_model_range: 0.0667, marrvel_mcp_model_range: 0.72, diff_range_marrvel_mcp: 0.6533, diff_range_marrvel_mcp_lo: 0.44, diff_range_marrvel_mcp_hi: 0.7867, tooluniverse_model_range: 0.6933, diff_range_tooluniverse: 0.6267, diff_range_tooluniverse_lo: 0.44, diff_range_tooluniverse_hi: 0.7467}
+- id: variance.heldout.rare_budget3x
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse --budget3x openai_gpt-6-luna:marrvel_mcp,openai_gpt-6-luna:tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "GPT-6 Luna MARRVEL-MCP and ToolUniverse cells at 3x limits (#68 rule triggered); three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.368, server_share_lo: 0.2262, server_share_hi: 0.4897, model_share: 0.4527, model_share_lo: 0.3276, model_share_hi: 0.5861, interaction_share: 0.1793, interaction_share_lo: 0.127, interaction_share_hi: 0.2646, p_server_gt_model: 0.2514, server_share_loo_min: 0.0149, server_share_loo_max: 0.7307, server_share_with_closed: 0.6279, server_share_with_closed_lo: 0.5233, server_share_with_closed_hi: 0.7044, model_share_with_closed: 0.229, model_share_with_closed_lo: 0.152, model_share_with_closed_hi: 0.3277, interaction_share_with_closed: 0.1431, interaction_share_with_closed_lo: 0.1194, interaction_share_with_closed_hi: 0.1822, p_server_gt_model_with_closed: 0.9998, server_share_with_closed_loo_min: 0.3652, server_share_with_closed_loo_max: 0.8469}
+- id: spread.heldout.rare_with_biomcp_budget3x
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp --budget3x openai_gpt-6-luna:marrvel_mcp,openai_gpt-6-luna:tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; GPT-6 Luna MARRVEL-MCP and ToolUniverse cells at 3x limits (#68 rule triggered); three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; range = max minus min accuracy across models per server; diff_range = other server minus GeneFoundry"
+  values: {items_n: 25, gf_model_range: 0.0667, marrvel_mcp_model_range: 0.72, diff_range_marrvel_mcp: 0.6533, diff_range_marrvel_mcp_lo: 0.44, diff_range_marrvel_mcp_hi: 0.7867, tooluniverse_model_range: 0.6933, diff_range_tooluniverse: 0.6267, diff_range_tooluniverse_lo: 0.44, diff_range_tooluniverse_hi: 0.7467, biomcp_model_range: 0.04, diff_range_biomcp: -0.0267, diff_range_biomcp_lo: -0.16, diff_range_biomcp_hi: 0.0933}
+- id: variance.heldout.rare_with_biomcp_budget3x
+  group: mechanism
+  split: heldout
+  source: "experiments/2026-11-20-final/spread_variance.py --servers gf,marrvel_mcp,tooluniverse,biomcp --budget3x openai_gpt-6-luna:marrvel_mcp,openai_gpt-6-luna:tooluniverse; results/heldout_<model>/samples.csv; bootstrap over items, 10000 draws, seed 20261126"
+  caveat: "four servers incl. BioMCP; GPT-6 Luna MARRVEL-MCP and ToolUniverse cells at 3x limits (#68 rule triggered); three panel models (Claude Haiku 5.5, GPT-6 Luna, gpt-oss 120B); cell = mean over items of the item's mean over passes; two-way decomposition of the server x model table of cell means (no replication, so the interaction share is the residual); p_server_gt_model = bootstrap share of draws with server share above model share; loo = leave one model or server out, point estimates"
+  values: {server_share: 0.6341, server_share_lo: 0.5431, server_share_hi: 0.7077, model_share: 0.2074, model_share_lo: 0.1382, model_share_hi: 0.2888, interaction_share: 0.1585, interaction_share_lo: 0.1309, interaction_share_hi: 0.2026, p_server_gt_model: 1.0, server_share_loo_min: 0.368, server_share_loo_max: 0.8583, server_share_with_closed: 0.7031, server_share_with_closed_lo: 0.6127, server_share_with_closed_hi: 0.7668, model_share_with_closed: 0.1535, model_share_with_closed_lo: 0.0947, model_share_with_closed_hi: 0.2324, interaction_share_with_closed: 0.1434, interaction_share_with_closed_lo: 0.1221, interaction_share_with_closed_hi: 0.1785, p_server_gt_model_with_closed: 1.0, server_share_with_closed_loo_min: 0.4634, server_share_with_closed_loo_max: 0.8966}
+- id: heldout_local.gemma431b.genehop
+  group: cluster_frozen_router
+  split: heldout
+  passes: 3
+  model: Gemma 4 31B
+  suite: genehop
+  router: 0.14.9
+  summary: results/heldout-r0149_cluster_gemma4-31b
+  summary_suite: genehop_core
+  source: "gfbench.analysis --split heldout logs/cluster/bih-r0149-heldout-gemma4-31b-{a,b,c}, results/heldout-r0149_cluster_gemma4-31b/summary.json; speed: experiments/2026-11-20-final/speed_tps.py (output tokens per second over model calls); provenance: experiments/2026-11-20-final/provenance_check.py (frozen bea4df1); jobs 32107046-48, one L40 each (suite split over three jobs); docs/LOGBOOK.md 2026-11-26; bench issue #70; totals only"
+  caveat: "held-out items, Ollama 0.40.13, router as served (skill tool listed), protocol v3 limits; closed_quotable = closed-book arm at a limit in at most 20% of cases (rule fixed before the run); provenance over GeneFoundry answers stating a fact (abstentions left out)"
+  values: {closed: 0.0435, gf: 0.8188, diff_gf_closed: 0.7754, diff_gf_closed_lo: 0.6159, diff_gf_closed_hi: 0.913, n: 23, passes: 3, closed_limit_pct: 0.0, gf_limit_pct: 7.2, closed_quotable: true, gf_calls: 6.3, gf_failed_calls_pct: 5.3, gf_tokens_k: 139, closed_tokens_k: 1.8, closed_speed_tps: 60.2, gf_speed_tps: 34.9, gf_provenance_n: 64, gf_grounded: 1.0, gf_traceable: 0.875, gf_grounded_control: 0.0}
+- id: heldout_local.gemma431b.geneturing
+  group: cluster_frozen_router
+  split: heldout
+  passes: 3
+  model: Gemma 4 31B
+  suite: geneturing
+  router: 0.14.9
+  summary: results/heldout-r0149_cluster_gemma4-31b
+  summary_suite: geneturing_core
+  source: "gfbench.analysis --split heldout logs/cluster/bih-r0149-heldout-gemma4-31b-{a,b,c}, results/heldout-r0149_cluster_gemma4-31b/summary.json; speed: experiments/2026-11-20-final/speed_tps.py (output tokens per second over model calls); provenance: experiments/2026-11-20-final/provenance_check.py (frozen bea4df1); jobs 32107046-48, one L40 each (suite split over three jobs); docs/LOGBOOK.md 2026-11-26; bench issue #70; totals only"
+  caveat: "held-out items, Ollama 0.40.13, router as served (skill tool listed), protocol v3 limits; closed_quotable = closed-book arm at a limit in at most 20% of cases (rule fixed before the run); provenance over GeneFoundry answers stating a fact (abstentions left out)"
+  values: {closed: 0.1823, gf: 0.8368, diff_gf_closed: 0.6545, diff_gf_closed_lo: 0.5774, diff_gf_closed_hi: 0.7282, n: 175, passes: 3, closed_limit_pct: 0.0, gf_limit_pct: 9.1, closed_quotable: true, gf_calls: 4.7, gf_failed_calls_pct: 12.5, gf_tokens_k: 104, closed_tokens_k: 1.1, closed_speed_tps: 61.3, gf_speed_tps: 37.8, gf_provenance_n: 406, gf_grounded: 1.0, gf_traceable: 0.697, gf_grounded_control: 0.02}
+- id: heldout_local.gemma431b.rare
+  group: cluster_frozen_router
+  split: heldout
+  passes: 3
+  model: Gemma 4 31B
+  suite: rare
+  router: 0.14.9
+  summary: results/heldout-r0149_cluster_gemma4-31b
+  summary_suite: rare_core
+  source: "gfbench.analysis --split heldout logs/cluster/bih-r0149-heldout-gemma4-31b-{a,b,c}, results/heldout-r0149_cluster_gemma4-31b/summary.json; speed: experiments/2026-11-20-final/speed_tps.py (output tokens per second over model calls); provenance: experiments/2026-11-20-final/provenance_check.py (frozen bea4df1); jobs 32107046-48, one L40 each (suite split over three jobs); docs/LOGBOOK.md 2026-11-26; bench issue #70; totals only"
+  caveat: "held-out items, Ollama 0.40.13, router as served (skill tool listed), protocol v3 limits; closed_quotable = closed-book arm at a limit in at most 20% of cases (rule fixed before the run); provenance over GeneFoundry answers stating a fact (abstentions left out)"
+  values: {closed: 0.08, gf: 0.6, diff_gf_closed: 0.52, diff_gf_closed_lo: 0.32, diff_gf_closed_hi: 0.72, n: 25, passes: 3, closed_limit_pct: 0.0, gf_limit_pct: 17.3, closed_quotable: true, gf_calls: 8.1, gf_failed_calls_pct: 2.0, gf_tokens_k: 272, closed_tokens_k: 4.4, closed_speed_tps: 62.5, gf_speed_tps: 42.4, gf_provenance_n: 62, gf_grounded: 1.0, gf_traceable: 1.0, gf_grounded_control: 0.0}
+- id: heldout_local.gptoss120b.genehop
+  group: cluster_frozen_router
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B
+  suite: genehop
+  router: 0.14.9
+  summary: results/heldout-r0149_cluster_gpt-oss-120b
+  summary_suite: genehop_core
+  source: "gfbench.analysis --split heldout logs/cluster/bih-r0149-heldout-gpt-oss-120b{,-gt}, results/heldout-r0149_cluster_gpt-oss-120b/summary.json; speed: experiments/2026-11-20-final/speed_tps.py (output tokens per second over model calls); provenance: experiments/2026-11-20-final/provenance_check.py (frozen bea4df1); jobs 32107049-50, one H200 NVL each, both on one node at the same time (generation about half the development run's speed on the same GPU type; arms paired within a job); docs/LOGBOOK.md 2026-11-26; bench issue #70; totals only"
+  caveat: "held-out items, Ollama 0.40.13, router as served (skill tool listed), protocol v3 limits; closed_quotable = closed-book arm at a limit in at most 20% of cases (rule fixed before the run); provenance over GeneFoundry answers stating a fact (abstentions left out)"
+  values: {closed: 0.4348, gf: 0.8696, diff_gf_closed: 0.4348, diff_gf_closed_lo: 0.2536, diff_gf_closed_hi: 0.6159, n: 23, passes: 3, closed_limit_pct: 0.0, gf_limit_pct: 0.0, closed_quotable: true, gf_calls: 4.8, gf_failed_calls_pct: 7.0, gf_tokens_k: 90, closed_tokens_k: 0.7, closed_speed_tps: 38.6, gf_speed_tps: 28.5, gf_provenance_n: 69, gf_grounded: 1.0, gf_traceable: 0.841, gf_grounded_control: 0.0}
+- id: heldout_local.gptoss120b.geneturing
+  group: cluster_frozen_router
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B
+  suite: geneturing
+  router: 0.14.9
+  summary: results/heldout-r0149_cluster_gpt-oss-120b
+  summary_suite: geneturing_core
+  source: "gfbench.analysis --split heldout logs/cluster/bih-r0149-heldout-gpt-oss-120b{,-gt}, results/heldout-r0149_cluster_gpt-oss-120b/summary.json; speed: experiments/2026-11-20-final/speed_tps.py (output tokens per second over model calls); provenance: experiments/2026-11-20-final/provenance_check.py (frozen bea4df1); jobs 32107049-50, one H200 NVL each, both on one node at the same time (generation about half the development run's speed on the same GPU type; arms paired within a job); docs/LOGBOOK.md 2026-11-26; bench issue #70; totals only"
+  caveat: "held-out items, Ollama 0.40.13, router as served (skill tool listed), protocol v3 limits; closed_quotable = closed-book arm at a limit in at most 20% of cases (rule fixed before the run); provenance over GeneFoundry answers stating a fact (abstentions left out)"
+  values: {closed: 0.267, gf: 0.8933, diff_gf_closed: 0.6263, diff_gf_closed_lo: 0.5571, diff_gf_closed_hi: 0.693, n: 175, passes: 3, closed_limit_pct: 0.0, gf_limit_pct: 0.8, closed_quotable: true, gf_calls: 3.5, gf_failed_calls_pct: 12.6, gf_tokens_k: 68, closed_tokens_k: 0.5, closed_speed_tps: 36.8, gf_speed_tps: 37.3, gf_provenance_n: 444, gf_grounded: 1.0, gf_traceable: 0.664, gf_grounded_control: 0.027}
+- id: heldout_local.gptoss120b.rare
+  group: cluster_frozen_router
+  split: heldout
+  passes: 3
+  model: gpt-oss 120B
+  suite: rare
+  router: 0.14.9
+  summary: results/heldout-r0149_cluster_gpt-oss-120b
+  summary_suite: rare_core
+  source: "gfbench.analysis --split heldout logs/cluster/bih-r0149-heldout-gpt-oss-120b{,-gt}, results/heldout-r0149_cluster_gpt-oss-120b/summary.json; speed: experiments/2026-11-20-final/speed_tps.py (output tokens per second over model calls); provenance: experiments/2026-11-20-final/provenance_check.py (frozen bea4df1); jobs 32107049-50, one H200 NVL each, both on one node at the same time (generation about half the development run's speed on the same GPU type; arms paired within a job); docs/LOGBOOK.md 2026-11-26; bench issue #70; totals only"
+  caveat: "held-out items, Ollama 0.40.13, router as served (skill tool listed), protocol v3 limits; closed_quotable = closed-book arm at a limit in at most 20% of cases (rule fixed before the run); provenance over GeneFoundry answers stating a fact (abstentions left out)"
+  values: {closed: 0.0533, gf: 0.8667, diff_gf_closed: 0.8133, diff_gf_closed_lo: 0.6533, diff_gf_closed_hi: 0.9467, n: 25, passes: 3, closed_limit_pct: 0.0, gf_limit_pct: 0.0, closed_quotable: true, gf_calls: 4.0, gf_failed_calls_pct: 20.4, gf_tokens_k: 83, closed_tokens_k: 3.1, closed_speed_tps: 38.9, gf_speed_tps: 33.8, gf_provenance_n: 75, gf_grounded: 1.0, gf_traceable: 1.0, gf_grounded_control: 0.0}
+# ---- W3 E2 Part A (sealed, router v0.14.18; generated by experiments/2026-12-w3/e2_keys.py) ----
+- id: catalogue.selection.original.builtin.D1.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7523
+    hit5: 0.9523
+    hit5_sd: 0.0024
+    tools_n: 518.9
+    backends_n: 63.2
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.D1.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7564
+    hit5: 0.9521
+    hit5_sd: 0.0024
+    tools_n: 677.4
+    backends_n: 96.9
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.D1.655
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7628
+    hit5: 0.9513
+    hit5_sd: 0.0026
+    tools_n: 1002.3
+    backends_n: 157.9
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.D2.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7362
+    hit5: 0.9515
+    hit5_sd: 0.003
+    tools_n: 525.6
+    backends_n: 59.5
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.D2.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7356
+    hit5: 0.95
+    hit5_sd: 0.0032
+    tools_n: 691.9
+    backends_n: 87.5
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.D2.all
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7231
+    hit5: 0.9282
+    hit5_sd: 0.0
+    tools_n: 1833
+    backends_n: 282
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.base.30
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7385
+    hit5: 0.9538
+    hit5_sd: 0.0
+    tools_n: 344
+    backends_n: 30
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.subset.10
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7777
+    hit5: 0.9679
+    hit5_sd: 0.0048
+    tools_n: 117.9
+    backends_n: 10
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.subset.20
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7603
+    hit5: 0.9564
+    hit5_sd: 0.003
+    tools_n: 228.9
+    backends_n: 20
+    tasks_n: 195
+- id: catalogue.selection.original.builtin.subset.5
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7931
+    hit5: 0.9787
+    hit5_sd: 0.0061
+    tools_n: 62.4
+    backends_n: 5
+    tasks_n: 195
+- id: catalogue.contrast.original.builtin.D1
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1002
+    ref: 0.9538
+    arm: 0.9513
+    diff: -0.0026
+    diff_lo90: -0.0082
+    diff_hi90: 0.0005
+    p_ni_holm: 0.0
+    holds: true
+    lenient_diff: -0.0026
+    tasks_with_equivalent_n: 0
+    n: 195
+- id: catalogue.contrast.original.builtin.D2
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1833
+    ref: 0.9538
+    arm: 0.9282
+    diff: -0.0256
+    diff_lo90: -0.0462
+    diff_hi90: -0.0103
+    p_ni_holm: 0.0332
+    holds: true
+    lenient_diff: -0.0256
+    tasks_with_equivalent_n: 157
+    n: 195
+- id: catalogue.selection.original.off.D1.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4546
+    hit5: 0.6631
+    hit5_sd: 0.0046
+    tools_n: 518.9
+    backends_n: 63.2
+    tasks_n: 195
+- id: catalogue.selection.original.off.D1.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4462
+    hit5: 0.6582
+    hit5_sd: 0.0063
+    tools_n: 677.4
+    backends_n: 96.9
+    tasks_n: 195
+- id: catalogue.selection.original.off.D1.655
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4292
+    hit5: 0.6487
+    hit5_sd: 0.0082
+    tools_n: 1002.3
+    backends_n: 157.9
+    tasks_n: 195
+- id: catalogue.selection.original.off.D2.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4149
+    hit5: 0.6518
+    hit5_sd: 0.014
+    tools_n: 525.6
+    backends_n: 59.5
+    tasks_n: 195
+- id: catalogue.selection.original.off.D2.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.39
+    hit5: 0.6326
+    hit5_sd: 0.0157
+    tools_n: 691.9
+    backends_n: 87.5
+    tasks_n: 195
+- id: catalogue.selection.original.off.D2.all
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.2821
+    hit5: 0.5744
+    hit5_sd: 0.0
+    tools_n: 1833
+    backends_n: 282
+    tasks_n: 195
+- id: catalogue.selection.original.off.base.30
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4513
+    hit5: 0.6821
+    hit5_sd: 0.0
+    tools_n: 344
+    backends_n: 30
+    tasks_n: 195
+- id: catalogue.selection.original.off.subset.10
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4736
+    hit5: 0.7487
+    hit5_sd: 0.0121
+    tools_n: 117.9
+    backends_n: 10
+    tasks_n: 195
+- id: catalogue.selection.original.off.subset.20
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4628
+    hit5: 0.7036
+    hit5_sd: 0.0105
+    tools_n: 228.9
+    backends_n: 20
+    tasks_n: 195
+- id: catalogue.selection.original.off.subset.5
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4885
+    hit5: 0.7921
+    hit5_sd: 0.012
+    tools_n: 62.4
+    backends_n: 5
+    tasks_n: 195
+- id: catalogue.contrast.original.off.D1
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1002
+    ref: 0.6821
+    arm: 0.6487
+    diff: -0.0333
+    diff_lo90: -0.0546
+    diff_hi90: -0.0146
+    p_ni_holm: 0.1852
+    holds: false
+    lenient_diff: -0.0333
+    tasks_with_equivalent_n: 0
+    n: 195
+- id: catalogue.contrast.original.off.D2
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/original.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1833
+    ref: 0.6821
+    arm: 0.5744
+    diff: -0.1077
+    diff_lo90: -0.1487
+    diff_hi90: -0.0718
+    p_ni_holm: 0.9969
+    holds: false
+    lenient_diff: -0.0205
+    tasks_with_equivalent_n: 157
+    n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.D1.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7269
+    hit5: 0.8956
+    hit5_sd: 0.0029
+    tools_n: 518.9
+    backends_n: 63.2
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.D1.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7285
+    hit5: 0.9015
+    hit5_sd: 0.0042
+    tools_n: 677.4
+    backends_n: 96.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.D1.655
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7323
+    hit5: 0.8995
+    hit5_sd: 0.0052
+    tools_n: 1002.3
+    backends_n: 157.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.D2.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7195
+    hit5: 0.8918
+    hit5_sd: 0.0043
+    tools_n: 525.6
+    backends_n: 59.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.D2.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7228
+    hit5: 0.8936
+    hit5_sd: 0.0053
+    tools_n: 691.9
+    backends_n: 87.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.D2.all
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7026
+    hit5: 0.8923
+    hit5_sd: 0.0
+    tools_n: 1833
+    backends_n: 282
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.base.30
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7179
+    hit5: 0.8923
+    hit5_sd: 0.0
+    tools_n: 344
+    backends_n: 30
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.subset.10
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.74
+    hit5: 0.9169
+    hit5_sd: 0.0095
+    tools_n: 117.9
+    backends_n: 10
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.subset.20
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7251
+    hit5: 0.8985
+    hit5_sd: 0.0082
+    tools_n: 228.9
+    backends_n: 20
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.builtin.subset.5
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7449
+    hit5: 0.9344
+    hit5_sd: 0.0098
+    tools_n: 62.4
+    backends_n: 5
+    tasks_n: 195
+- id: catalogue.contrast.paraphrased_v1.builtin.D1
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1002
+    ref: 0.8923
+    arm: 0.8995
+    diff: 0.0072
+    diff_lo90: -0.0028
+    diff_hi90: 0.019
+    p_ni_holm: 0.0
+    holds: true
+    lenient_diff: 0.0072
+    tasks_with_equivalent_n: 0
+    n: 195
+- id: catalogue.contrast.paraphrased_v1.builtin.D2
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1833
+    ref: 0.8923
+    arm: 0.8923
+    diff: 0.0
+    diff_lo90: -0.0103
+    diff_hi90: 0.0103
+    p_ni_holm: 0.0
+    holds: true
+    lenient_diff: 0.0
+    tasks_with_equivalent_n: 157
+    n: 195
+- id: catalogue.selection.paraphrased_v1.off.D1.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.31
+    hit5: 0.58
+    hit5_sd: 0.0112
+    tools_n: 518.9
+    backends_n: 63.2
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.D1.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3018
+    hit5: 0.5587
+    hit5_sd: 0.0144
+    tools_n: 677.4
+    backends_n: 96.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.D1.655
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.2856
+    hit5: 0.5449
+    hit5_sd: 0.0089
+    tools_n: 1002.3
+    backends_n: 157.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.D2.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.2974
+    hit5: 0.57
+    hit5_sd: 0.0149
+    tools_n: 525.6
+    backends_n: 59.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.D2.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.2751
+    hit5: 0.5421
+    hit5_sd: 0.0176
+    tools_n: 691.9
+    backends_n: 87.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.D2.all
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.1744
+    hit5: 0.4872
+    hit5_sd: 0.0
+    tools_n: 1833
+    backends_n: 282
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.base.30
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3333
+    hit5: 0.6051
+    hit5_sd: 0.0
+    tools_n: 344
+    backends_n: 30
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.subset.10
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3623
+    hit5: 0.711
+    hit5_sd: 0.0191
+    tools_n: 117.9
+    backends_n: 10
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.subset.20
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3528
+    hit5: 0.641
+    hit5_sd: 0.0139
+    tools_n: 228.9
+    backends_n: 20
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v1.off.subset.5
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3708
+    hit5: 0.7585
+    hit5_sd: 0.0258
+    tools_n: 62.4
+    backends_n: 5
+    tasks_n: 195
+- id: catalogue.contrast.paraphrased_v1.off.D1
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1002
+    ref: 0.6051
+    arm: 0.5449
+    diff: -0.0603
+    diff_lo90: -0.0941
+    diff_hi90: -0.0277
+    p_ni_holm: 1.0
+    holds: false
+    lenient_diff: -0.0603
+    tasks_with_equivalent_n: 0
+    n: 195
+- id: catalogue.contrast.paraphrased_v1.off.D2
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v1.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1833
+    ref: 0.6051
+    arm: 0.4872
+    diff: -0.1179
+    diff_lo90: -0.159
+    diff_hi90: -0.0769
+    p_ni_holm: 1.0
+    holds: false
+    lenient_diff: -0.0051
+    tasks_with_equivalent_n: 157
+    n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.D1.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7608
+    hit5: 0.9215
+    hit5_sd: 0.0059
+    tools_n: 518.9
+    backends_n: 63.2
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.D1.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7615
+    hit5: 0.9215
+    hit5_sd: 0.0049
+    tools_n: 677.4
+    backends_n: 96.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.D1.655
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7567
+    hit5: 0.9272
+    hit5_sd: 0.0035
+    tools_n: 1002.3
+    backends_n: 157.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.D2.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7595
+    hit5: 0.9174
+    hit5_sd: 0.0056
+    tools_n: 525.6
+    backends_n: 59.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.D2.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7564
+    hit5: 0.9131
+    hit5_sd: 0.006
+    tools_n: 691.9
+    backends_n: 87.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.D2.all
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7333
+    hit5: 0.9026
+    hit5_sd: 0.0
+    tools_n: 1833
+    backends_n: 282
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.base.30
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7538
+    hit5: 0.9128
+    hit5_sd: 0.0
+    tools_n: 344
+    backends_n: 30
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.subset.10
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7867
+    hit5: 0.9431
+    hit5_sd: 0.0087
+    tools_n: 117.9
+    backends_n: 10
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.subset.20
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.771
+    hit5: 0.9238
+    hit5_sd: 0.0078
+    tools_n: 228.9
+    backends_n: 20
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.builtin.subset.5
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.7872
+    hit5: 0.9544
+    hit5_sd: 0.0065
+    tools_n: 62.4
+    backends_n: 5
+    tasks_n: 195
+- id: catalogue.contrast.paraphrased_v2.builtin.D1
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1002
+    ref: 0.9128
+    arm: 0.9272
+    diff: 0.0144
+    diff_lo90: -0.0072
+    diff_hi90: 0.0372
+    p_ni_holm: 0.0
+    holds: true
+    lenient_diff: 0.0144
+    tasks_with_equivalent_n: 0
+    n: 195
+- id: catalogue.contrast.paraphrased_v2.builtin.D2
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.builtin.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: secondary (registered)
+  values:
+    tools_n: 1833
+    ref: 0.9128
+    arm: 0.9026
+    diff: -0.0103
+    diff_lo90: -0.041
+    diff_hi90: 0.0205
+    p_ni_holm: 0.0142
+    holds: true
+    lenient_diff: -0.0103
+    tasks_with_equivalent_n: 157
+    n: 195
+- id: catalogue.selection.paraphrased_v2.off.D1.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4364
+    hit5: 0.6759
+    hit5_sd: 0.0149
+    tools_n: 518.9
+    backends_n: 63.2
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.D1.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4354
+    hit5: 0.6615
+    hit5_sd: 0.0157
+    tools_n: 677.4
+    backends_n: 96.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.D1.655
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4341
+    hit5: 0.6549
+    hit5_sd: 0.0065
+    tools_n: 1002.3
+    backends_n: 157.9
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.D2.165
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4156
+    hit5: 0.6544
+    hit5_sd: 0.0164
+    tools_n: 525.6
+    backends_n: 59.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.D2.330
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3913
+    hit5: 0.6323
+    hit5_sd: 0.0203
+    tools_n: 691.9
+    backends_n: 87.5
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.D2.all
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.3026
+    hit5: 0.5641
+    hit5_sd: 0.0
+    tools_n: 1833
+    backends_n: 282
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.base.30
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.441
+    hit5: 0.6872
+    hit5_sd: 0.0
+    tools_n: 344
+    backends_n: 30
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.subset.10
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4733
+    hit5: 0.7472
+    hit5_sd: 0.0144
+    tools_n: 117.9
+    backends_n: 10
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.subset.20
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4608
+    hit5: 0.7082
+    hit5_sd: 0.0093
+    tools_n: 228.9
+    backends_n: 20
+    tasks_n: 195
+- id: catalogue.selection.paraphrased_v2.off.subset.5
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  values:
+    hit1: 0.4764
+    hit5: 0.7744
+    hit5_sd: 0.0151
+    tools_n: 62.4
+    backends_n: 5
+    tasks_n: 195
+- id: catalogue.contrast.paraphrased_v2.off.D1
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: primary
+  values:
+    tools_n: 1002
+    ref: 0.6872
+    arm: 0.6549
+    diff: -0.0323
+    diff_lo90: -0.0667
+    diff_hi90: 0.0018
+    p_ni_holm: 0.3884
+    holds: false
+    lenient_diff: -0.0323
+    tasks_with_equivalent_n: 0
+    n: 195
+- id: catalogue.contrast.paraphrased_v2.off.D2
+  group: w3_e2_parta
+  split: heldout
+  source: experiments/2026-12-w3/e2_runs/sealed/paraphrased_v2.off.tsv (sha256 in SHA256SUMS), e2_analysis.py part_a --seed 20261126; docs/LOGBOOK.md 2026-11-26 E2; totals only
+  caveat: primary
+  values:
+    tools_n: 1833
+    ref: 0.6872
+    arm: 0.5641
+    diff: -0.1231
+    diff_lo90: -0.1641
+    diff_hi90: -0.0872
+    p_ni_holm: 0.9998
+    holds: false
+    lenient_diff: -0.0462
+    tasks_with_equivalent_n: 157
+    n: 195

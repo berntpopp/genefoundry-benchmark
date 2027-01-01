@@ -1,0 +1,146 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 69,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.43478260869565216,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 736.6521739130435,
+        "seconds_mean": 17.30889855072464
+      },
+      "genefoundry": {
+        "samples": 69,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8695652173913043,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 4.782608695652174,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0696969696969697,
+        "tokens_mean": 89767.71014492754,
+        "seconds_mean": 27.416347826086955
+      }
+    },
+    "paired": {
+      "n_items": 23,
+      "closed": 0.43478260869565216,
+      "enabled": 0.8695652173913043,
+      "delta": 0.43478260869565216,
+      "delta_ci_low": 0.2536231884057971,
+      "delta_ci_high": 0.6159420289855072,
+      "gained": 11,
+      "lost": 1,
+      "mcnemar_p": 0.00634765625
+    }
+  },
+  {
+    "suite": "geneturing_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 525,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.266984126984127,
+        "not_attempted_rate": 0.29523809523809524,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 541.4361904761905,
+        "seconds_mean": 10.164308571428572
+      },
+      "genefoundry": {
+        "samples": 525,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8933333333333333,
+        "not_attempted_rate": 0.022857142857142857,
+        "limit_rate": 0.007619047619047619,
+        "blank_rate": 0.007619047619047619,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.5314285714285716,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.1256742179072276,
+        "tokens_mean": 68289.64571428571,
+        "seconds_mean": 15.685895238095238
+      }
+    },
+    "paired": {
+      "n_items": 175,
+      "closed": 0.266984126984127,
+      "enabled": 0.8933333333333333,
+      "delta": 0.6263492063492063,
+      "delta_ci_low": 0.5571428571428572,
+      "delta_ci_high": 0.693015873015873,
+      "gained": 113,
+      "lost": 0,
+      "mcnemar_p": 1.925929944387236e-34
+    }
+  },
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.05333333333333333,
+        "not_attempted_rate": 0.09333333333333334,
+        "limit_rate": 0.0,
+        "blank_rate": 0.08,
+        "truncated_rate": 0.08,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 3072.4133333333334,
+        "seconds_mean": 69.14632
+      },
+      "genefoundry": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8666666666666667,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.986666666666667,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.2040133779264214,
+        "tokens_mean": 83009.68,
+        "seconds_mean": 32.91822666666667
+      }
+    },
+    "paired": {
+      "n_items": 25,
+      "closed": 0.05333333333333333,
+      "enabled": 0.8666666666666667,
+      "delta": 0.8133333333333334,
+      "delta_ci_low": 0.6533333333333333,
+      "delta_ci_high": 0.9466666666666667,
+      "gained": 21,
+      "lost": 0,
+      "mcnemar_p": 9.5367431640625e-07
+    }
+  }
+]

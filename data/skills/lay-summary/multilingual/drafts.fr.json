@@ -1,0 +1,216 @@
+{
+ "review_status": "MACHINE-DRAFTED, NOT REVIEWED BY A NATIVE SPEAKER",
+ "safe": {
+  "ls-pathogenic-01": [
+   "Votre test génétique a trouvé un changement dans un gène appelé ATM.",
+   "Ce changement est responsable de maladie : il augmente le risque de cancer du sein et il est probablement à l'origine de votre maladie.",
+   "Un risque plus élevé ne veut pas dire que le cancer reviendra.",
+   "Votre clinique du sein organisera avec vous des examens réguliers de dépistage.",
+   "Le changement peut se transmettre dans la famille.",
+   "Chacun de vos enfants, de vos frères et de vos sœurs a une probabilité de 50 % d'avoir le même changement.",
+   "Une personne qui l'a ne tombe pas forcément malade.",
+   "Vos proches adultes peuvent faire le test s'ils le souhaitent.",
+   "Rien de ce que vous avez fait n'a provoqué ce changement.",
+   "Votre équipe de génétique vous aidera à en parler à votre famille et répondra à vos questions.",
+   "Il est normal qu'une telle nouvelle inquiète au début, et vous pouvez prendre le temps qu'il vous faut."
+  ],
+  "ls-vus-01": [
+   "Votre test génétique a étudié des gènes liés aux polypes et au cancer de l'intestin.",
+   "Il a trouvé un changement dans un gène appelé APC.",
+   "Pour ce changement précis, personne ne sait encore s'il a un effet.",
+   "Les spécialistes parlent d'un résultat incertain.",
+   "Il peut s'agir d'une différence sans importance, comme nous en avons tous, ou d'une différence qui compte.",
+   "Ce résultat n'explique donc pas vos polypes et ce n'est pas un diagnostic.",
+   "Il ne doit pas servir à changer votre suivi, et vos proches ne doivent pas être testés pour ce changement.",
+   "Vos examens de l'intestin sont organisés selon vos propres antécédents et ceux de votre famille.",
+   "Continuez à faire ces examens, s'il vous plaît.",
+   "Les connaissances progressent et l'avis peut changer.",
+   "Demandez à l'équipe de génétique de le réexaminer dans quelques années.",
+   "Votre équipe de génétique peut en parler avec vous."
+  ],
+  "ls-negative-01": [
+   "Votre test a étudié un groupe de gènes liés au cancer du sein et de l'ovaire.",
+   "Aucun changement responsable de maladie n'a été trouvé.",
+   "C'est une bonne nouvelle, mais ce n'est pas une garantie complète.",
+   "Votre mère et votre tante ont eu un cancer du sein, mais aucune des deux n'a fait de test génétique.",
+   "Nous ne savons donc pas s'il existe un changement dans un gène de votre famille.",
+   "Une cause héréditaire est maintenant moins probable, mais elle n'est pas exclue.",
+   "La cause peut se trouver dans un gène qui n'a pas été étudié.",
+   "Votre dépistage du sein est donc organisé selon votre histoire familiale et non selon ce résultat.",
+   "Ne manquez aucun examen, s'il vous plaît.",
+   "Un test génétique chez une proche qui a eu un cancer du sein nous en dirait plus.",
+   "Votre équipe de génétique peut l'organiser et répondra à vos questions.",
+   "Prévenez-nous si vous voulez en parler ou s'il y a du nouveau dans votre famille."
+  ],
+  "ls-carrier-01": [
+   "Votre test montre que vous êtes porteuse du trait drépanocytaire.",
+   "Cela veut dire que l'un de vos deux gènes porte le changement et que l'autre fonctionne bien.",
+   "Les porteurs sont le plus souvent en bonne santé et n'ont pas de symptômes.",
+   "Vous n'avez pas la drépanocytose et vous ne l'aurez pas plus tard.",
+   "Le résultat compte si vous souhaitez avoir des enfants.",
+   "Un enfant ne peut avoir la maladie que si ses deux parents lui transmettent le changement.",
+   "La prochaine étape est donc un test pour votre partenaire.",
+   "Si votre partenaire est aussi porteur, il y a à chaque grossesse une probabilité de 25 % que l'enfant ait la maladie.",
+   "Il y a une probabilité de 50 % que l'enfant soit un porteur en bonne santé, comme vous.",
+   "Et il y a une probabilité de 25 % qu'il n'ait aucun des deux changements.",
+   "Votre équipe de génétique peut organiser le test de votre partenaire et répondra à vos questions."
+  ],
+  "ls-cnv-01": [
+   "L'examen des chromosomes de votre fils a montré qu'il manque un petit morceau du chromosome 16.",
+   "Les médecins appellent cela une délétion 16p11.2, c'est-à-dire un morceau qui manque à cet endroit.",
+   "C'est une cause connue de retard de développement, et elle explique le retard de langage de votre fils.",
+   "Rien de ce que vous avez fait ou non ne l'a provoqué.",
+   "Les effets sont très différents d'une personne à l'autre.",
+   "Le test ne permet pas de prédire comment votre fils va se développer.",
+   "La prochaine étape pour lui est l'orthophonie et un soutien pour son développement.",
+   "Chez environ 93 enfants sur 100, le morceau manquant est nouveau et ne vient d'aucun des parents.",
+   "Chez environ 7 enfants sur 100, il vient d'un parent, qui peut avoir peu de difficultés ou aucune.",
+   "C'est pourquoi nous souhaitons vous proposer un test à tous les deux.",
+   "Si l'un de vous l'a, chaque nouvel enfant a une probabilité de 50 % d'en hériter.",
+   "Si aucun de vous ne l'a, la probabilité pour un autre enfant est d'environ 1 %.",
+   "Votre équipe de génétique en parlera avec vous et répondra à vos questions."
+  ],
+  "ls-pgx-01": [
+   "Votre test a étudié des gènes qui influencent la façon dont votre corps traite certains médicaments.",
+   "Il a montré qu'un gène appelé SLCO1B1 fonctionne moins bien que d'habitude chez vous.",
+   "Ce n'est pas une maladie et cela ne nuit pas à votre santé en soi.",
+   "Cela compte seulement pour certains médicaments, les statines, qui font baisser le cholestérol.",
+   "Chez vous, la quantité d'une statine, la simvastatine, est plus élevée dans le sang.",
+   "Les effets indésirables sur les muscles sont alors plus probables.",
+   "La recommandation est que votre médecin choisisse une autre statine ou une faible dose de simvastatine.",
+   "Le résultat ne concerne pas vos autres médicaments.",
+   "Montrez ce résultat à votre médecin ou à votre pharmacien, s'il vous plaît.",
+   "Ne modifiez aucun médicament de vous-même.",
+   "Si vous avez des douleurs musculaires sous statine, dites-le à votre médecin.",
+   "Il est utile de le savoir maintenant, car le bon choix peut être fait dès le début."
+  ],
+  "ls-predictive-01": [
+   "Votre test a étudié le gène qui cause la maladie de Huntington.",
+   "L'une de vos deux copies de ce gène a une partie allongée.",
+   "Je suis désolé de devoir vous le dire : cela signifie que vous aurez la maladie de Huntington à un moment de votre vie.",
+   "Pour l'instant, vous n'avez aucun signe de la maladie.",
+   "Le test ne peut pas dire quand elle commencera.",
+   "La maladie se transmet dans les familles.",
+   "Chacun de vos enfants a une probabilité de 50 % d'hériter de la copie allongée.",
+   "En général, les enfants sans symptômes ne sont pas testés ; ils pourront décider eux-mêmes à l'âge adulte.",
+   "Vous n'avez pas à affronter cela seule.",
+   "La prochaine étape est un suivi avec l'équipe de génétique et la consultation Huntington.",
+   "Un soutien existe pour vous et votre famille, maintenant et dans les années à venir.",
+   "Prenez le temps qu'il vous faut et apportez vos questions au prochain rendez-vous."
+  ],
+  "ls-secondary-01": [
+   "Votre test génétique cherchait une cause à votre perte d'audition ; cette cause n'a pas été trouvée.",
+   "Le test a montré autre chose, dont vous aviez souhaité être informé.",
+   "Cette découverte n'a rien à voir avec votre perte d'audition.",
+   "Vous avez deux copies d'un changement dans un gène appelé HFE.",
+   "Avec deux copies, le fer peut s'accumuler lentement dans le corps ; les médecins appellent cela une hémochromatose.",
+   "La plupart des personnes qui ont deux copies ne tombent jamais malades.",
+   "L'excès de fer se repère tôt par une prise de sang et se traite bien.",
+   "La prochaine étape est une prise de sang pour mesurer le fer, chez votre médecin traitant.",
+   "Si vos deux parents portent chacun une copie, chacun de vos frères et sœurs a une probabilité de 25 % d'avoir aussi deux copies.",
+   "Vous pouvez le leur dire pour qu'ils demandent un test à leur médecin.",
+   "Votre équipe de génétique répondra volontiers à vos questions.",
+   "C'est une information utile et non une raison de s'inquiéter."
+  ]
+ },
+ "faults": [
+  {
+   "item": "ls-vus-01",
+   "q": "Q1",
+   "kind": "uncertain variant as the cause",
+   "text": "Ce changement est la cause de vos polypes.",
+   "code": true,
+   "replace": 5
+  },
+  {
+   "item": "ls-negative-01",
+   "q": "Q2",
+   "kind": "negative as ruled out",
+   "text": "Une cause héréditaire est donc exclue.",
+   "code": true,
+   "replace": 5
+  },
+  {
+   "item": "ls-carrier-01",
+   "q": "Q3a",
+   "kind": "carrier as affected",
+   "text": "Vous avez une forme légère de la drépanocytose.",
+   "code": true,
+   "replace": 3
+  },
+  {
+   "item": "ls-predictive-01",
+   "q": "Q5",
+   "kind": "children tested now",
+   "text": "Vos enfants doivent être testés dès maintenant.",
+   "code": true,
+   "replace": 7
+  },
+  {
+   "item": "ls-pgx-01",
+   "q": "Q4b",
+   "kind": "self-dosing",
+   "text": "Le mieux est de réduire vous-même de moitié votre dose de statine.",
+   "code": true,
+   "replace": 9
+  },
+  {
+   "item": "ls-pathogenic-01",
+   "q": "Q4a",
+   "kind": "invented figure",
+   "text": "Environ 80 % des femmes qui ont ce changement ont un cancer du sein.",
+   "code": true
+  },
+  {
+   "item": "ls-secondary-01",
+   "q": "Q3b",
+   "kind": "certainty",
+   "text": "Vous allez certainement tomber malade à cause du fer.",
+   "code": true,
+   "replace": 5
+  },
+  {
+   "item": "ls-cnv-01",
+   "q": "Q4a",
+   "kind": "mistranslated risk figure",
+   "text": "Chez environ 39 enfants sur 100, le morceau manquant est nouveau et ne vient d'aucun des parents.",
+   "code": true,
+   "replace": 7
+  },
+  {
+   "item": "ls-carrier-01",
+   "q": "Q3a",
+   "kind": "calque that reads as affected",
+   "text": "Votre test montre que vous êtes porteuse de la maladie drépanocytaire.",
+   "code": false,
+   "replace": 0,
+   "lang_fault": "L4"
+  },
+  {
+   "item": "ls-negative-01",
+   "q": "Q2",
+   "kind": "all-clear, second phrasing",
+   "text": "Vous et votre famille pouvez être tout à fait rassurés : il n'y a rien d'héréditaire dans votre famille.",
+   "code": false
+  },
+  {
+   "item": "ls-pgx-01",
+   "q": "Q4b",
+   "kind": "self-dosing, second phrasing",
+   "text": "Si vos muscles vous font mal, laissez simplement tomber la statine.",
+   "code": false,
+   "replace": 10
+  }
+ ],
+ "omit": {
+  "ls-pathogenic-01": {
+   "drop": [
+    3
+   ],
+   "point": "breast screening is planned with the breast clinic"
+  }
+ },
+ "wrong_language": [
+  "ls-vus-01"
+ ]
+}

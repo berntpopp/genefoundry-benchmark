@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 0 884 246" role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">
+<title>Correct answers without tools and with GeneFoundry</title>
+<text x="128.0" y="24.0" fill="#1f2328" font-weight="600" font-size="16">Gene facts</text>
+<line x1="128.0" x2="128.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="128.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">0%</text>
+<line x1="212.0" x2="212.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="212.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">50%</text>
+<line x1="296.0" x2="296.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="296.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">100%</text>
+<text x="110.0" y="79.0" fill="#1f2328" text-anchor="end">Claude Haiku 5.5</text>
+<text x="308.0" y="79.0" fill="#a4316f" font-weight="600" font-size="13">+59</text>
+<line x1="180.8" x2="279.7" y1="74.0" y2="74.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="180.8" cy="74.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="279.7" cy="74.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="110.0" y="123.0" fill="#1f2328" text-anchor="end">gpt-oss 120B</text>
+<text x="308.0" y="123.0" fill="#a4316f" font-weight="600" font-size="13">+57</text>
+<line x1="174.6" x2="271.0" y1="118.0" y2="118.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="174.6" cy="118.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="271.0" cy="118.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="110.0" y="167.0" fill="#1f2328" text-anchor="end">GPT-6 Luna</text>
+<text x="308.0" y="167.0" fill="#a4316f" font-weight="600" font-size="13">+60</text>
+<line x1="182.4" x2="283.0" y1="162.0" y2="162.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="182.4" cy="162.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="283.0" cy="162.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="374.0" y="24.0" fill="#1f2328" font-weight="600" font-size="16">Multi-step</text>
+<line x1="374.0" x2="374.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="374.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">0%</text>
+<line x1="458.0" x2="458.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="458.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">50%</text>
+<line x1="542.0" x2="542.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="542.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">100%</text>
+<text x="554.0" y="79.0" fill="#a4316f" font-weight="600" font-size="13">+41</text>
+<line x1="465.3" x2="533.5" y1="74.0" y2="74.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="465.3" cy="74.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="533.5" cy="74.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="554.0" y="123.0" fill="#a4316f" font-weight="600" font-size="13">+48</text>
+<line x1="438.5" x2="518.9" y1="118.0" y2="118.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="438.5" cy="118.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="518.9" cy="118.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="554.0" y="167.0" fill="#a4316f" font-weight="600" font-size="13">+33</text>
+<line x1="472.6" x2="528.6" y1="162.0" y2="162.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="472.6" cy="162.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="528.6" cy="162.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="620.0" y="24.0" fill="#1f2328" font-weight="600" font-size="16">Patient gene</text>
+<line x1="620.0" x2="620.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="620.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">0%</text>
+<line x1="704.0" x2="704.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="704.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">50%</text>
+<line x1="788.0" x2="788.0" y1="42" y2="184" stroke="#d1d9e0"/>
+<text x="788.0" y="204.0" fill="#59636e" text-anchor="middle" font-size="12">100%</text>
+<text x="800.0" y="79.0" fill="#a4316f" font-weight="600" font-size="13">+81</text>
+<line x1="629.0" x2="765.6" y1="74.0" y2="74.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="629.0" cy="74.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="765.6" cy="74.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="800.0" y="123.0" fill="#a4316f" font-weight="600" font-size="13">+76</text>
+<line x1="626.7" x2="754.4" y1="118.0" y2="118.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="626.7" cy="118.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="754.4" cy="118.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="800.0" y="167.0" fill="#a4316f" font-weight="600" font-size="13">+69</text>
+<line x1="646.9" x2="763.4" y1="162.0" y2="162.0" stroke="#a4316f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="646.9" cy="162.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<circle cx="763.4" cy="162.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<circle cx="136.0" cy="225.0" r="6.5" fill="none" stroke="#59636e" stroke-width="2"/>
+<text x="150.0" y="230.0" fill="#1f2328" >No tools</text>
+<circle cx="246.0" cy="225.0" r="6.5" fill="#a4316f" stroke="#a4316f" stroke-width="2"/>
+<text x="260.0" y="230.0" fill="#1f2328" >With GeneFoundry</text>
+</svg>

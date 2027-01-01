@@ -1,0 +1,24 @@
+[
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-haiku-5.5",
+    "arms": {
+      "competitor_tooluniverse": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.5466666666666666,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 15.826666666666666,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.08677337826453244,
+        "tokens_mean": 55141.08,
+        "seconds_mean": 49.43098666666667
+      }
+    }
+  }
+]

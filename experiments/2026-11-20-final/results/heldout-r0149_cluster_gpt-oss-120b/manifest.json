@@ -1,0 +1,119 @@
+{
+  "generated": "2026-11-26T08:24:02+00:00",
+  "analysis_commit": "65b5026",
+  "log_dirs": [
+    "logs/cluster/bih-r0149-heldout-gpt-oss-120b",
+    "logs/cluster/bih-r0149-heldout-gpt-oss-120b-gt"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-25T21-26-52-00-00_genehop-closed-book_ktY8dLEbthQnNFPAooFf92.eval",
+      "sha256": "f2220cadc86ec37bd9d4951bcf280d35ae9c63367dc7e3e7344c19a6caba7ba5",
+      "task": "genehop_closed_book",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-25T21:26:52+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-25T21-46-52-00-00_genehop-genefoundry_2JoNCoVRThDDd7Frm3WpsX.eval",
+      "sha256": "a0088f70a1828cb13423e8fba490f44b5f835079c16d1e01cae42b1cd03e3ca1",
+      "task": "genehop_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-25T21:46:52+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-25T22-19-13-00-00_rare-closed-book_HBTMRmNHGcQdByaFRDw94s.eval",
+      "sha256": "d6933e8652f8494580d4d0f08153bed5889db6763d0a52206d7083560e6e9d44",
+      "task": "rare_closed_book",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-25T22:19:13+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-25T23-45-44-00-00_rare-genefoundry_Jp3RsCYpBGR64MddxJNH34.eval",
+      "sha256": "e9372f09e22684be341447e9d25fff379a160582dbf26a0f2da7a5c44807308f",
+      "task": "rare_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-25T23:45:44+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-25T21-26-52-00-00_geneturing-closed-book_mVA6aQ2WKxr5whdvAD3E8b.eval",
+      "sha256": "002e04c31352efd48ee84fa4cc489ac91e1f10ddfb51c19eae08d0303fd03fb5",
+      "task": "geneturing_closed_book",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-25T21:26:52+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-25T22-56-36-00-00_geneturing-genefoundry_4WTrEa7cEpC8uTzoWftgQf.eval",
+      "sha256": "82f4d756b81ad891587c21e945590b1988f2ebb1cf298e05f837344c6c7340d0",
+      "task": "geneturing_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-25T22:56:36+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

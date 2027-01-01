@@ -1,0 +1,44 @@
+# credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.*
+credentials*
+scripts/cluster/*.env
+
+# raw logs: hold full traces, held-out ones included, and once held a client secret
+logs/
+*.eval
+.inspect_ai/
+
+# held-out and sealed material (see docs/data-availability.md); result folders and hashes are fine
+data/**/*heldout*
+data/skills/*/all.jsonl
+sealed/
+seeds/
+*.seed
+data/skills/germline-classification/timesplit/pool.jsonl
+
+# case reports, licensed full texts, review sheets, download caches
+experiments/2026-12-w2-case-reports/
+experiments/**/cache/
+owner_review*
+data/hgnc/
+
+# private records
+docs/LOGBOOK.md
+*.sqlite
+*.db
+
+# local tools
+.claude/
+.worktrees/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/

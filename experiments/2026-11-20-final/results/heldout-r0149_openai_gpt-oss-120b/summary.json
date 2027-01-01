@@ -1,0 +1,124 @@
+[
+  {
+    "suite": "geneturing_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-oss-120b",
+    "arms": {
+      "closed_book": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.27714285714285714,
+        "not_attempted_rate": 0.2342857142857143,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 527.6457142857142,
+        "seconds_mean": 1.8538
+      },
+      "competitor_marrvel_mcp": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.819047619047619,
+        "not_attempted_rate": 0.04,
+        "limit_rate": 0.011428571428571429,
+        "blank_rate": 0.005714285714285714,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.5085714285714285,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.011400651465798045,
+        "tokens_mean": 19071.49142857143,
+        "seconds_mean": 10.509222857142857
+      },
+      "competitor_tooluniverse": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8914285714285715,
+        "not_attempted_rate": 0.04,
+        "limit_rate": 0.017142857142857144,
+        "blank_rate": 0.005714285714285714,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 5.097142857142857,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.008968609865470852,
+        "tokens_mean": 80046.65142857142,
+        "seconds_mean": 18.613777142857142
+      },
+      "genefoundry": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8819047619047619,
+        "not_attempted_rate": 0.022857142857142857,
+        "limit_rate": 0.011428571428571429,
+        "blank_rate": 0.005714285714285714,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.6285714285714286,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.15905511811023623,
+        "tokens_mean": 71815.18285714286,
+        "seconds_mean": 17.0014
+      }
+    },
+    "paired": {
+      "n_items": 175,
+      "closed": 0.27714285714285714,
+      "enabled": 0.8819047619047619,
+      "delta": 0.6047619047619047,
+      "delta_ci_low": 0.5304761904761904,
+      "delta_ci_high": 0.6761904761904762,
+      "gained": 106,
+      "lost": 0,
+      "mcnemar_p": 2.465190328815662e-32
+    },
+    "competitor_marrvel_mcp_vs_closed": {
+      "n_items": 175,
+      "closed": 0.27714285714285714,
+      "enabled": 0.819047619047619,
+      "delta": 0.5419047619047619,
+      "delta_ci_low": 0.46285714285714286,
+      "delta_ci_high": 0.6180952380952381,
+      "gained": 96,
+      "lost": 2,
+      "mcnemar_p": 3.0620424897058794e-26
+    },
+    "genefoundry_vs_competitor_marrvel_mcp": {
+      "n_items": 175,
+      "closed": 0.819047619047619,
+      "enabled": 0.8819047619047619,
+      "delta": 0.06285714285714286,
+      "delta_ci_low": 0.002857142857142857,
+      "delta_ci_high": 0.12571428571428572,
+      "gained": 21,
+      "lost": 9,
+      "mcnemar_p": 0.04277394525706768
+    },
+    "competitor_tooluniverse_vs_closed": {
+      "n_items": 175,
+      "closed": 0.27714285714285714,
+      "enabled": 0.8914285714285715,
+      "delta": 0.6142857142857143,
+      "delta_ci_low": 0.54,
+      "delta_ci_high": 0.6857142857142857,
+      "gained": 110,
+      "lost": 1,
+      "mcnemar_p": 8.628166150854817e-32
+    },
+    "genefoundry_vs_competitor_tooluniverse": {
+      "n_items": 175,
+      "closed": 0.8914285714285715,
+      "enabled": 0.8819047619047619,
+      "delta": -0.009523809523809525,
+      "delta_ci_low": -0.054285714285714284,
+      "delta_ci_high": 0.03428571428571429,
+      "gained": 7,
+      "lost": 10,
+      "mcnemar_p": 0.629058837890625
+    }
+  }
+]

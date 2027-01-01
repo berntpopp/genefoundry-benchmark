@@ -1,0 +1,154 @@
+{
+  "generated": "2026-11-19T20:13:34+00:00",
+  "analysis_commit": "1545e78",
+  "log_dirs": [
+    "logs/2026-11-19-postdeploy-hosted/anthropic_claude-sonnet-5.5"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-19T19-26-50-00-00_marrvel-closed-book_7Ta7jdtHt7y9MARhPjNxTs.eval",
+      "sha256": "aaded3b14429268df73a35be833e231194614b154c4e2afe141ea16abfdfcab5",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T19:26:50+00:00",
+      "status": "success",
+      "harness_commit": "445d47c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T19-27-13-00-00_genehop-closed-book_coUievvFpef4dRYChgy5YU.eval",
+      "sha256": "f8b1108cbb6d83fbca41663af1bfec8c566faa3964cb4e3cc0632e0507e4e14f",
+      "task": "genehop_closed_book",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T19:27:13+00:00",
+      "status": "success",
+      "harness_commit": "445d47c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T19-29-49-00-00_marrvel-competitor_TkVcwQ59WVnCKrHLJmfsnZ.eval",
+      "sha256": "7657e61419b25169b20c2091f326f36336f06f36bf1c7fc9d5f3e8e6736151e3",
+      "task": "marrvel_competitor",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-19T19:29:49+00:00",
+      "status": "success",
+      "harness_commit": "445d47c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T19-31-05-00-00_genehop-competitor_NfZxMy9HXbZV7N7SxZmAXk.eval",
+      "sha256": "f8559dc1a92304db3b3a768c06dee42c75582817d8f5aefe54488a36f655448d",
+      "task": "genehop_competitor",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-19T19:31:05+00:00",
+      "status": "success",
+      "harness_commit": "445d47c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T19-32-29-00-00_marrvel-competitor_9USomNMudEKrmHGdygELvu.eval",
+      "sha256": "7f42fc133c5801ef77274f9f009ca7d0f3416b5ff59fc4bbb206d79568d2ffdc",
+      "task": "marrvel_competitor",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-19T19:32:29+00:00",
+      "status": "success",
+      "harness_commit": "445d47c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T19-33-47-00-00_genehop-competitor_bUtgjd3mE6pyeJMMRoyDxr.eval",
+      "sha256": "eb1c398733fd697f4f182894e7327c40cf810718cbf28e33e470734df9de5c0a",
+      "task": "genehop_competitor",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-19T19:33:47+00:00",
+      "status": "success",
+      "harness_commit": "445d47c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-09-55-00-00_marrvel-genefoundry_Cc8F6u5SeM585vwRKzqYSt.eval",
+      "sha256": "b7dc82b390ed2f8d217b09ab6974e09afda42ce4a5898c6f8ff133636aa4b674",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T20:09:55+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-10-56-00-00_genehop-genefoundry_gYfTee7fRZUC47CLZRmEN7.eval",
+      "sha256": "a2e5c5f1f586f6a057a38606f7f679180805142c8d81a3a9665f96c77c37586d",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-sonnet-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T20:10:56+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

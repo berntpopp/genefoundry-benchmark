@@ -1,0 +1,50 @@
+[
+  {
+    "suite": "reportreview_core",
+    "protocol": "v3",
+    "model": "ollama/gemma4-31b-ctx64k",
+    "arms": {
+      "genefoundry": {
+        "samples": 10,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8833333333333333,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.1,
+        "blank_rate": 0.1,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 5.6,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.03571428571428571,
+        "tokens_mean": 127879.5,
+        "seconds_mean": 45.4814
+      },
+      "genefoundry_skill_final": {
+        "samples": 10,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.825,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.1,
+        "blank_rate": 0.1,
+        "truncated_rate": 0.1,
+        "tool_calls_mean": 5,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.22,
+        "tokens_mean": 209565.5,
+        "seconds_mean": 62.725
+      }
+    },
+    "genefoundry_vs_genefoundry_skill_final": {
+      "n_items": 10,
+      "closed": 0.825,
+      "enabled": 0.8833333333333333,
+      "delta": 0.05833333333333335,
+      "delta_ci_low": -0.07499999999999998,
+      "delta_ci_high": 0.22500000000000003,
+      "gained": 1,
+      "lost": 0,
+      "mcnemar_p": 1.0
+    }
+  }
+]

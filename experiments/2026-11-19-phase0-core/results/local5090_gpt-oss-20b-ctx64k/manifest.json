@@ -1,0 +1,118 @@
+{
+  "generated": "2026-11-20T06:15:28+00:00",
+  "analysis_commit": "4e8ef70",
+  "log_dirs": [
+    "logs/2026-11-19-phase0-local5090/gpt-oss-20b-ctx64k"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-19T17-35-43-00-00_marrvel-closed-book_fF3Ff3DsuBgCWNgfWtbcnj.eval",
+      "sha256": "c2bdc1da1358a6679d24465d1d6fde09b2f004c2853ec9b8b807f6b1148466f1",
+      "task": "marrvel_closed_book",
+      "model": "ollama/gpt-oss-20b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T17:35:43+00:00",
+      "status": "success",
+      "harness_commit": "2a661f9",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T17-42-03-00-00_genehop-closed-book_bdgc8zdi4zE2Kjh2Nm874x.eval",
+      "sha256": "92293fceee2d33d0935b6d97608a9f8cb53780203b8462d66bc6bfbdfb957db5",
+      "task": "genehop_closed_book",
+      "model": "ollama/gpt-oss-20b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T17:42:03+00:00",
+      "status": "success",
+      "harness_commit": "56a955e",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T18-14-07-00-00_genehop-competitor_Df2g9q6icUDKxF5t7fJUzW.eval",
+      "sha256": "4417ea41e667529982cd0eb45e7839ab4012090ef2585ed6a9e5207ada166bba",
+      "task": "genehop_competitor",
+      "model": "ollama/gpt-oss-20b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-19T18:14:07+00:00",
+      "status": "started",
+      "harness_commit": "c6a151d",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T05-13-49-00-00_marrvel-competitor_KbDazq2Dqx9cXZmw7QPmk4.eval",
+      "sha256": "5d63c4deb63f3eee3ead7ecccd9ad0409b5e6a24c3d1b3c94841ca5f261eec2b",
+      "task": "marrvel_competitor",
+      "model": "ollama/gpt-oss-20b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-20T05:13:49+00:00",
+      "status": "success",
+      "harness_commit": "6fdbfe0",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T05-20-48-00-00_marrvel-competitor_FAuvUwP3scvDdDtcJtaYNi.eval",
+      "sha256": "25ce25020afba2056f6b356b2fc6c45692c9f6c9364120d735064bae6c61c894",
+      "task": "marrvel_competitor",
+      "model": "ollama/gpt-oss-20b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T05:20:48+00:00",
+      "status": "success",
+      "harness_commit": "6fdbfe0",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T05-46-41-00-00_genehop-competitor_2HgABpQT2qUDuPyTchVjdZ.eval",
+      "sha256": "55cbece615e1d02797531d5c2a25686360a9a07464a0e37cea3b3f03882ecf98",
+      "task": "genehop_competitor",
+      "model": "ollama/gpt-oss-20b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T05:46:41+00:00",
+      "status": "success",
+      "harness_commit": "ae6af9c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

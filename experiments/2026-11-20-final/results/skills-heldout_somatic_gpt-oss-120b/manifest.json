@@ -1,0 +1,46 @@
+{
+  "generated": "2026-11-22T19:20:24+00:00",
+  "analysis_commit": "6cabe81",
+  "log_dirs": [
+    "logs/cluster/bih-somatic-heldout-gpt-oss-120b"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-22T17-52-38-00-00_somatic-genefoundry_79DZDCthdis8UvxaVASh66.eval",
+      "sha256": "71ff5169381277fdc8a699c607aa22e3a86ae3183f66b4552491f652704829c2",
+      "task": "somatic_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry_skill_v6",
+      "created": "2026-11-22T17:52:38+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-22T17-52-38-00-00_somatic-genefoundry_EckK2JouY4sKMbnfcH7DoK.eval",
+      "sha256": "f7ea1725e0cc68df3a6f27574dd74d83103773321b3637bd823d87f80020197c",
+      "task": "somatic_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-22T17:52:38+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

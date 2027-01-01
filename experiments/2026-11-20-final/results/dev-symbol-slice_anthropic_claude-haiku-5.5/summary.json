@@ -1,0 +1,69 @@
+[
+  {
+    "suite": "rare_symbol_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-haiku-5.5",
+    "arms": {
+      "genefoundry_skills_off": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.84,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 1.8,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 46913.36,
+        "seconds_mean": 6.14936
+      },
+      "competitor_marrvel_mcp": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.64,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 2.24,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 17903.52,
+        "seconds_mean": 7.78664
+      },
+      "competitor_tooluniverse": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.6,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 1.04,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 4418.72,
+        "seconds_mean": 7.77628
+      },
+      "competitor_biomcp": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.48,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 1.32,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 6492.4,
+        "seconds_mean": 6.69756
+      }
+    }
+  }
+]

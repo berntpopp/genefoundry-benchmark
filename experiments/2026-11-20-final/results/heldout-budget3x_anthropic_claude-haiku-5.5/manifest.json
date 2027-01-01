@@ -1,0 +1,29 @@
+{
+  "generated": "2026-11-26T02:06:36+00:00",
+  "analysis_commit": "df363a0",
+  "log_dirs": [
+    "logs/2026-11-20-final-heldout-budget3x/anthropic_claude-haiku-5.5"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-26T01-45-08-00-00_rare-competitor_fcYwbGQcPn7YnUcqvnrjYk.eval",
+      "sha256": "e73ba2d119ffc6380f8ab9dd90c06d4bb2e316b0ea18ce7031c0735590f445ab",
+      "task": "rare_competitor",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-26T01:45:08+00:00",
+      "status": "success",
+      "harness_commit": "318582d",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

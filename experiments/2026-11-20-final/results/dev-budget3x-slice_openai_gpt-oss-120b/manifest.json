@@ -1,0 +1,28 @@
+{
+  "generated": "2026-11-25T23:57:07+00:00",
+  "analysis_commit": "c8f2011",
+  "log_dirs": [
+    "logs/2026-11-20-final-dev-budget3x-slice/openai_gpt-oss-120b"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-25T23-40-34-00-00_rare-competitor_EuM8CsrpP759bqYZJwCBWH.eval",
+      "sha256": "a19617f385ec46a7bdfd06481238412ab06ee71d83eef868573c4468037bc43b",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-25T23:40:34+00:00",
+      "status": "success",
+      "harness_commit": "f796927",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

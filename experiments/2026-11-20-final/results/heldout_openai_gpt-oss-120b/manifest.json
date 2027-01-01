@@ -1,0 +1,281 @@
+{
+  "generated": "2026-11-26T00:41:34+00:00",
+  "analysis_commit": "9d13bea",
+  "log_dirs": [
+    "logs/2026-11-20-final-heldout/openai_gpt-oss-120b"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-20T08-27-15-00-00_genehop-closed-book_YgSmZKpVimMza43SaxfhbX.eval",
+      "sha256": "bfb235b8a902c9c21f5f388079dfdc6d6e8a7a719a2cde80b6a2c736eae61953",
+      "task": "genehop_closed_book",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T08:27:15+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T08-30-01-00-00_rare-closed-book_A39XeoorjnLJzGYv82spjk.eval",
+      "sha256": "bfa42026b9f6f1f5a4ac763dc450cea2076d4948942c00c15c992ddee2ba9d5b",
+      "task": "rare_closed_book",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T08:30:01+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T08-35-26-00-00_geneturing-closed-book_54JzPsTMzVqhAD2BWyrFUE.eval",
+      "sha256": "15cc4550c8fc4dcc6c8ef84b3bf9cf58ebd431acac589337b7ec9434ec1dfed8",
+      "task": "geneturing_closed_book",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T08:35:26+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T08-37-18-00-00_genehop-genefoundry_LvrQWnG7RvrrggV8GPF4Xe.eval",
+      "sha256": "30d0b1ecc066d22eec4e3181b0dcc158f1e717170741d1bf0c71a895cacd9c53",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:37:18+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T08-43-21-00-00_rare-genefoundry_7R9NUGKPjdGEsvEqGLqHzJ.eval",
+      "sha256": "fb9a56d347c3b701e43c96143b564815adfd43f0aa77b04e6c824ea4db55b6b4",
+      "task": "rare_genefoundry",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:43:21+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T08-49-39-00-00_geneturing-genefoundry_6skJAfFE4CvRg4sHT4WCGy.eval",
+      "sha256": "2acbd78fae4d55367531a80b58824909516df02e99b172b35a1958e7e519fe16",
+      "task": "geneturing_genefoundry",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T08:49:39+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-20T09-14-56-00-00_genehop-competitor_dsRKTxgNx9yp85GszcwspB.eval",
+      "sha256": "7601bd2dded50c371a7f39e0696df1645155e9909f4ca76b6417445af746f042",
+      "task": "genehop_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-20T09:14:56+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T09-32-27-00-00_rare-competitor_CLYPaBGMgey6WK8p3aV7C5.eval",
+      "sha256": "751636249d58dd74769ed74bfa38858876682e3ca1a10cd3ad4eaa24aa0d058d",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-20T09:32:27+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T09-51-19-00-00_genehop-competitor_SRX3eBe4MD8sYBek36h5Xi.eval",
+      "sha256": "69c44653c0f13550b58e08743d17a62954704f1a945f1717869052675fad9bcd",
+      "task": "genehop_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T09:51:19+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T10-01-37-00-00_rare-competitor_MZmW4vXen8WysN8Hb6SnRd.eval",
+      "sha256": "b6fee1463175bb41b77974a18738f10f0852cb7c5c97c0bdae9d3bcd0f099ffd",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T10:01:37+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-22T15-06-03-00-00_geneturing-competitor_9Hue7JUPrUn6JsfhFe7dZW.eval",
+      "sha256": "1988d6ebc530953ee2826bd609b12c941da97b9bab1443973c40666b0344cffc",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-22T15:06:03+00:00",
+      "status": "success",
+      "harness_commit": "5107715",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T15-14-16-00-00_geneturing-competitor_6jYK6DjRX9hHQeCrmDujP7.eval",
+      "sha256": "8a0f9ca33d758f40e3dae0cf2deb968093f6adf6541e3bddd130b2f5cfeaab21",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-22T15:14:16+00:00",
+      "status": "success",
+      "harness_commit": "5107715",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-26T00-03-24-00-00_genehop-competitor_MVzndgtrJJqzUWYonZDzGf.eval",
+      "sha256": "9adb3229b44ed483516cfcc7b477abad16672c08f2c4b7fbdaf0fd24404cedc3",
+      "task": "genehop_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_biomcp",
+      "created": "2026-11-26T00:03:24+00:00",
+      "status": "success",
+      "harness_commit": "9d13bea",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-26T00-13-54-00-00_rare-competitor_WSQRgVkvomDVCJJQ3rMjcW.eval",
+      "sha256": "9f79188a3e470ecfa4d552a8ede598c93efae4a25ec4ec44257c1b13982a93c9",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "competitor_biomcp",
+      "created": "2026-11-26T00:13:54+00:00",
+      "status": "success",
+      "harness_commit": "9d13bea",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-26T00-29-50-00-00_geneturing-competitor_e9oqzFrjt5CLdwHSJWhk7u.eval",
+      "sha256": "fc0582906d78da40f36cf71f49da4617b0244f83fcaa5145d2103347091ec72c",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-oss-120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_biomcp",
+      "created": "2026-11-26T00:29:50+00:00",
+      "status": "success",
+      "harness_commit": "9d13bea",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

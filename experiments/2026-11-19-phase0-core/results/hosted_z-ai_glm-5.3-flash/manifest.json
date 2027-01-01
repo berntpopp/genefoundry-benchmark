@@ -1,0 +1,81 @@
+{
+  "generated": "2026-11-19T10:00:13+00:00",
+  "analysis_commit": "6363e5a",
+  "log_dirs": [
+    "logs/2026-11-19-phase0-hosted/z-ai_glm-5.3-flash"
+  ],
+  "logs": [
+    {
+      "log": "2026-11-19T05-17-26-00-00_marrvel-genefoundry_9KeHhHmZ8mcYrLvMd64BZ2.eval",
+      "sha256": "a56cbc7aab59e5525d96f3feaf647c6bf2dbf9a491caa465c42734989f4e6081",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/z-ai/glm-5.3-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T05:17:26+00:00",
+      "status": "success",
+      "harness_commit": "389af1c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T06-00-59-00-00_genehop-closed-book_Myq7KTASMfMCTUqHwyzGso.eval",
+      "sha256": "24bdde04ead33f95b43f255c76538aeb4d86c3b2b0feeb80b5859a4fe7027e9c",
+      "task": "genehop_closed_book",
+      "model": "openrouter/z-ai/glm-5.3-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T06:00:59+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T06-29-28-00-00_genehop-genefoundry_iHeRQqKiQDD9XPrmZHcxzP.eval",
+      "sha256": "35bcf05db9934021dab11f7b8b462fff1ba14076c7fbbea7ce430750b26704ae",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/z-ai/glm-5.3-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T06:29:28+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T07-04-41-00-00_marrvel-closed-book_iBiRDCvGi2FfQWJegaoEky.eval",
+      "sha256": "d85f9eee216423950854c8894202761abfa726aea1411b7cfab6074fb20f1d77",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/z-ai/glm-5.3-flash",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T07:04:41+00:00",
+      "status": "success",
+      "harness_commit": "d5a330b",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

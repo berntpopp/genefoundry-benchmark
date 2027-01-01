@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-23T21:03:56+00:00",
+  "analysis_commit": "82fb215",
+  "log_dirs": [
+    "logs/ho149/anthropic_claude-haiku-5.5"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-20T08-31-51-00-00_geneturing-closed-book_4RNNhP2TJMP2hCagWsan2Z.eval",
+      "sha256": "9fa7531a41a892281638324c3728722ed5abbb4fa03f03a2b1c708ce3b273b71",
+      "task": "geneturing_closed_book",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T08:31:51+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T14-28-38-00-00_geneturing-competitor_WaiM6uP7zG5eKuGjUU4pgt.eval",
+      "sha256": "bed72df49a065ada2e41624f97c44ece57387947c6410cec3c7ac677241bdaa4",
+      "task": "geneturing_competitor",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-22T14:28:38+00:00",
+      "status": "success",
+      "harness_commit": "d5594d9",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T14-34-07-00-00_geneturing-competitor_Umn4J7ZySkog6wmpzWwjW7.eval",
+      "sha256": "4858c625899630264e4cd71b958a2c1a94d5a7b201c6f7d6ecbf7a1f2e4487d4",
+      "task": "geneturing_competitor",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-22T14:34:07+00:00",
+      "status": "success",
+      "harness_commit": "d5594d9",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-23T20-39-48-00-00_geneturing-genefoundry_EQzErmqh83vUwwtrXzTdf8.eval",
+      "sha256": "2fad4160935526ed037ccfa85c5308dcf7fddaf2908c3470315b1cdd52aa9161",
+      "task": "geneturing_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-23T20:39:48+00:00",
+      "status": "success",
+      "harness_commit": "83efc0c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

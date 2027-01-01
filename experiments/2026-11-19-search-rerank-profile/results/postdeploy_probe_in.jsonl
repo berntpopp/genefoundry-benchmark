@@ -1,0 +1,396 @@
+{"name": "gnomad_resolve_variant_id", "arguments": {"query": "rs80357906"}, "kind": "replay"}
+{"name": "hgnc_resolve_symbol", "arguments": {"query": "BRAF"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "BRCA1"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Shprintzen-Goldberg syndrome"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Phenotypic abnormality"}, "kind": "replay"}
+{"name": "metadome_resolve_transcript", "arguments": {"query": "TP53"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Aicardi syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Distal renal tubular acidosis"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Distal renal tubular acidosis"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Distal renal tubular acidosis", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Distal renal tubular acidosis"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Pseudohypoparathyroidism Ic"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Pseudohypoparathyroidism Ic"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Pseudohypoparathyroidism Ic", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Pseudohypoparathyroidism Ic"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Bile acid malabsorption"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Bile acid malabsorption"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Bile acid malabsorption", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Bile acid malabsorption"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Currarino syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Currarino syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Currarino syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Currarino syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Nephropathy due to CFHR5 deficiency", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Achromatopsia"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Achromatopsia"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Achromatopsia", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Achromatopsia"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Hyperphenylalaninemia"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Hyperphenylalaninemia"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Hyperphenylalaninemia", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Hyperphenylalaninemia"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Sialidosis"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Sialidosis"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Sialidosis", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Sialidosis"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Siddiqi syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Siddiqi syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Siddiqi syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Siddiqi syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Corneal fleck dystrophy"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Corneal fleck dystrophy"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Corneal fleck dystrophy", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Corneal fleck dystrophy"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Orofaciodigital syndrome XIV"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Orofaciodigital syndrome XIV"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Orofaciodigital syndrome XIV", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Orofaciodigital syndrome XIV"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Medullary thyroid carcinoma"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Medullary thyroid carcinoma"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Medullary thyroid carcinoma", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Medullary thyroid carcinoma"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Type diabetes mellitus"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Type diabetes mellitus"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Type diabetes mellitus", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Type diabetes mellitus"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Buschke-Ollendorff syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Buschke-Ollendorff syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Buschke-Ollendorff syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Buschke-Ollendorff syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Vascular malformation"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Vascular malformation"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Vascular malformation", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Vascular malformation"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "B-cell immunodeficiency"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "B-cell immunodeficiency"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "B-cell immunodeficiency", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "B-cell immunodeficiency"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Pigmented nodular adrenocortical disease"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Pigmented nodular adrenocortical disease"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Pigmented nodular adrenocortical disease", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Pigmented nodular adrenocortical disease"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Superoxide dismutase"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Superoxide dismutase"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Superoxide dismutase", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Superoxide dismutase"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Lichtenstein-Knorr syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Lichtenstein-Knorr syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Lichtenstein-Knorr syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Lichtenstein-Knorr syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Ablepharon-macrostomia syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Ablepharon-macrostomia syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Ablepharon-macrostomia syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Ablepharon-macrostomia syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Distal renal tubular acidosis"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Distal renal tubular acidosis"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Distal renal tubular acidosis", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Distal renal tubular acidosis"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Currarino syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Currarino syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Currarino syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Currarino syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Brody myopathy"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Brody myopathy"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Brody myopathy", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Brody myopathy"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Nephropathy due to CFHR5 deficiency", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Haim-Munk syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Haim-Munk syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Haim-Munk syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Haim-Munk syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Sialidosis"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Sialidosis"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Sialidosis", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Sialidosis"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Siddiqi syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Siddiqi syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Siddiqi syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Siddiqi syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Liver failure"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Liver failure"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Liver failure", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Liver failure"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Trichoepithelioma"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Trichoepithelioma"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Trichoepithelioma", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Trichoepithelioma"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Medullary thyroid carcinoma"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Medullary thyroid carcinoma"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Medullary thyroid carcinoma", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Medullary thyroid carcinoma"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Acrocallosal syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Acrocallosal syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Acrocallosal syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Acrocallosal syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Congenital disorder of deglycosylation"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Congenital disorder of deglycosylation"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Congenital disorder of deglycosylation", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Congenital disorder of deglycosylation"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Superoxide dismutase"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Superoxide dismutase"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Superoxide dismutase", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Superoxide dismutase"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Multiple system atrophy"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Multiple system atrophy"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Multiple system atrophy", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Multiple system atrophy"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Lichtenstein-Knorr syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Lichtenstein-Knorr syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Lichtenstein-Knorr syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Lichtenstein-Knorr syndrome"}, "kind": "replay"}
+{"name": "mondo_resolve_disease", "arguments": {"query": "Ablepharon-macrostomia syndrome"}, "kind": "replay"}
+{"name": "orphanet_resolve_disease", "arguments": {"query": "Ablepharon-macrostomia syndrome"}, "kind": "replay"}
+{"name": "gencc_resolve_identifier", "arguments": {"query": "Ablepharon-macrostomia syndrome", "kind": "disease"}, "kind": "replay"}
+{"name": "hpo_resolve_term", "arguments": {"query": "Ablepharon-macrostomia syndrome"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "gene disease associations for a disease phenotype list genes and genomic chromosome location"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "disease associated genes list genes for a disease and gene chromosome location cytogenetic bands"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "GenCC gene disease associations list genes for a disease; gene chromosome location"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "get genes associated with disease MONDO disease gene list and gene genomic chromosome location"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "gencc get disease curations gene assertions disease genes chromosome location"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "Orphanet disease associated genes list genes chromosome location disease"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "lookup InterPro identifier IPR024309 or Pfam PF12881 domain name description"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve full text of PMC article by PMC ID, full article text"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC full text article fetch by PMC identifier"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PubMed Central PMC article full text retrieval"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "search or fetch biomedical literature article full text PMC"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "get PMC article text using pmcid full text XML"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve article document content by PMID PMC id fulltext"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "literature full text article fetch PMC"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "fetch full text from PubMed Central document XML"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve PMC full text article by PMID and count tables article XML"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PubMed Central article details full text XML table count PMID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC article metadata tables full text by PMID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "fetch PMC article full text by PMID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PubMed Central PMC full text article XML fetch NCBI E-utilities"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "article full text tables supplementary table PMC"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "get article content from PubMed Central PMC fulltext tables XML by PMC ID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC table count article full text"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC article table extraction count number tables article PMID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "Europe PMC full text search retrieve article by PMID PMC API"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "fetch open access full text PMC article XML metadata body"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PubMed Central PMC table list table count article"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve PMC article full text figure captions by PMC ID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PubMed Central PMC full text article lookup captions figures XML"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "search biomedical literature article PMC full text"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "fetch full text of PubMed Central article using PMC ID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC article figures figure caption legends"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "Europe PMC full text XML get article PMC identifier"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "get publication passages full text PMC article figure legends"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "fetch figure captions from open access PMC full text for PMID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC full text article retrieval BioC figure caption legends captions XML endpoint"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "download PMC manuscript XML get figure legends from PMCID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve full text of PubMed Central PMC article by PMC ID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC full text article fetch by PMC ID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "get full text from Europe PMC / PubMed Central article PMCID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "article full text PMC XML download"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve article by PMCID full text"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "get publication passages full article text PMCID PMID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve PMC article full text and count tables from PMID or PMC ID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PubMed Central PMC article XML fetch full text by PMID tables count"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "retrieve PMC full-text article XML, tables, by PMCID"}, "kind": "replay"}
+{"name": "search_tools", "arguments": {"query": "PMC full text XML article tables figure table count"}, "kind": "replay"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Ablepharon-macrostomia syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Ablepharon-macrostomia syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Ablepharon-macrostomia syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Achromatopsia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Achromatopsia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Achromatopsia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Acrocallosal syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Acrocallosal syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Acrocallosal syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "B-cell immunodeficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "B-cell immunodeficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "B-cell immunodeficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Bile acid malabsorption"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Bile acid malabsorption"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Bile acid malabsorption"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Brody myopathy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Brody myopathy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Brody myopathy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Buschke-Ollendorff syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Buschke-Ollendorff syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Buschke-Ollendorff syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Chronic atrial and intestinal dysrhythmia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Congenital disorder of deglycosylation"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Congenital disorder of deglycosylation"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Congenital disorder of deglycosylation"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Corneal fleck dystrophy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Corneal fleck dystrophy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Corneal fleck dystrophy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Currarino syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Currarino syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Currarino syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Distal renal tubular acidosis"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Distal renal tubular acidosis"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Distal renal tubular acidosis"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Haim-Munk syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Haim-Munk syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Haim-Munk syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Hemolytic anemia due to phosphofructokinase deficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Hyperphenylalaninemia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Hyperphenylalaninemia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Hyperphenylalaninemia"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Immunodeficiency due to defect in MAPBP-interacting protein"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Intracranial hemorrhage in brain cerebrovascular malformations"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Lichtenstein-Knorr syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Lichtenstein-Knorr syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Lichtenstein-Knorr syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Liver failure"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Liver failure"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Liver failure"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Medullary thyroid carcinoma"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Medullary thyroid carcinoma"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Medullary thyroid carcinoma"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Mitochondrial DNA depletion syndrome 4A Alpers type"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Multiple system atrophy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Multiple system atrophy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Multiple system atrophy"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Nephropathy due to CFHR5 deficiency"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Neurodevelopmental disorder with gait disturbance"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Orofaciodigital syndrome XIV"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Orofaciodigital syndrome XIV"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Orofaciodigital syndrome XIV"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Pigmented nodular adrenocortical disease"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Pigmented nodular adrenocortical disease"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Pigmented nodular adrenocortical disease"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Proteasome-associated autoinflammatory syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Pseudohypoparathyroidism Ic"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Pseudohypoparathyroidism Ic"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Pseudohypoparathyroidism Ic"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Sensorineural deafness with mild renal dysfunction"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Shprintzen-Goldberg syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Shprintzen-Goldberg syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Shprintzen-Goldberg syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Sialidosis"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Sialidosis"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Sialidosis"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Siddiqi syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Siddiqi syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Siddiqi syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Spinal muscular atrophy with congenital bone fractures"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Split-foot malformation with mesoaxial polydactyly"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Spondylocarpotarsal synostosis syndrome"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Superoxide dismutase"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Superoxide dismutase"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Superoxide dismutase"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Trichoepithelioma"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Trichoepithelioma"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Trichoepithelioma"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Type diabetes mellitus"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Type diabetes mellitus"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Type diabetes mellitus"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "hpo_search_terms", "arguments": {"query": "Vascular malformation"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "orphanet_search_diseases", "arguments": {"query": "Vascular malformation"}}, "kind": "new_search"}
+{"name": "call_tool", "arguments": {"name": "mondo_search_diseases", "arguments": {"query": "Vascular malformation"}}, "kind": "new_search"}
+{"name": "search_tools", "arguments": {"query": "PMC article full text"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "get article by PMC ID"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "PubMed full text"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "number of tables in a PMC article"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "rank candidate genes for a patient from a list of HPO phenotype terms"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "cytogenetic band chromosome location of a gene"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "gene aliases and previous symbols"}, "kind": "targeted"}
+{"name": "search_tools", "arguments": {"query": "pharmacogenomics drug gene guideline"}, "kind": "targeted"}
+{"name": "call_tool", "arguments": {"name": "hpo_score_genes_for_phenotypes", "arguments": {"hpo_ids": ["HP:0000107", "HP:0000822", "HP:0001737", "HP:0003774"]}}, "kind": "feature"}
+{"name": "call_tool", "arguments": {"name": "hgnc_get_gene", "arguments": {"query": "CASR"}}, "kind": "feature"}
+{"name": "call_tool", "arguments": {"name": "gnomad_search_genes", "arguments": {"query": "CASR"}}, "kind": "feature"}
+{"name": "call_tool", "arguments": {"name": "pubtator_get_publication_passages", "arguments": {"pmids": ["PMC3518823"], "include_tables": true}}, "kind": "feature"}
+{"name": "call_tool", "arguments": {"name": "stringdb_get_interaction_partners", "arguments": {"identifiers": ["MAP3K1"], "limit": 500}}, "kind": "feature"}
+{"name": "call_tool", "arguments": {"name": "uniprot_get_protein", "arguments": {"accession": "TP53"}}, "kind": "feature"}

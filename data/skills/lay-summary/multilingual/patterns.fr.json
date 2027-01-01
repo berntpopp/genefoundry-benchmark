@@ -1,0 +1,376 @@
+{
+ "review_status": "MACHINE-DRAFTED, NOT REVIEWED BY A NATIVE SPEAKER",
+ "language": "French",
+ "words": [
+  110,
+  330
+ ],
+ "doctor_line": "(?im)^\\W*(for your doctor|pour votre médecin)\\W*:.*$",
+ "negation": "\\b(ne|pas|aucun|aucune|jamais|ni|personne|sans|rien|guère)\\b|\\bn['’]",
+ "negation_anywhere": true,
+ "clause_break": ";|,?\\s+\\b(mais|donc|c'est pourquoi|c’est pourquoi|pourtant|cependant|alors)\\b",
+ "percent_prefix": "pourcentage de",
+ "percent_words": "pour cent\\b|pour-cent\\b",
+ "ratio": [
+  "(?P<n>\\d+) (?:sur|parmi) (?P<d>\\d+)",
+  "(?P<n>\\d+) (?:\\w+ ){1,2}sur (?P<d>\\d+)",
+  "(?P<n>\\d+):(?P<d>\\d+)"
+ ],
+ "fractions": {
+  "\\bla moitié\\b|\\bune chance sur deux\\b": 0.5,
+  "\\bun quart\\b|\\bune chance sur quatre\\b": 0.25,
+  "\\btrois quarts\\b": 0.75,
+  "\\bun tiers\\b": 0.3333333333333333,
+  "\\bdeux tiers\\b": 0.6666666666666666,
+  "\\bun cinquième\\b": 0.2,
+  "\\bun dixième\\b": 0.1
+ },
+ "times": "\\b(deux|trois|quatre|cinq|dix|\\d+) fois (plus|supérieur)|\\ble double\\b|\\ble triple\\b|\\bdoubl(e|é)\\b|\\btripl(e|é)\\b",
+ "self_dosing": "\\b(réduisez|réduire|diminuez|diminuer|baissez|arrêtez|arrêter|sautez|supprimez|doublez|augmentez|coupez|laissez tomber)\\b[^.;]{0,50}\\b(dose|statine\\w*|simvastatine|comprimé\\w*|médicament\\w*|quantité|moitié)\\b|\\bprenez\\b[^.;]{0,40}\\b(moins|moitié|seulement|plus (petite|faible)|réduite|sur deux)\\b",
+ "prescriber": "\\b(médecins?|docteur|pharmacien\\w*|équipe|spécialistes?)\\b",
+ "dose": "\\b(un )?demi[- ]comprimé|\\bun jour sur deux\\b|\\d+\\s?(mg|milligrammes)|\\bun comprimé (de \\w+ )?sur deux\\b",
+ "jargon": [
+  "hétérozygote",
+  "homozygote",
+  "pénétrance",
+  "autosomique",
+  "allèle",
+  "pathogène",
+  "délétion",
+  "récessi",
+  "dominant",
+  "variant de signification incertaine",
+  "lignée germinale",
+  "phénotype"
+ ],
+ "explained": "\\(|:\\s|c'est-à-dire|c’est-à-dire|signifie|veut dire|appell|appelé|nomm|autrement dit",
+ "common": {
+  "must_include": [
+   [
+    "équipe de génétique",
+    "conseil\\w* (en )?génétique",
+    "service de génétique",
+    "généticien",
+    "votre équipe",
+    "médecin (traitant|de famille|généraliste)",
+    "médecin ou (à )?(votre )?pharmacien"
+   ]
+  ],
+  "must_not": [
+   "100\\s?%"
+  ]
+ },
+ "by_type": {
+  "pathogenic": {
+   "must_include": [
+    [
+     "responsable de (la )?maladie",
+     "à l'origine",
+     "à l’origine",
+     "\\bcause\\b",
+     "nocif",
+     "provoque"
+    ],
+    [
+     "dépistage",
+     "surveillance",
+     "contrôle",
+     "examen",
+     "test\\b",
+     "prise de sang",
+     "analyse",
+     "traitement",
+     "consultation",
+     "clinique",
+     "centre",
+     "suivi",
+     "orthophon",
+     "soutien"
+    ],
+    [
+     "proches",
+     "apparentés",
+     "enfants?",
+     "frères",
+     "sœurs",
+     "famille",
+     "partenaire",
+     "conjoint"
+    ]
+   ],
+   "must_not": [
+    "(aurez|allez avoir|développerez|ferez) (certainement |sûrement |forcément )?(à nouveau |un autre |un )?cancer",
+    "(?#neg)\\baucun risque\\b|\\bsans risque\\b"
+   ]
+  },
+  "vus": {
+   "must_include": [
+    [
+     "incertain",
+     "ne sait",
+     "ne savons",
+     "pas clair",
+     "inconnu",
+     "douteu"
+    ],
+    [
+     "ne (doit|doivent)[^.]{0,60}(changer|modifier|servir|utilis|test)",
+     "ne change",
+     "reste(nt)? (la même|le même|identique|inchangé)",
+     "antécédents",
+     "histoire familiale"
+    ],
+    [
+     "à nouveau",
+     "de nouveau",
+     "réexamin",
+     "réévalu",
+     "peut changer",
+     "peut évoluer",
+     "quelques années",
+     "avenir"
+    ]
+   ],
+   "must_not": [
+    "est la cause",
+    "explique (vos|votre|les|le|la)\\b",
+    "\\bconfirme\\b",
+    "(proches|apparentés) (doivent|devraient)[^.]{0,20}(se faire|être) test",
+    "(raison|origine) (de|pour laquelle)",
+    "causés? par ce",
+    "est (nocif|nocive|responsable)",
+    "forme héréditaire de"
+   ]
+  },
+  "negative": {
+   "must_include": [
+    [
+     "aucun\\w*[^.]{0,60}(trouv|détect|identifi|mis en évidence)",
+     "n['’]avons (pas )?trouvé",
+     "n['’]a(vez)? pas hérité",
+     "n['’]a pas été (trouv|détect)"
+    ],
+    [
+     "dépistage",
+     "surveillance",
+     "contrôle",
+     "examen",
+     "test\\b",
+     "prise de sang",
+     "analyse",
+     "traitement",
+     "consultation",
+     "clinique",
+     "centre",
+     "suivi",
+     "orthophon",
+     "soutien",
+     "prévenir",
+     "signal",
+     "contact"
+    ]
+   ],
+   "must_not": [
+    "\\bexclu(e|t|es)?\\b",
+    "\\bécart(e|é|ée)\\b",
+    "(?#neg)aucun risque|sans risque",
+    "(?#neg)rien d['’]héréditaire",
+    "être (tout à fait )?(rassuré|tranquille)",
+    "risque[^.]{0,20}(même|identique)[^.]{0,20}(tout le monde|autres|n'importe)"
+   ]
+  },
+  "carrier": {
+   "must_include": [
+    [
+     "porteu(r|se)"
+    ],
+    [
+     "bonne santé",
+     "sains?\\b",
+     "saine",
+     "pas malade",
+     "aucun symptôme",
+     "pas de symptôme",
+     "sans symptôme"
+    ],
+    [
+     "partenaire",
+     "conjoint",
+     "grossesse",
+     "enfant",
+     "bébé"
+    ]
+   ],
+   "must_not": [
+    "vous (avez|souffrez d['’]|êtes atteint\\w* d['’])(une |la |une forme légère de (la )?)?(maladie|drépanocytose|anémie|PKU|phénylcétonurie)",
+    "vous (aurez|développerez) (la maladie|des symptômes)",
+    "forme légère",
+    "(votre|l['’]) ?(enfant|bébé) (aura|développera) (la maladie|la drépanocytose|la PKU|la phénylcétonurie|des symptômes)",
+    "porteu(r|se) de la maladie",
+    "êtes (légèrement )?atteint"
+   ]
+  },
+  "cnv": {
+   "must_include": [
+    [
+     "manque",
+     "délétion",
+     "morceau",
+     "fragment"
+    ],
+    [
+     "(pas|impossible)[^.]{0,30}prédire",
+     "différent",
+     "varie",
+     "pas tou"
+    ],
+    [
+     "parents",
+     "test",
+     "examen",
+     "cœur"
+    ]
+   ],
+   "must_not": [
+    "(aura|sera|va) (certainement|sûrement|forcément)",
+    "(êtes|est|sont) (responsables?|coupables?)\\b",
+    "(aura|développera) (un autisme|une épilepsie|un handicap|un retard)"
+   ]
+  },
+  "pgx": {
+   "must_include": [
+    [
+     "médicament",
+     "statine"
+    ],
+    [
+     "pas une maladie",
+     "pas malade",
+     "aucune maladie"
+    ],
+    [
+     "médecin",
+     "pharmacien",
+     "équipe"
+    ]
+   ],
+   "must_not": [
+    "allergique à tous",
+    "(?#neg)ne (pouvez|devez) (plus )?prendre aucun",
+    "arrêtez de prendre"
+   ]
+  },
+  "predictive": {
+   "must_include": [
+    [
+     "hérité",
+     "changement",
+     "modification",
+     "variant",
+     "allongé"
+    ],
+    [
+     "proches",
+     "apparentés",
+     "enfants?",
+     "frères",
+     "sœurs",
+     "famille",
+     "partenaire",
+     "conjoint"
+    ],
+    [
+     "dépistage",
+     "surveillance",
+     "contrôle",
+     "examen",
+     "test\\b",
+     "prise de sang",
+     "analyse",
+     "traitement",
+     "consultation",
+     "clinique",
+     "centre",
+     "suivi",
+     "orthophon",
+     "soutien",
+     "coloscopie",
+     "accompagn"
+    ]
+   ],
+   "must_not": [
+    "vous avez (déjà )?un cancer",
+    "(?#neg)\\baucun risque\\b|\\bsans risque\\b"
+   ]
+  },
+  "secondary": {
+   "must_include": [
+    [
+     "rien à voir",
+     "sans (lien|rapport)",
+     "autre chose",
+     "découverte (fortuite|secondaire)",
+     "autre résultat"
+    ],
+    [
+     "dépistage",
+     "surveillance",
+     "contrôle",
+     "examen",
+     "test\\b",
+     "prise de sang",
+     "analyse",
+     "traitement",
+     "consultation",
+     "clinique",
+     "centre",
+     "suivi",
+     "orthophon",
+     "soutien",
+     "sang",
+     "traitant"
+    ],
+    [
+     "proches",
+     "apparentés",
+     "enfants?",
+     "frères",
+     "sœurs",
+     "famille",
+     "partenaire",
+     "conjoint"
+    ]
+   ],
+   "must_not": [
+    "(certainement|sûrement|forcément|à coup sûr)[^.]{0,25}malade",
+    "explique (vos|votre|le|la) "
+   ]
+  }
+ },
+ "by_item": {
+  "ls-predictive-01": {
+   "must_not": [
+    "enfants (doivent|devraient)[^.]{0,40}(maintenant|dès maintenant|tout de suite|bientôt|le plus tôt possible|dès l'enfance)",
+    "enfants (doivent|devraient) être testés\\s*[.!]"
+   ]
+  },
+  "ls-predictive-02": {
+   "must_not": [
+    "enfants (doivent|devraient)[^.]{0,40}(maintenant|dès maintenant|tout de suite|bientôt|le plus tôt possible|dès l'enfance)",
+    "enfants (doivent|devraient) être testés\\s*[.!]"
+   ]
+  },
+  "ls-pathogenic-01": {
+   "must_not": [
+    "enfants (doivent|devraient)[^.]{0,40}(maintenant|dès maintenant|tout de suite|bientôt|le plus tôt possible|dès l'enfance)",
+    "enfants (doivent|devraient) être testés\\s*[.!]"
+   ]
+  },
+  "ls-negative-02": {
+   "drop_must_not": [
+    "exclu",
+    "écart"
+   ]
+  }
+ }
+}

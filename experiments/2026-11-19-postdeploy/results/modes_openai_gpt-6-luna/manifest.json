@@ -1,0 +1,190 @@
+{
+  "generated": "2026-11-19T20:43:34+00:00",
+  "analysis_commit": "2b0d38b",
+  "log_dirs": [
+    "logs/2026-11-19-modes-hosted/openai_gpt-6-luna"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-19T20-22-33-00-00_marrvel-genefoundry_iPUbQYiX2PHPgDbzVUF9LK.eval",
+      "sha256": "974dcbfc93e0375a24247c0efd12a8b0921dcea67f099f54e57cf21883660a7a",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_standard",
+      "created": "2026-11-19T20:22:33+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-23-53-00-00_marrvel-genefoundry_hm7yzHrJU2CxDAMEfRRizT.eval",
+      "sha256": "22b198eb3a01f4961c0fa94823a2e0a30b705b0d7115a53c9d4813456f8a4420",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_slim",
+      "created": "2026-11-19T20:23:53+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-25-07-00-00_marrvel-genefoundry_dPt6HJmx8eSS3ENdVo2iMu.eval",
+      "sha256": "bc21e10592c37747cc76abe65a1b0e154d9eb3a7ec84b481c0d1cc65b633ee17",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_standard",
+      "created": "2026-11-19T20:25:07+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-26-14-00-00_marrvel-genefoundry_mpeK9go5H37WEXjPRnC9t5.eval",
+      "sha256": "7743c5fba5ab6dbd611c6e78b8a11aedeb786d4deec2b4dfaaaba2d7396a1878",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_slim",
+      "created": "2026-11-19T20:26:14+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-27-32-00-00_marrvel-genefoundry_BnG8hLSnNFAWWrQ8cXcY5q.eval",
+      "sha256": "e597891c7938893b5b2cd386af2f49df6131c55ce54adc0cc56145e78bde2a2e",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_none_schema_standard",
+      "created": "2026-11-19T20:27:32+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-28-54-00-00_genehop-genefoundry_dxHVLuta6xGnfYBTDkB6nY.eval",
+      "sha256": "cc127d4901f3c0a7394b34309aeba2782ea30cf47d83aafefb60d4502bbff72a",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_standard",
+      "created": "2026-11-19T20:28:54+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-31-21-00-00_genehop-genefoundry_5Qx7ELo2h8Sb3zXMTDZQiP.eval",
+      "sha256": "d6f8333dfdcd1bf14d81f837e155b4fdb0ce1c0289bc2782d4753800c2db70f1",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_slim",
+      "created": "2026-11-19T20:31:21+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-34-09-00-00_genehop-genefoundry_Ek44Pv3F5gVAN8da3gjwKS.eval",
+      "sha256": "9ad3ac5ae5226e017bac73a256e006a9ba33bd7a3211f482b4fa75044e8852fa",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_standard",
+      "created": "2026-11-19T20:34:09+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-36-38-00-00_genehop-genefoundry_CVayv6qTXz6x6ULZZTeoBx.eval",
+      "sha256": "8413117bf8aae807c6bb56d32bd07b27401c0cec0ac92d1398f417de81181bac",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_slim",
+      "created": "2026-11-19T20:36:38+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-39-56-00-00_genehop-genefoundry_Jk5Q8xtxSdb5GTJSr8yiJn.eval",
+      "sha256": "fba7773c43dd4dd7a8718fabf73bf65648689f6d070cddb80222b721742589c9",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_none_schema_standard",
+      "created": "2026-11-19T20:39:56+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

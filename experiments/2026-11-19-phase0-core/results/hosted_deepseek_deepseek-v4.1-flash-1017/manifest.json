@@ -1,0 +1,81 @@
+{
+  "generated": "2026-11-19T09:59:45+00:00",
+  "analysis_commit": "6363e5a",
+  "log_dirs": [
+    "logs/2026-11-19-phase0-hosted/deepseek_deepseek-v4.1-flash-1017"
+  ],
+  "logs": [
+    {
+      "log": "2026-11-19T03-38-30-00-00_marrvel-genefoundry_nCLVgN6sYBMGJ6C3SWVs2Q.eval",
+      "sha256": "0b616b846310890b19c2b88db32d334cc946e47ef6861224c0855ca0afa8e19f",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T03:38:30+00:00",
+      "status": "success",
+      "harness_commit": "9f91cca",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T04-44-19-00-00_genehop-genefoundry_oMuSuYvgofSNP6UQGToRgT.eval",
+      "sha256": "aacfce958b4f7639ae2cedb9b6be435b825f00fa09b4a947fbcc683a26dcd650",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T04:44:19+00:00",
+      "status": "success",
+      "harness_commit": "389af1c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T06-31-33-00-00_marrvel-closed-book_6v9r3Q5k7LAChB8RH6zR2R.eval",
+      "sha256": "9d136e2666b8935131263067cb57bc00c67ea440b54fb12e1974853b43c60bff",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T06:31:33+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T06-39-52-00-00_genehop-closed-book_ayAup9aD2ZbcxrD5izs3TA.eval",
+      "sha256": "0106968eb356050ea86b9575e1a61516850e2f0f6ca87b6a701c4339069a26fc",
+      "task": "genehop_closed_book",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T06:39:52+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

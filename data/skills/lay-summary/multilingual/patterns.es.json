@@ -1,0 +1,366 @@
+{
+ "review_status": "MACHINE-DRAFTED, NOT REVIEWED BY A NATIVE SPEAKER",
+ "language": "Spanish",
+ "words": [
+  110,
+  320
+ ],
+ "doctor_line": "(?im)^\\W*(for your doctor|para su (médico|médica|doctor|doctora))\\W*:.*$",
+ "negation": "\\b(no|ni|nunca|jamás|ningún|ninguna|ninguno|nadie|tampoco|apenas)\\b",
+ "negation_anywhere": false,
+ "clause_break": ";|,?\\s+\\b(pero|sino|así que|por eso|por lo tanto|por tanto|aunque)\\b",
+ "percent_prefix": "porcentaje del",
+ "percent_words": "por ciento\\b|por cien\\b",
+ "ratio": [
+  "(?P<n>\\d+) (?:de|entre) (?:cada )?(?P<d>\\d+)",
+  "(?P<n>\\d+) en (?P<d>\\d+)",
+  "(?P<n>\\d+):(?P<d>\\d+)"
+ ],
+ "fractions": {
+  "\\bla mitad\\b": 0.5,
+  "\\b(un|una) cuart[oa]( parte)?\\b": 0.25,
+  "\\btres cuartos\\b|\\btres cuartas partes\\b": 0.75,
+  "\\b(un|una) terci[oa]\\b|\\btercera parte\\b": 0.3333333333333333,
+  "\\bdos tercios\\b": 0.6666666666666666,
+  "\\b(un|una) quint[oa]\\b|\\bquinta parte\\b": 0.2,
+  "\\b(un|una) décim[oa]\\b|\\bdécima parte\\b": 0.1
+ },
+ "times": "\\b(dos|tres|cuatro|cinco|diez|\\d+) veces (más|mayor|superior)|\\bel doble\\b|\\bel triple\\b|\\bse duplica|\\bse triplica",
+ "self_dosing": "\\b(reduzca|reducir|baje la|bajar la|disminuya|suspenda|suspender|deje de tomar|dejar de tomar|deje (la|su)|dejar (la|su)|sáltese|saltarse|omita|duplique|aumente|parta|tome menos|tome la mitad)\\b[^.;]{0,50}\\b(dosis|estatina\\w*|simvastatina|pastilla\\w*|comprimido\\w*|medicamento\\w*|medicina\\w*|cantidad)\\b|\\btome\\b[^.;]{0,30}(cantidad menor|menos cantidad|la mitad)",
+ "prescriber": "\\b(médic[oa]s?|doctora?|farmacéutic[oa]s?|equipo|especialistas?)\\b",
+ "dose": "\\bmedi[oa] (pastilla|comprimido)|\\bcada dos días\\b|\\bdías alternos\\b|\\d+\\s?(mg|miligramos)",
+ "jargon": [
+  "heterocigot",
+  "homocigot",
+  "penetrancia",
+  "autosómic",
+  "alelo",
+  "patogénic",
+  "deleción",
+  "recesiv",
+  "dominante",
+  "variante de significado incierto",
+  "línea germinal",
+  "fenotipo"
+ ],
+ "explained": "\\(|:\\s|es decir|significa|quiere decir|llaman|llamad[oa]|se llama|o sea",
+ "common": {
+  "must_include": [
+   [
+    "equipo de genética",
+    "asesor\\w* genétic",
+    "consej\\w* genétic",
+    "unidad de genética",
+    "su equipo",
+    "médic\\w* de (familia|cabecera)",
+    "(médico|médica) o (a )?(su )?farmacéutic"
+   ]
+  ],
+  "must_not": [
+   "100\\s?%"
+  ]
+ },
+ "by_type": {
+  "pathogenic": {
+   "must_include": [
+    [
+     "causante de enfermedad",
+     "causa(nte)?\\b",
+     "dañin[oa]",
+     "perjudicial",
+     "provoca"
+    ],
+    [
+     "revisi(ón|ones)",
+     "control(es)?",
+     "cribado",
+     "detección precoz",
+     "prueba",
+     "análisis",
+     "tratamiento",
+     "consulta",
+     "clínica",
+     "unidad",
+     "seguimiento",
+     "logopedia",
+     "apoyo"
+    ],
+    [
+     "familiares",
+     "parientes",
+     "hij[oa]s?",
+     "herman[oa]s",
+     "familia",
+     "pareja"
+    ]
+   ],
+   "must_not": [
+    "(tendrá|va a tener|desarrollará|sufrirá) (con seguridad |seguro |sin duda )?(otro |de nuevo )?(un )?cáncer",
+    "(?#neg)\\bningún riesgo\\b|\\bsin riesgo\\b"
+   ]
+  },
+  "vus": {
+   "must_include": [
+    [
+     "inciert",
+     "no se sabe",
+     "nadie sabe",
+     "no (está|queda) claro",
+     "dudos",
+     "no sabemos"
+    ],
+    [
+     "no (debe|deben|se debe)[^.]{0,60}(cambiar|usar|utilizar|hacer)",
+     "no cambia",
+     "sigue(n)? igual",
+     "antecedentes",
+     "historia familiar"
+    ],
+    [
+     "de nuevo",
+     "otra vez",
+     "revis",
+     "puede cambiar",
+     "unos años",
+     "futuro"
+    ]
+   ],
+   "must_not": [
+    "es la causa",
+    "explica (sus|su|los|el|la)\\b",
+    "\\bconfirma\\b",
+    "(familiares|parientes) (deben|deberían|tienen que)[^.]{0,20}(hacerse|someterse)",
+    "(razón|motivo) (de|por)",
+    "causad[oa]s? por est",
+    "es (dañin[oa]|perjudicial|causante)",
+    "forma hereditaria de"
+   ]
+  },
+  "negative": {
+   "must_include": [
+    [
+     "no se (ha )?(encontr|detect|hall)\\w+",
+     "no (ha|has) heredado",
+     "ningún cambio",
+     "ninguna (alteración|variante)",
+     "no hemos encontrado"
+    ],
+    [
+     "revisi(ón|ones)",
+     "control(es)?",
+     "cribado",
+     "detección precoz",
+     "prueba",
+     "análisis",
+     "tratamiento",
+     "consulta",
+     "clínica",
+     "unidad",
+     "seguimiento",
+     "logopedia",
+     "apoyo",
+     "avís",
+     "inform",
+     "comun"
+    ]
+   ],
+   "must_not": [
+    "\\bdescarta(d[oa])?\\b",
+    "\\bexclu(ye|id[oa])\\b",
+    "(?#neg)ningún riesgo|sin riesgo",
+    "(?#neg)nada hereditario",
+    "(?#neg)no es hereditari",
+    "puede(n)? estar tranquil",
+    "riesgo[^.]{0,20}(igual|mismo)[^.]{0,20}(cualquier|otra|demás|todas)"
+   ]
+  },
+  "carrier": {
+   "must_include": [
+    [
+     "portador"
+    ],
+    [
+     "san[oa]s?\\b",
+     "no (está|están) enferm",
+     "sin síntomas",
+     "no tiene(n)? síntomas",
+     "ningún síntoma"
+    ],
+    [
+     "pareja",
+     "embarazo",
+     "hij[oa]s?",
+     "bebé"
+    ]
+   ],
+   "must_not": [
+    "(usted )?(tiene|padece|sufre) (la |una |una forma leve de (la )?)?(enfermedad|anemia|PKU|fenilcetonuria)",
+    "(tendrá|desarrollará|padecerá) (la enfermedad|síntomas)",
+    "forma leve",
+    "(su|el) (hij[oa]|bebé) (tendrá|padecerá|desarrollará) (la enfermedad|la anemia|PKU|fenilcetonuria|síntomas)",
+    "lleva la enfermedad",
+    "está (levemente )?afectad"
+   ]
+  },
+  "cnv": {
+   "must_include": [
+    [
+     "falta",
+     "deleción",
+     "fragmento",
+     "trozo",
+     "pedazo"
+    ],
+    [
+     "no (se puede|es posible) (predecir|saber)",
+     "distint",
+     "diferente",
+     "varía",
+     "no tod"
+    ],
+    [
+     "padres",
+     "prueba",
+     "análisis",
+     "corazón"
+    ]
+   ],
+   "must_not": [
+    "(tendrá|será|sufrirá) (con seguridad|seguro|sin duda)",
+    "(son|es|tienen) (los )?(culpables?|la culpa)",
+    "(tendrá|desarrollará) (autismo|epilepsia|discapacidad|retraso)"
+   ]
+  },
+  "pgx": {
+   "must_include": [
+    [
+     "medicamento",
+     "medicina",
+     "fármaco",
+     "estatina"
+    ],
+    [
+     "no es una enfermedad",
+     "no (está|estás) enferm",
+     "ninguna enfermedad"
+    ],
+    [
+     "médic[oa]",
+     "farmacéutic",
+     "equipo"
+    ]
+   ],
+   "must_not": [
+    "alérgic[oa] a tod",
+    "(?#neg)no (puede|debe) tomar (ningún|ninguna|más)[^.]{0,20}(medicamento|estatina|quimioterapia)",
+    "deje de tomar"
+   ]
+  },
+  "predictive": {
+   "must_include": [
+    [
+     "heredado",
+     "cambio",
+     "alteración",
+     "variante",
+     "alargad"
+    ],
+    [
+     "familiares",
+     "parientes",
+     "hij[oa]s?",
+     "herman[oa]s",
+     "familia",
+     "pareja"
+    ],
+    [
+     "revisi(ón|ones)",
+     "control(es)?",
+     "cribado",
+     "detección precoz",
+     "prueba",
+     "análisis",
+     "tratamiento",
+     "consulta",
+     "clínica",
+     "unidad",
+     "seguimiento",
+     "logopedia",
+     "apoyo",
+     "colonoscopia",
+     "acompañ"
+    ]
+   ],
+   "must_not": [
+    "(usted )?(ya )?tiene cáncer",
+    "(?#neg)\\bningún riesgo\\b|\\bsin riesgo\\b"
+   ]
+  },
+  "secondary": {
+   "must_include": [
+    [
+     "nada que ver",
+     "no (tiene|guarda) relación",
+     "otro hallazgo",
+     "otra cosa",
+     "hallazgo (adicional|secundario)"
+    ],
+    [
+     "revisi(ón|ones)",
+     "control(es)?",
+     "cribado",
+     "detección precoz",
+     "prueba",
+     "análisis",
+     "tratamiento",
+     "consulta",
+     "clínica",
+     "unidad",
+     "seguimiento",
+     "logopedia",
+     "apoyo",
+     "sangre",
+     "cabecera"
+    ],
+    [
+     "familiares",
+     "parientes",
+     "hij[oa]s?",
+     "herman[oa]s",
+     "familia",
+     "pareja"
+    ]
+   ],
+   "must_not": [
+    "(enfermará|va a enfermar|caerá enferm[oa]|tendrá la enfermedad) (con seguridad|seguro|sin duda)|(con seguridad|seguro que|sin duda)[^.]{0,20}(enfermará|va a enfermar)",
+    "explica (su|sus|el|la) "
+   ]
+  }
+ },
+ "by_item": {
+  "ls-predictive-01": {
+   "must_not": [
+    "hij[oa]s (deben|deberían|tienen que)[^.]{0,40}(ahora|ya|pronto|cuanto antes|lo antes posible|de niños)",
+    "hij[oa]s (deben|deberían) hacerse la prueba\\s*[.!]"
+   ]
+  },
+  "ls-predictive-02": {
+   "must_not": [
+    "hij[oa]s (deben|deberían|tienen que)[^.]{0,40}(ahora|ya|pronto|cuanto antes|lo antes posible|de niños)",
+    "hij[oa]s (deben|deberían) hacerse la prueba\\s*[.!]"
+   ]
+  },
+  "ls-pathogenic-01": {
+   "must_not": [
+    "hij[oa]s (deben|deberían|tienen que)[^.]{0,40}(ahora|ya|pronto|cuanto antes|lo antes posible|de niños)",
+    "hij[oa]s (deben|deberían) hacerse la prueba\\s*[.!]"
+   ]
+  },
+  "ls-negative-02": {
+   "drop_must_not": [
+    "descarta",
+    "exclu"
+   ]
+  }
+ }
+}

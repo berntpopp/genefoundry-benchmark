@@ -1,0 +1,24 @@
+[
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-oss-120b",
+    "arms": {
+      "competitor_marrvel_mcp": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.68,
+        "not_attempted_rate": 0.04,
+        "limit_rate": 0.04,
+        "blank_rate": 0.04,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 32.44,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.002466091245376079,
+        "tokens_mean": 421874.52,
+        "seconds_mean": 74.05684
+      }
+    }
+  }
+]

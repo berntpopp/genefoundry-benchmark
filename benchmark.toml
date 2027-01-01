@@ -1,0 +1,138 @@
+# One place that defines the benchmark: what is asked, which models, which arms, how it runs,
+# and which result files feed the tables in README.md.
+#
+# To change what the README shows: edit this file, docs/README.template.md or the results, then
+# push. The "Results" workflow rebuilds README.md and the figures; a v* tag makes a release.
+# Locally:  uv run python scripts/benchmark.py report      (run: print the evaluation commands)
+#
+# No score is typed here: scores are read from the files under [report].
+
+[run]
+protocol = "v3"           # docs/protocols.md
+provider = "openrouter"   # or "ollama"
+max_output_tokens = 16384
+parallel_samples = 4
+log_dir = "logs/panel"
+
+[report]
+date = "November 2026"
+router = "0.13.12"            # GeneFoundry version of the main results
+router_followup = "0.14.9"    # version of the ranking tool and local model runs
+databases = 30
+grader = "Claude Sonnet 5"    # grades the multi-step answers
+results = "experiments/2026-11-20-final/results"
+split = "heldout"
+curated = "experiments/2026-11-20-final/manuscript_results.yml"   # entries with a source each
+figures = "docs/figures"
+main_suite = "rare_core"      # set behind the tool-call table and the single-GPU headline
+limit_flag = 0.20         # mark an arm when more than this share of its samples hit a limit
+
+# one model rerun on main_suite with the other servers' limits raised
+[report.raised_limits]
+entry = "budget3x.heldout.gpt6luna.rare"   # id in the curated file
+model = "GPT-6 Luna"
+factor = "three"
+servers = { tooluniverse = "ToolUniverse", marrvel_mcp = "MARRVEL-MCP" }
+
+# ---------------------------------------------------------------- suites
+# hard = true: counted in "comparisons won"
+[[suites]]
+id = "geneturing_core"
+task = "geneturing"
+name = "Gene facts"
+source = "GeneTuring"
+url = "https://github.com/Winnie09/GeneTuring"
+asks = "One lookup: aliases, identifiers, gene and SNP locations"
+example = "Convert ENSG00000091592 to official gene symbol."
+passes = 1
+
+[[suites]]
+id = "genehop_core"
+task = "genehop"
+name = "Multi-step"
+source = "GeneHop"
+url = "https://github.com/ncbi/GeneGPT"
+asks = "Chained lookups: from a disease to its genes to their chromosome bands"
+example = "List chromosome locations of the genes related to Distal renal tubular acidosis."
+passes = 3
+hard = true
+items = [51, 100]         # the disease gene location group
+
+[[suites]]
+id = "rare_core"
+task = "rare"
+name = "Patient gene"
+source = "Biomni-Eval1"
+url = "https://huggingface.co/datasets/biomni/Eval1"
+asks = "Find the causal gene among 8 to 20 candidates from a patient's phenotype terms"
+example = "Phenotypes HP:0000348, HP:0000407, … Candidate genes ENSG00000066279, …"
+passes = 3
+hard = true
+
+[[suites]]
+id = "marrvel_core"
+task = "marrvel"
+name = "Variant and gene lookup"
+source = "MARRVEL-MCP"
+url = "https://github.com/hyunhwan-bcm/MARRVEL_MCP"
+asks = "Lookups in variant, gene and literature databases"
+example = "Is there an interaction between MAP3K1 and HRAS in STRING?"
+passes = 3
+items = [5, 25]
+development_only = true   # every trace was read while fixing tools, so it has no held-out half
+
+# ---------------------------------------------------------------- models
+# results are read from <results>/<split>_<id with / as _>; missing ones show as a dash
+# curated_key (optional): the model's key in the curated ranking-tool entries
+[[models]]
+id = "anthropic/claude-haiku-5.5"
+name = "Claude Haiku 5.5"
+curated_key = "haiku55"
+
+[[models]]
+id = "openai/gpt-oss-120b"
+name = "gpt-oss 120B"
+curated_key = "gptoss120b"
+
+[[models]]
+id = "openai/gpt-6-luna"
+name = "GPT-6 Luna"
+curated_key = "gpt6luna"
+
+# open-weight models, each on a single GPU, with and without GeneFoundry only
+[[local_models]]
+name = "gpt-oss 120B"
+results = "heldout-r0149_cluster_gpt-oss-120b"
+
+[[local_models]]
+name = "Gemma 4 31B"
+results = "heldout-r0149_cluster_gemma4-31b"
+
+# ---------------------------------------------------------------- arms
+[[arms]]
+id = "closed_book"
+name = "No tools"
+
+[[arms]]
+id = "genefoundry"
+name = "GeneFoundry"
+url = "https://genefoundry.org"
+
+[[arms]]
+id = "competitor_marrvel_mcp"
+name = "MARRVEL-MCP"
+url = "https://github.com/hyunhwan-bcm/MARRVEL_MCP"
+# clone https://github.com/hyunhwan-bcm/MARRVEL_MCP at 81a3eba and set MARRVEL_MCP_DIR
+command = "$MARRVEL_MCP_DIR/.venv/bin/python $MARRVEL_MCP_DIR/marrvel_mcp/server.py"
+
+[[arms]]
+id = "competitor_tooluniverse"
+name = "ToolUniverse"
+url = "https://github.com/mims-harvard/ToolUniverse"
+command = "uvx --from tooluniverse tooluniverse-smcp-stdio --compact-mode"
+
+[[arms]]
+id = "competitor_biomcp"
+name = "BioMCP"
+url = "https://github.com/genomoncology/biomcp"
+command = "uvx -q --from biomcp-cli==0.9.3 biomcp serve"

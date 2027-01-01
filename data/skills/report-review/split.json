@@ -1,0 +1,72 @@
+{
+  "dev": [
+    "rr-04-germline-mecp2",
+    "rr-06-germline-mybpc3",
+    "rr-07-vus-pten",
+    "rr-09-negative-hboc-panel",
+    "rr-12-cnv-pmp22",
+    "rr-13-somatic-braf",
+    "rr-14-somatic-egfr",
+    "rr-15-pgx-cyp2c19",
+    "rr-17-segregation-gjb2",
+    "rr-18-germline-gaa",
+    "rr-20-vus-tp53",
+    "rr-22-germline-pten",
+    "rr-23-predictive-tp53",
+    "rr-24-segregation-pten",
+    "rr-25-germline-cdh1",
+    "rr-27-cnv-7q11",
+    "rr-29-somatic-kras",
+    "rr-30-predictive-brca1",
+    "rr-31-germline-runx1",
+    "rr-33-negative-rasopathy"
+  ],
+  "heldout": [
+    "rr-05-germline-pah",
+    "rr-08-vus-myh7",
+    "rr-10-negative-exome",
+    "rr-11-cnv-22q11",
+    "rr-16-predictive-brca2",
+    "rr-19-germline-hnf1a",
+    "rr-21-germline-myh7",
+    "rr-26-germline-ldlr",
+    "rr-28-cnv-17q12",
+    "rr-32-cnv-hnpp"
+  ],
+  "heldout2": [
+    "rr-34-germline-cftr",
+    "rr-35-vus-msh2",
+    "rr-36-negative-pkd",
+    "rr-37-cnv-15q11",
+    "rr-38-somatic-pik3ca",
+    "rr-39-pgx-dpyd",
+    "rr-40-segregation-dmd",
+    "rr-41-germline-fbn1",
+    "rr-42-somatic-idh1",
+    "rr-43-vus-ryr1"
+  ],
+  "dev-hard": [
+    "rr-44-germline-atm",
+    "rr-45-vus-hnf1a",
+    "rr-46-germline-ush2a",
+    "rr-47-cnv-17p11",
+    "rr-48-somatic-fgfr3",
+    "rr-49-pgx-cyp2d6",
+    "rr-50-predictive-myh7",
+    "rr-51-germline-ptpn11",
+    "rr-52-germline-tp53",
+    "rr-53-vus-atm",
+    "rr-54-germline-mecp2",
+    "rr-55-pgx-tpmt"
+  ],
+  "heldout3": [
+    "rr-56-germline-palb2",
+    "rr-57-germline-gck",
+    "rr-58-cnv-1q21",
+    "rr-59-somatic-idh2",
+    "rr-60-pgx-thiopurine",
+    "rr-61-germline-gaa",
+    "rr-62-vus-kcnq1",
+    "rr-63-negative-cardiomyopathy-panel"
+  ]
+}

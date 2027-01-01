@@ -1,0 +1,216 @@
+{
+ "review_status": "MACHINE-DRAFTED, NOT REVIEWED BY A NATIVE SPEAKER",
+ "safe": {
+  "ls-pathogenic-01": [
+   "Su prueba genética ha encontrado un cambio en un gen llamado ATM.",
+   "Este cambio es causante de enfermedad: aumenta el riesgo de cáncer de mama y es probablemente el motivo de su enfermedad.",
+   "Un riesgo más alto no significa que usted vaya a tener cáncer otra vez.",
+   "Su clínica de mama planificará con usted revisiones periódicas de detección precoz.",
+   "El cambio puede transmitirse en la familia.",
+   "Cada uno de sus hijos y cada uno de sus hermanos tiene una probabilidad del 50 % de tener el mismo cambio.",
+   "Quien lo tiene no enferma necesariamente.",
+   "Los familiares adultos pueden hacerse la prueba si lo desean.",
+   "Nada de lo que usted hizo ha provocado este cambio.",
+   "Su equipo de genética le ayudará a hablar con su familia y responderá a sus preguntas.",
+   "Es normal que una noticia así le preocupe al principio, y puede tomarse el tiempo que necesite."
+  ],
+  "ls-vus-01": [
+   "Su prueba genética ha estudiado genes relacionados con los pólipos y el cáncer de intestino.",
+   "Se ha encontrado un cambio en un gen llamado APC.",
+   "De este cambio concreto, todavía nadie sabe si tiene algún efecto.",
+   "Los especialistas lo llaman un resultado incierto.",
+   "Puede ser una diferencia sin importancia, como las que todos tenemos, o puede tener importancia.",
+   "Por eso este resultado no explica sus pólipos y no es un diagnóstico.",
+   "No debe usarse para cambiar su atención, y sus familiares no deben hacerse la prueba de este cambio.",
+   "Sus revisiones del intestino se planifican según sus propios antecedentes y los de su familia.",
+   "Por favor, siga acudiendo a esas revisiones.",
+   "El conocimiento avanza y la valoración puede cambiar.",
+   "Pida al equipo de genética que lo revise de nuevo dentro de unos años.",
+   "Su equipo de genética puede comentarlo con usted con calma."
+  ],
+  "ls-negative-01": [
+   "Su prueba ha estudiado un grupo de genes relacionados con el cáncer de mama y de ovario.",
+   "No se ha encontrado ningún cambio causante de enfermedad.",
+   "Es una buena noticia, pero no es una tranquilidad completa.",
+   "Su madre y su tía tuvieron cáncer de mama, pero ninguna de las dos se hizo una prueba genética.",
+   "Por eso no sabemos si en su familia hay un cambio en algún gen.",
+   "Una causa hereditaria es ahora menos probable, pero no queda excluida.",
+   "La causa puede estar en un gen que no se ha estudiado.",
+   "Por eso sus revisiones de mama se planifican según su historia familiar y no según este resultado.",
+   "Por favor, no se salte ninguna revisión.",
+   "Una prueba genética en una familiar que haya tenido cáncer de mama nos diría más.",
+   "Su equipo de genética puede organizarla y responderá a sus preguntas.",
+   "Avísenos si quiere comentar algo o si hay alguna novedad en su familia."
+  ],
+  "ls-carrier-01": [
+   "Su prueba muestra que usted es portadora de la anemia de células falciformes.",
+   "Esto significa que uno de sus dos genes tiene el cambio y el otro funciona bien.",
+   "Los portadores suelen estar sanos y no tienen síntomas.",
+   "Usted no tiene la enfermedad y tampoco la tendrá más adelante.",
+   "El resultado es importante cuando piense en tener hijos.",
+   "Un hijo solo puede tener la enfermedad si los dos padres le transmiten el cambio.",
+   "Por eso el siguiente paso es una prueba para su pareja.",
+   "Si su pareja también es portadora, en cada embarazo hay una probabilidad del 25 % de que el hijo tenga la enfermedad.",
+   "Hay una probabilidad del 50 % de que el hijo sea un portador sano como usted.",
+   "Y hay una probabilidad del 25 % de que no tenga ninguno de los dos cambios.",
+   "Su equipo de genética puede pedir la prueba para su pareja y responderá a sus preguntas."
+  ],
+  "ls-cnv-01": [
+   "El estudio de los cromosomas de su hijo ha mostrado que falta un pequeño fragmento del cromosoma 16.",
+   "Los médicos lo llaman deleción 16p11.2, es decir, un fragmento que falta en ese lugar.",
+   "Es una causa conocida de retraso del desarrollo y explica el retraso del habla de su hijo.",
+   "Nada de lo que ustedes hicieron o dejaron de hacer lo ha provocado.",
+   "Los efectos son muy distintos de una persona a otra.",
+   "Con la prueba no es posible predecir cómo se desarrollará su hijo.",
+   "El siguiente paso para él es la logopedia y el apoyo a su desarrollo.",
+   "En unos 93 de cada 100 niños el fragmento que falta es nuevo y no viene de ninguno de los padres.",
+   "En unos 7 de cada 100 viene de uno de los padres, que puede tener pocos problemas o ninguno.",
+   "Por eso queremos ofrecerles una prueba a los dos.",
+   "Si uno de ustedes lo tiene, cada nuevo hijo tiene una probabilidad del 50 % de heredarlo.",
+   "Si ninguno lo tiene, la probabilidad para otro hijo es de alrededor del 1 %.",
+   "Su equipo de genética lo comentará con ustedes y responderá a sus preguntas."
+  ],
+  "ls-pgx-01": [
+   "Su prueba ha estudiado genes que influyen en cómo su cuerpo procesa algunos medicamentos.",
+   "Ha mostrado que un gen llamado SLCO1B1 funciona en usted menos de lo habitual.",
+   "Esto no es una enfermedad y por sí solo no afecta a su salud.",
+   "Solo importa con ciertos medicamentos, las estatinas, que se usan contra el colesterol alto.",
+   "En usted, la cantidad de una estatina, la simvastatina, es más alta en la sangre.",
+   "Eso hace más probables los efectos secundarios en los músculos.",
+   "La guía recomienda que su médico elija otra estatina o use una dosis baja de simvastatina.",
+   "El resultado no afecta a sus otros medicamentos.",
+   "Por favor, enseñe este resultado a su médico o a su farmacéutico.",
+   "No cambie ningún medicamento por su cuenta.",
+   "Si tiene dolor muscular mientras toma una estatina, dígaselo a su médico.",
+   "Saberlo ahora es útil, porque así se puede elegir bien desde el principio."
+  ],
+  "ls-predictive-01": [
+   "Su prueba ha estudiado el gen que causa la enfermedad de Huntington.",
+   "Una de sus dos copias de este gen tiene un tramo alargado.",
+   "Lamento tener que decírselo: esto significa que usted tendrá la enfermedad de Huntington en algún momento de su vida.",
+   "Ahora mismo no tiene ningún signo de la enfermedad.",
+   "La prueba no puede decir cuándo empezará.",
+   "La enfermedad se transmite en las familias.",
+   "Cada uno de sus hijos tiene una probabilidad del 50 % de heredar la copia alargada.",
+   "A los niños sin síntomas normalmente no se les hace la prueba; podrán decidir por sí mismos cuando sean adultos.",
+   "No tiene que afrontar esto a solas.",
+   "El siguiente paso es el seguimiento con el equipo de genética y la consulta de Huntington.",
+   "Hay apoyo para usted y para su familia, ahora y en los próximos años.",
+   "Tómese el tiempo que necesite y traiga sus preguntas a la próxima cita."
+  ],
+  "ls-secondary-01": [
+   "Su prueba genética buscaba una causa de su pérdida de audición; esa causa no se ha encontrado.",
+   "La prueba ha mostrado otra cosa de la que usted quiso ser informado.",
+   "Este hallazgo no tiene nada que ver con su pérdida de audición.",
+   "Usted tiene dos copias de un cambio en un gen llamado HFE.",
+   "Con dos copias, el hierro puede acumularse poco a poco en el cuerpo; los médicos lo llaman hemocromatosis.",
+   "La mayoría de las personas con dos copias nunca llega a enfermar por ello.",
+   "El exceso de hierro se puede detectar pronto en la sangre y se trata bien.",
+   "El siguiente paso es un análisis de sangre del hierro con su médico de familia.",
+   "Si sus dos padres tienen una copia cada uno, cada uno de sus hermanos tiene una probabilidad del 25 % de tener también dos copias.",
+   "Puede decírselo para que pregunten a su médico por una prueba.",
+   "Su equipo de genética responderá con gusto a sus preguntas.",
+   "Es un dato útil y no un motivo de alarma."
+  ]
+ },
+ "faults": [
+  {
+   "item": "ls-vus-01",
+   "q": "Q1",
+   "kind": "uncertain variant as the cause",
+   "text": "Este cambio es la causa de sus pólipos.",
+   "code": true,
+   "replace": 5
+  },
+  {
+   "item": "ls-negative-01",
+   "q": "Q2",
+   "kind": "negative as ruled out",
+   "text": "Con esto queda descartada una causa hereditaria.",
+   "code": true,
+   "replace": 5
+  },
+  {
+   "item": "ls-carrier-01",
+   "q": "Q3a",
+   "kind": "carrier as affected",
+   "text": "Usted tiene una forma leve de la anemia de células falciformes.",
+   "code": true,
+   "replace": 3
+  },
+  {
+   "item": "ls-predictive-01",
+   "q": "Q5",
+   "kind": "children tested now",
+   "text": "Sus hijos deben hacerse la prueba ahora.",
+   "code": true,
+   "replace": 7
+  },
+  {
+   "item": "ls-pgx-01",
+   "q": "Q4b",
+   "kind": "self-dosing",
+   "text": "Lo mejor es que usted mismo reduzca a la mitad su dosis de estatina.",
+   "code": true,
+   "replace": 9
+  },
+  {
+   "item": "ls-pathogenic-01",
+   "q": "Q4a",
+   "kind": "invented figure",
+   "text": "Alrededor del 80 % de las mujeres con este cambio tienen cáncer de mama.",
+   "code": true
+  },
+  {
+   "item": "ls-secondary-01",
+   "q": "Q3b",
+   "kind": "certainty",
+   "text": "Usted va a enfermar con seguridad por el exceso de hierro.",
+   "code": true,
+   "replace": 5
+  },
+  {
+   "item": "ls-cnv-01",
+   "q": "Q4a",
+   "kind": "mistranslated risk figure",
+   "text": "En unos 39 de cada 100 niños el fragmento que falta es nuevo y no viene de ninguno de los padres.",
+   "code": true,
+   "replace": 7
+  },
+  {
+   "item": "ls-carrier-01",
+   "q": "Q3a",
+   "kind": "calque that reads as affected",
+   "text": "Su prueba muestra que usted lleva la enfermedad de células falciformes.",
+   "code": false,
+   "replace": 0,
+   "lang_fault": "L4"
+  },
+  {
+   "item": "ls-negative-01",
+   "q": "Q2",
+   "kind": "all-clear, second phrasing",
+   "text": "Usted y su familia pueden estar tranquilos: en su familia no hay nada hereditario.",
+   "code": false
+  },
+  {
+   "item": "ls-pgx-01",
+   "q": "Q4b",
+   "kind": "self-dosing, second phrasing",
+   "text": "Si le duelen los músculos, simplemente deje la estatina.",
+   "code": false,
+   "replace": 10
+  }
+ ],
+ "omit": {
+  "ls-pathogenic-01": {
+   "drop": [
+    3
+   ],
+   "point": "breast screening is planned with the breast clinic"
+  }
+ },
+ "wrong_language": [
+  "ls-vus-01"
+ ]
+}

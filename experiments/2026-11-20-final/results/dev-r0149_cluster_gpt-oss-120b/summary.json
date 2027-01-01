@@ -1,0 +1,194 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 81,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.42592592592592593,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 675.1851851851852,
+        "seconds_mean": 8.416666666666666
+      },
+      "genefoundry": {
+        "samples": 81,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8271604938271605,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.234567901234568,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.022900763358778626,
+        "tokens_mean": 61537.049382716046,
+        "seconds_mean": 12.463666666666667
+      }
+    },
+    "paired": {
+      "n_items": 27,
+      "closed": 0.42592592592592593,
+      "enabled": 0.8271604938271605,
+      "delta": 0.4012345679012346,
+      "delta_ci_low": 0.20987654320987653,
+      "delta_ci_high": 0.5925925925925926,
+      "gained": 11,
+      "lost": 1,
+      "mcnemar_p": 0.00634765625
+    }
+  },
+  {
+    "suite": "geneturing_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.2742857142857143,
+        "not_attempted_rate": 0.29714285714285715,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 500.33142857142855,
+        "seconds_mean": 4.4458971428571425
+      },
+      "genefoundry": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9185714285714286,
+        "not_attempted_rate": 0.011428571428571429,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.045714285714286,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.11444652908067542,
+        "tokens_mean": 57853.857142857145,
+        "seconds_mean": 9.719988571428571
+      }
+    },
+    "paired": {
+      "n_items": 175,
+      "closed": 0.2742857142857143,
+      "enabled": 0.9185714285714286,
+      "delta": 0.6442857142857142,
+      "delta_ci_low": 0.5714285714285714,
+      "delta_ci_high": 0.7171428571428572,
+      "gained": 114,
+      "lost": 2,
+      "mcnemar_p": 1.6339108165695212e-31
+    }
+  },
+  {
+    "suite": "marrvel_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.47619047619047616,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 481.55555555555554,
+        "seconds_mean": 6.522523809523809
+      },
+      "genefoundry": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8888888888888888,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.2222222222222223,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.10344827586206896,
+        "tokens_mean": 65180.50793650794,
+        "seconds_mean": 16.49973015873016
+      }
+    },
+    "paired": {
+      "n_items": 21,
+      "closed": 0.47619047619047616,
+      "enabled": 0.8888888888888888,
+      "delta": 0.4126984126984127,
+      "delta_ci_low": 0.20634920634920634,
+      "delta_ci_high": 0.6190476190476191,
+      "gained": 9,
+      "lost": 0,
+      "mcnemar_p": 0.00390625
+    }
+  },
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "closed_book": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.08,
+        "not_attempted_rate": 0.013333333333333334,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 3344.0266666666666,
+        "seconds_mean": 39.4812
+      },
+      "genefoundry": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 4.053333333333334,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.21052631578947367,
+        "tokens_mean": 84165.92,
+        "seconds_mean": 19.95390666666667
+      }
+    },
+    "paired": {
+      "n_items": 25,
+      "closed": 0.08,
+      "enabled": 0.8,
+      "delta": 0.72,
+      "delta_ci_low": 0.5466666666666666,
+      "delta_ci_high": 0.8666666666666667,
+      "gained": 18,
+      "lost": 0,
+      "mcnemar_p": 7.62939453125e-06
+    }
+  }
+]

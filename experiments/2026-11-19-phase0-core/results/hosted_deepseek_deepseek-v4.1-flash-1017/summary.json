@@ -1,0 +1,94 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+    "arms": {
+      "genefoundry": {
+        "samples": 150,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.7466666666666667,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.21333333333333335,
+        "blank_rate": 0.2,
+        "tool_calls_mean": 16.4,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.14512195121951219,
+        "tokens_mean": 186593.80666666667,
+        "seconds_mean": 28.85476
+      },
+      "closed_book": {
+        "samples": 150,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.5933333333333334,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.08666666666666667,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 1432.4533333333334,
+        "seconds_mean": 9.902933333333333
+      }
+    },
+    "paired": {
+      "n_items": 50,
+      "closed": 0.5933333333333334,
+      "enabled": 0.7466666666666667,
+      "delta": 0.15333333333333332,
+      "delta_ci_low": 0.009999999999999995,
+      "delta_ci_high": 0.29333333333333333,
+      "gained": 12,
+      "lost": 6,
+      "mcnemar_p": 0.237884521484375
+    }
+  },
+  {
+    "suite": "marrvel_core",
+    "protocol": "v3",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+    "arms": {
+      "genefoundry": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.7936507936507936,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.1111111111111111,
+        "blank_rate": 0.1111111111111111,
+        "tool_calls_mean": 7.714285714285714,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.15432098765432098,
+        "tokens_mean": 151057.66666666666,
+        "seconds_mean": 22.71047619047619
+      },
+      "closed_book": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.5555555555555556,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.07936507936507936,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 1233.5079365079366,
+        "seconds_mean": 7.890444444444444
+      }
+    },
+    "paired": {
+      "n_items": 21,
+      "closed": 0.5555555555555556,
+      "enabled": 0.7936507936507936,
+      "delta": 0.23809523809523808,
+      "delta_ci_low": 0.047619047619047616,
+      "delta_ci_high": 0.4285714285714286,
+      "gained": 6,
+      "lost": 1,
+      "mcnemar_p": 0.125
+    }
+  }
+]

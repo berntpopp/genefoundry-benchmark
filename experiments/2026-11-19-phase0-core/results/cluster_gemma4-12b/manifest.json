@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-19T13:12:44+00:00",
+  "analysis_commit": "0ec13b2",
+  "log_dirs": [
+    "logs/cluster/phase0v3-gemma4-12b-teslax1-ctx131072"
+  ],
+  "split": "all",
+  "logs": [
+    {
+      "log": "2026-11-19T01-14-54-00-00_marrvel-genefoundry_GmmVMDGbS4bsaLgPAeqAjT.eval",
+      "sha256": "1906d00d8befbc926ce740ae62ec5c90075d372eef74b74a47f651e7f8dd886b",
+      "task": "marrvel_genefoundry",
+      "model": "ollama/gemma4:12b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T01:14:54+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T03-20-31-00-00_genehop-genefoundry_ZRAPnWmYmUoyspRwMDAJPW.eval",
+      "sha256": "3a4208dbfdc626a6d66bd5f62f5d73ec79fa7dbd7db0a9eb498fd1a0ffc7b3c9",
+      "task": "genehop_genefoundry",
+      "model": "ollama/gemma4:12b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T03:20:31+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T10-12-20-00-00_marrvel-closed-book_XfNKZyBWDN3zn5uWR2L4F2.eval",
+      "sha256": "5d3a7c7b918d56fa57f637c6e74cfe9cf0bad80698d5e0df5413a8eacf39957b",
+      "task": "marrvel_closed_book",
+      "model": "ollama/gemma4:12b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T10:12:20+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T10-46-35-00-00_genehop-closed-book_jSNFgXDC3RXWgMqatTKFjL.eval",
+      "sha256": "32c8d84c3593cf07f9c03b3bcfacd5f89ef3688880e8184c12f46c871b21c6c3",
+      "task": "genehop_closed_book",
+      "model": "ollama/gemma4:12b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T10:46:35+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

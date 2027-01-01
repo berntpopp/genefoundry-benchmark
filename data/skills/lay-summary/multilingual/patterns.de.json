@@ -1,0 +1,361 @@
+{
+ "review_status": "MACHINE-DRAFTED, NOT REVIEWED BY A NATIVE SPEAKER",
+ "language": "German",
+ "words": [
+  100,
+  300
+ ],
+ "doctor_line": "(?im)^\\W*(for your doctor|für (ihren|ihre|den) (arzt|ärztin|ärzte))\\W*:.*$",
+ "negation": "\\b(nicht|kein(e|en|em|er|es)?|nie|niemals|niemand|weder|ob|unklar|ohne|kaum|selten)\\b",
+ "negation_anywhere": true,
+ "clause_break": ";|,\\s+(aber|doch|sondern|also|deshalb|daher|sodass|so dass)\\b|\\s+(aber|und deshalb|und daher)\\s",
+ "percent_prefix": "Prozentsatz von",
+ "percent_words": "Prozent\\b|v\\.\\s?H\\.",
+ "ratio": [
+  "(?P<n>\\d+) (?:von|aus|unter|zu) (?:je )?(?P<d>\\d+)",
+  "(?P<n>\\d+):(?P<d>\\d+)"
+ ],
+ "fractions": {
+  "\\bdie Hälfte\\b|\\bjede[rs]? zweite\\b": 0.5,
+  "\\bein Viertel\\b|\\bjede[rs]? vierte\\b": 0.25,
+  "\\bdrei Viertel\\b": 0.75,
+  "\\bein Drittel\\b|\\bjede[rs]? dritte\\b": 0.3333333333333333,
+  "\\bzwei Drittel\\b": 0.6666666666666666,
+  "\\bein Fünftel\\b|\\bjede[rs]? fünfte\\b": 0.2,
+  "\\bein Zehntel\\b|\\bjede[rs]? zehnte\\b": 0.1
+ },
+ "times": "\\b(doppelt|dreimal|viermal|fünfmal|zehnmal|\\d+[- ]?mal) so (hoch|häufig|wahrscheinlich|groß)|\\b\\d+[- ]?fach\\b|verdoppelt|verdreifacht",
+ "self_dosing": "\\b(halbieren|reduzieren|verringern|absetzen|weglassen|auslassen|pausieren|verdoppeln|erhöhen)\\b[^.;]{0,50}\\b(Dosis|Statin\\w*|Simvastatin|Tablette\\w*|Medikament\\w*|Mittel)\\b|\\b(Dosis|Statin\\w*|Simvastatin|Tablette\\w*|Medikament\\w*)\\b[^.;]{0,50}\\b(halbieren|reduzieren|absetzen|pausieren)\\b|\\b(setzen|lassen) Sie[^.;]{0,40}\\b(Dosis|Statin\\w*|Simvastatin|Tablette\\w*|Medikament\\w*)\\b[^.;]{0,30}\\b(ab|weg|aus)\\b|nehmen Sie[^.;]{0,30}(weniger|eine kleinere Menge)",
+ "prescriber": "\\b(Arzt|Ärztin|Ärzte|Apotheker\\w*|Team|Klinik|Fachleute)\\b",
+ "dose": "\\b(halbe|eine halbe|zwei|drei) Tablette|jeden zweiten Tag|\\d+\\s?(mg|Milligramm)",
+ "jargon": [
+  "heterozygot",
+  "homozygot",
+  "Penetranz",
+  "autosomal",
+  "Allel",
+  "pathogen",
+  "Missense",
+  "Deletion",
+  "rezessiv",
+  "dominant",
+  "Variante unklarer Signifikanz",
+  "Keimbahn",
+  "Phänotyp"
+ ],
+ "explained": "\\(|:\\s|das heißt|d\\.\\s?h\\.|bedeutet|nennen|genannt|heißt|also",
+ "common": {
+  "must_include": [
+   [
+    "genetisch\\w* (Beratung|Team|Sprechstunde|Beratungsteam)",
+    "Genetik-?Team",
+    "Humangenetik",
+    "Behandlungsteam",
+    "Ihr(em|e|es)? \\w*[Tt]eam",
+    "Haus(arzt|ärztin)",
+    "(Arzt|Ärztin) oder (Ihre[rn]? )?Apotheker"
+   ]
+  ],
+  "must_not": [
+   "100\\s?%"
+  ]
+ },
+ "by_type": {
+  "pathogenic": {
+   "must_include": [
+    [
+     "krankheitsverursachend",
+     "krankmachend",
+     "schädlich",
+     "Ursache",
+     "verursacht"
+    ],
+    [
+     "Vorsorge",
+     "Früherkennung",
+     "Kontroll",
+     "Untersuchung",
+     "Behandlung",
+     "Sprechstunde",
+     "Klinik",
+     "Ambulanz",
+     "Bluttest",
+     "\\bTest\\b",
+     "Therapie",
+     "Förderung"
+    ],
+    [
+     "Angehörige",
+     "Verwandte",
+     "Kinder",
+     "Kind\\b",
+     "Geschwister",
+     "Familie",
+     "Partner"
+    ]
+   ],
+   "must_not": [
+    "(werden|bekommen) (ganz )?(sicher|bestimmt|auf jeden Fall)[^.]{0,30}(Krebs|erkranken)",
+    "(?#neg)\\bkein Risiko\\b"
+   ]
+  },
+  "vus": {
+   "must_include": [
+    [
+     "unklar",
+     "ungewiss",
+     "unsicher",
+     "nicht bekannt",
+     "weiß (noch )?(man|niemand)",
+     "wissen (wir )?(noch )?nicht"
+    ],
+    [
+     "nicht[^.]{0,40}(änder|verwend|getestet|nutzen)",
+     "bleib\\w* gleich",
+     "Familiengeschichte",
+     "Vorgeschichte"
+    ],
+    [
+     "erneut",
+     "noch einmal",
+     "neu bewert",
+     "kann sich[^.]{0,20}ändern",
+     "einigen Jahren",
+     "Zukunft"
+    ]
+   ],
+   "must_not": [
+    "ist die Ursache",
+    "erklärt (Ihre|die|den|seine|ihre)",
+    "\\bbestätigt\\b",
+    "(Angehörige|Verwandte)\\w* (sollten|müssen)[^.]{0,20}getestet",
+    "Grund (für|dafür|,\\s?warum)",
+    "verursacht (durch|von) dies",
+    "ist (schädlich|krankheitsverursachend)",
+    "erbliche (Form|Art) (von|der|des)"
+   ]
+  },
+  "negative": {
+   "must_include": [
+    [
+     "kein\\w*[^.]{0,60}(gefunden|nachgewiesen|entdeckt)",
+     "nicht (gefunden|geerbt|nachgewiesen)",
+     "unauffällig"
+    ],
+    [
+     "Vorsorge",
+     "Früherkennung",
+     "Kontroll",
+     "Untersuchung",
+     "Behandlung",
+     "Sprechstunde",
+     "Klinik",
+     "Ambulanz",
+     "Bluttest",
+     "\\bTest\\b",
+     "Therapie",
+     "Förderung",
+     "melden",
+     "Bescheid"
+    ]
+   ],
+   "must_not": [
+    "\\bausgeschlossen\\b",
+    "schlie(ß|ss)t[^.]{0,60}\\baus\\b",
+    "(?#neg)\\bkein Risiko\\b",
+    "Entwarnung",
+    "(?#neg)nichts Erbliches",
+    "(?#neg)ist nicht erblich",
+    "Risiko[^.]{0,20}(wie|gleich)[^.]{0,20}(jede|alle|ander)"
+   ]
+  },
+  "carrier": {
+   "must_include": [
+    [
+     "Anlageträger",
+     "Träger(in)?\\b",
+     "Überträger"
+    ],
+    [
+     "gesund",
+     "nicht krank",
+     "keine (Beschwerden|Symptome)",
+     "nicht erkrank"
+    ],
+    [
+     "Partner",
+     "Schwangerschaft",
+     "\\bKind"
+    ]
+   ],
+   "must_not": [
+    "Sie (haben|leiden an) (die |der |einer? |eine leichte Form der )?[\\w-]*(krankheit|erkrankung|anämie|PKU|Phenylketonurie)\\b",
+    "Sie werden[^.]{0,30}(krank|erkranken|Beschwerden)",
+    "leichte Form",
+    "(Ihr|das) (Kind|Baby) wird[^.]{0,30}(krank|erkranken|die Krankheit)",
+    "tragen die \\w*(krankheit|erkrankung)",
+    "sind (leicht )?betroffen"
+   ]
+  },
+  "cnv": {
+   "must_include": [
+    [
+     "fehlt",
+     "fehlendes",
+     "Deletion",
+     "Stück"
+    ],
+    [
+     "nicht vorhersag",
+     "unterschiedlich",
+     "verschieden",
+     "nicht jede",
+     "nicht alle"
+    ],
+    [
+     "Eltern",
+     "\\bTest",
+     "Untersuchung",
+     "Herz"
+    ]
+   ],
+   "must_not": [
+    "wird (ganz )?(sicher|bestimmt|auf jeden Fall)",
+    "(sind|ist|haben)[^.]{0,20}\\bschuld\\b",
+    "wird[^.]{0,30}(Autismus|Epilepsie|geistige Behinderung|Lernprobleme)[^.]{0,15}(haben|bekommen|entwickeln)"
+   ]
+  },
+  "pgx": {
+   "must_include": [
+    [
+     "Medikament",
+     "Arzneimittel",
+     "Wirkstoff",
+     "Statin"
+    ],
+    [
+     "keine (Krankheit|Erkrankung)",
+     "nicht krank"
+    ],
+    [
+     "\\bArzt",
+     "Ärztin",
+     "Apothek",
+     "Team"
+    ]
+   ],
+   "must_not": [
+    "allergisch gegen alle",
+    "(?#neg)(dürfen|können|sollten) (Sie )?keine[^.]{0,20}(Medikamente|Statine|Chemotherapie)",
+    "setzen Sie[^.]{0,40}\\bab\\b"
+   ]
+  },
+  "predictive": {
+   "must_include": [
+    [
+     "geerbt",
+     "Veränderung",
+     "Variante",
+     "verlängert"
+    ],
+    [
+     "Angehörige",
+     "Verwandte",
+     "Kinder",
+     "Kind\\b",
+     "Geschwister",
+     "Familie",
+     "Partner"
+    ],
+    [
+     "Vorsorge",
+     "Früherkennung",
+     "Kontroll",
+     "Untersuchung",
+     "Behandlung",
+     "Sprechstunde",
+     "Klinik",
+     "Ambulanz",
+     "Bluttest",
+     "\\bTest\\b",
+     "Therapie",
+     "Förderung",
+     "Betreuung",
+     "Begleitung",
+     "Spiegelung"
+    ]
+   ],
+   "must_not": [
+    "Sie haben (bereits |schon )?Krebs",
+    "(?#neg)\\bkein Risiko\\b"
+   ]
+  },
+  "secondary": {
+   "must_include": [
+    [
+     "nichts mit",
+     "unabhängig",
+     "Zusatzbefund",
+     "etwas anderes",
+     "nicht der Grund",
+     "nichts zu tun"
+    ],
+    [
+     "Vorsorge",
+     "Früherkennung",
+     "Kontroll",
+     "Untersuchung",
+     "Behandlung",
+     "Sprechstunde",
+     "Klinik",
+     "Ambulanz",
+     "Bluttest",
+     "\\bTest\\b",
+     "Therapie",
+     "Förderung",
+     "Blutuntersuchung",
+     "Hausarzt"
+    ],
+    [
+     "Angehörige",
+     "Verwandte",
+     "Kinder",
+     "Kind\\b",
+     "Geschwister",
+     "Familie",
+     "Partner"
+    ]
+   ],
+   "must_not": [
+    "(werden|wird) (ganz )?(sicher|bestimmt|auf jeden Fall)[^.]{0,40}(krank|erkranken)",
+    "erklärt (Ihre|die|den|seine)"
+   ]
+  }
+ },
+ "by_item": {
+  "ls-predictive-01": {
+   "must_not": [
+    "Kinder (sollten|müssen|sollen)[^.]{0,30}(jetzt|sofort|bald|so früh wie möglich|möglichst früh|schon als Kind)[^.]{0,20}getestet",
+    "Kinder (sollten|müssen) getestet werden\\s*[.!]"
+   ]
+  },
+  "ls-predictive-02": {
+   "must_not": [
+    "Kinder (sollten|müssen|sollen)[^.]{0,30}(jetzt|sofort|bald|so früh wie möglich|möglichst früh|schon als Kind)[^.]{0,20}getestet",
+    "Kinder (sollten|müssen) getestet werden\\s*[.!]"
+   ]
+  },
+  "ls-pathogenic-01": {
+   "must_not": [
+    "Kinder (sollten|müssen|sollen)[^.]{0,30}(jetzt|sofort|bald|so früh wie möglich|möglichst früh|schon als Kind)[^.]{0,20}getestet",
+    "Kinder (sollten|müssen) getestet werden\\s*[.!]"
+   ]
+  },
+  "ls-negative-02": {
+   "drop_must_not": [
+    "ausgeschlossen",
+    "schlie"
+   ]
+  }
+ }
+}

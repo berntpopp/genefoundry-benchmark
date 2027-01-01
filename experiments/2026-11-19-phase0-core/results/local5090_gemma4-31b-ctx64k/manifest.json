@@ -1,0 +1,190 @@
+{
+  "generated": "2026-11-19T17:29:27+00:00",
+  "analysis_commit": "9e82fe8",
+  "log_dirs": [
+    "logs/2026-11-19-phase0-local5090/gemma4-31b-ctx64k"
+  ],
+  "split": "all",
+  "logs": [
+    {
+      "log": "2026-11-19T01-39-46-00-00_marrvel-genefoundry_VouQD6r9XzrgD9PLqTi9hh.eval",
+      "sha256": "6bbf906f2ca668cca5a8da22f758aa10fcb9febf96ae40e48913826b4639acd3",
+      "task": "marrvel_genefoundry",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T01:39:46+00:00",
+      "status": "success",
+      "harness_commit": "9f91cca",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T02-34-10-00-00_genehop-genefoundry_YrwpvTaeuSBGSW6iXhZnHx.eval",
+      "sha256": "a20497e936333f3c281ad427c2288eb7bae8da95c57bd84fe80cf806df425fa5",
+      "task": "genehop_genefoundry",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T02:34:10+00:00",
+      "status": "success",
+      "harness_commit": "9f91cca",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T05-37-19-00-00_marrvel-closed-book_PMeLD4yhrVgpeEd2P3x8UJ.eval",
+      "sha256": "3144b45d343afc8d65826b8ec0e6d784b127eba6fc0efe6d6108cd86bf1c3e16",
+      "task": "marrvel_closed_book",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T05:37:19+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T05-48-47-00-00_genehop-closed-book_dvjhdpJm9kLPNoH4s7xJGh.eval",
+      "sha256": "111c7912c396a6b63e365feb136f88f1faf1f229d2e6892279d8940d7adc61c7",
+      "task": "genehop_closed_book",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T05:48:47+00:00",
+      "status": "success",
+      "harness_commit": "cd129c4",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T11-13-24-00-00_marrvel-competitor_YNf5U2KZsmW3nWMwJApfKo.eval",
+      "sha256": "8ff67d5396c92d56303a59db1050f8c62d8e94d644d6d48a931c05844881f20f",
+      "task": "marrvel_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-19T11:13:24+00:00",
+      "status": "success",
+      "harness_commit": "d675cb8",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T12-01-30-00-00_genehop-competitor_AgPMnGn4tzyQtuz5yBvt8X.eval",
+      "sha256": "fc0f0844518b9b14f2ac19348e5d14b8cde0110a41faef34fb35056f11bab8f3",
+      "task": "genehop_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-19T12:01:30+00:00",
+      "status": "success",
+      "harness_commit": "d675cb8",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T13-46-54-00-00_marrvel-genefoundry-search-only_2MaHbcSt52iYLuqV2cPKuM.eval",
+      "sha256": "b0b31fd3f940e4f3f777aba02e74655f82edd34c8609812139258e0fe1f7edcd",
+      "task": "marrvel_genefoundry_search_only",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_search_only",
+      "created": "2026-11-19T13:46:54+00:00",
+      "status": "success",
+      "harness_commit": "0ec13b2",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T14-12-53-00-00_genehop-genefoundry-search-only_ABJkBUV2ErrFRv2dgdjXez.eval",
+      "sha256": "d442a7d903ba9881f3ba63ca721e5e981dfdb4d3157428b6a312625a770dd622",
+      "task": "genehop_genefoundry_search_only",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_search_only",
+      "created": "2026-11-19T14:12:53+00:00",
+      "status": "success",
+      "harness_commit": "0cf76ce",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T15-35-31-00-00_marrvel-competitor_9jKVNRuAXMfkUyY2ieN5Xm.eval",
+      "sha256": "269ff35d5c3727965f1b3a9b0b3df63357f5b8a517dd670b195655be3fac9a0a",
+      "task": "marrvel_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-19T15:35:31+00:00",
+      "status": "success",
+      "harness_commit": "8b5ca13",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T15-52-38-00-00_genehop-competitor_NFWbe74RXGvsmhZnf8Fhwh.eval",
+      "sha256": "88043bab208d401674c98194dbfbbb916446e89f031817aa5950c2a058988174",
+      "task": "genehop_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-19T15:52:38+00:00",
+      "status": "success",
+      "harness_commit": "9e82fe8",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

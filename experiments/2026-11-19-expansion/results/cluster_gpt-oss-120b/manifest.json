@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-19T14:48:41+00:00",
+  "analysis_commit": "0cf76ce",
+  "log_dirs": [
+    "logs/cluster/expansion-gpt-oss-120b-h200x1-ctx131072"
+  ],
+  "split": "all",
+  "logs": [
+    {
+      "log": "2026-11-19T08-23-47-00-00_geneturing-closed-book_YdXATXcNXuPZCuhmanMjdR.eval",
+      "sha256": "cff6cc41d04d6045088a3abb626e8cd2680eb8608d52693f8bbe5d44b49bd70f",
+      "task": "geneturing_closed_book",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T08:23:47+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T08-53-14-00-00_geneturing-genefoundry_UqMoSpjRXhC6dx7B4DJr7L.eval",
+      "sha256": "13e8e9af47e6238dc96f01ab80bb8098df9d8305383b516425e7a01d9ab2d407",
+      "task": "geneturing_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T08:53:14+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T10-30-46-00-00_rare-closed-book_Jg2UrD8tNdL4QiuqttvPXx.eval",
+      "sha256": "49fe8532a4d2c2deb31bbf73c9b7269123d0637eea74b3b10418916cacaffa67",
+      "task": "rare_closed_book",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T10:30:46+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T12-02-31-00-00_rare-genefoundry_GKgHJFZBA8X9db7b2jrgMN.eval",
+      "sha256": "8b2a3c545b0d5a0d00b5427e71107238f3b77e3b0e7d991bd99d022f11785135",
+      "task": "rare_genefoundry",
+      "model": "ollama/gpt-oss:120b",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T12:02:31+00:00",
+      "status": "success",
+      "harness_commit": null,
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

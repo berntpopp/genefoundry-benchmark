@@ -1,0 +1,194 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-sonnet-5.5",
+    "arms": {
+      "closed_book": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.7222222222222222,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 669.7037037037037,
+        "seconds_mean": 6.52137037037037
+      },
+      "genefoundry": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8518518518518519,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.07407407407407407,
+        "blank_rate": 0.07407407407407407,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 6.37037037037037,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.040697674418604654,
+        "tokens_mean": 126174.66666666667,
+        "seconds_mean": 13.03
+      }
+    },
+    "paired": {
+      "n_items": 27,
+      "closed": 0.7222222222222222,
+      "enabled": 0.8518518518518519,
+      "delta": 0.12962962962962962,
+      "delta_ci_low": -0.037037037037037035,
+      "delta_ci_high": 0.2962962962962963,
+      "gained": 4,
+      "lost": 2,
+      "mcnemar_p": 0.6875
+    }
+  },
+  {
+    "suite": "geneturing_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-sonnet-5.5",
+    "arms": {
+      "closed_book": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.16285714285714287,
+        "not_attempted_rate": 0.3942857142857143,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 398.34285714285716,
+        "seconds_mean": 2.8062057142857144
+      },
+      "genefoundry": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9557142857142857,
+        "not_attempted_rate": 0.011428571428571429,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.085714285714286,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.2,
+        "tokens_mean": 68733.88,
+        "seconds_mean": 15.77930857142857
+      }
+    },
+    "paired": {
+      "n_items": 175,
+      "closed": 0.16285714285714287,
+      "enabled": 0.9557142857142857,
+      "delta": 0.7928571428571428,
+      "delta_ci_low": 0.7314285714285714,
+      "delta_ci_high": 0.85,
+      "gained": 139,
+      "lost": 0,
+      "mcnemar_p": 2.8698592549372254e-42
+    }
+  },
+  {
+    "suite": "marrvel_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-sonnet-5.5",
+    "arms": {
+      "closed_book": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.5714285714285714,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 372.6666666666667,
+        "seconds_mean": 4.872571428571429
+      },
+      "genefoundry": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 1.0,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.1111111111111111,
+        "tokens_mean": 83542.09523809524,
+        "seconds_mean": 11.218095238095238
+      }
+    },
+    "paired": {
+      "n_items": 21,
+      "closed": 0.5714285714285714,
+      "enabled": 1.0,
+      "delta": 0.42857142857142855,
+      "delta_ci_low": 0.23809523809523808,
+      "delta_ci_high": 0.6190476190476191,
+      "gained": 9,
+      "lost": 0,
+      "mcnemar_p": 0.00390625
+    }
+  },
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "openrouter/anthropic/claude-sonnet-5.5",
+    "arms": {
+      "closed_book": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.72,
+        "not_attempted_rate": 0.04,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 1268.76,
+        "seconds_mean": 6.97588
+      },
+      "genefoundry": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.8,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 2.52,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 62145.4,
+        "seconds_mean": 8.10808
+      }
+    },
+    "paired": {
+      "n_items": 25,
+      "closed": 0.72,
+      "enabled": 0.8,
+      "delta": 0.08,
+      "delta_ci_low": -0.12,
+      "delta_ci_high": 0.28,
+      "gained": 4,
+      "lost": 2,
+      "mcnemar_p": 0.6875
+    }
+  }
+]

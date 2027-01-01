@@ -1,0 +1,190 @@
+{
+  "generated": "2026-11-19T20:43:31+00:00",
+  "analysis_commit": "2b0d38b",
+  "log_dirs": [
+    "logs/2026-11-19-modes-hosted/anthropic_claude-haiku-5.5"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-19T20-04-30-00-00_marrvel-genefoundry_PsBbTG7h22vap6ihRVj3BA.eval",
+      "sha256": "042344ea89cd01e5bd1fbd6c866f25f0be876a870f8d3da670d68875a6dcf77f",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_standard",
+      "created": "2026-11-19T20:04:30+00:00",
+      "status": "success",
+      "harness_commit": "394a957",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-05-50-00-00_marrvel-genefoundry_Xm7U5ty6BXs6p9kgwctSwA.eval",
+      "sha256": "53411adcc65735bec40a89922400725b7f0908aa28a0864e3bd0cbbc23dfa817",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_slim",
+      "created": "2026-11-19T20:05:50+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-08-30-00-00_marrvel-genefoundry_WJiSUgeXN3JRTdCZdKJeaa.eval",
+      "sha256": "19f86d2cd246dc19854c57dad422eaac270ba0b1376b0d63060ff21fc4543d29",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_standard",
+      "created": "2026-11-19T20:08:30+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-10-17-00-00_marrvel-genefoundry_m6Sn7KmVvVJwSzLM9wrFzw.eval",
+      "sha256": "769d00110b4a1e7d736add5a542571dbdee79559b48220cd45fee134477091ba",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_slim",
+      "created": "2026-11-19T20:10:17+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-11-17-00-00_marrvel-genefoundry_63PzpnV8WSCvRSugodJXYs.eval",
+      "sha256": "aead67328370e1faba84843b1d63f902cabe59ccfbd1065c0448e3f478478539",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_none_schema_standard",
+      "created": "2026-11-19T20:11:17+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-12-18-00-00_genehop-genefoundry_WKSS2Rk3e92s5UdxeNgkVW.eval",
+      "sha256": "586a747cf28314efd104c47623b350115ab074f96ae09155f6227d94e064ba4b",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_standard",
+      "created": "2026-11-19T20:12:18+00:00",
+      "status": "success",
+      "harness_commit": "1545e78",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-14-14-00-00_genehop-genefoundry_3xVBYPg3giRnRWN6mr6v3G.eval",
+      "sha256": "252c3f3d4040a9dfccc17804da9d1d481bd7ecd99ae79a1638568d2549c27504",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_default_schema_slim",
+      "created": "2026-11-19T20:14:14+00:00",
+      "status": "success",
+      "harness_commit": "ee585dd",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-16-09-00-00_genehop-genefoundry_JUDyMDrtpTf2R5JnjpD2QM.eval",
+      "sha256": "b9159663c5953dd1a1d84adab099d05c5328760abeb713d43c26cefb5d28d713",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_standard",
+      "created": "2026-11-19T20:16:09+00:00",
+      "status": "success",
+      "harness_commit": "ee585dd",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-18-05-00-00_genehop-genefoundry_gFfQmSAH9Ni9LgUDwVoSDr.eval",
+      "sha256": "fdc21439e29030c0b1e28b4ea4d7091e8f0706c3e2769de9964374686b6b60c4",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_minimal_schema_slim",
+      "created": "2026-11-19T20:18:05+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-20-16-00-00_genehop-genefoundry_jsernX8cnfP8Ntmzxtz2co.eval",
+      "sha256": "fb8319fc99d96bf8eeb5645eec0a65ca36705873fad36048ebb4830f748de00f",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry_pins_none_schema_standard",
+      "created": "2026-11-19T20:20:16+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "_doc": "E1 leak filter, read by the harness through GFBENCH_LEAK_SPEC. Used with GFBENCH_BLOCKED_TOOL_PREFIXES=clingen_,gencc_,panelapp_,orphanet_ in every curation arm. blank_keys: JSON keys (regex, any backend) whose value is set to null. blank_keys_by_namespace: Kidney-Genetics-DB aggregates built over all its sources. drop_sources: records whose source field holds one of these values are dropped (fleet-wide echoes of withheld curation). withheld_tools: SysNDD's aggregation of other sources, its NDDScore aggregate, and Phentrieve's LLM-assisted tool. First version from the tool schemas, 2026-11-26; checked on development outputs before the first sealed sample. Revised 2026-11-26 after the check on real development outputs (e1_leak_check.py): SysNDD get_gene_context and get_genes_context return comparison_sources rows (Gene2Phenotype, PanelApp, Radboudumc, SFARI, Orphanet, OMIM NDD and others, source in the field 'list') when include_comparisons=true; the whole field is blanked and 'list' is a source field. kgdb_search_genes is withheld because its tier and score filters would rank genes by the blanked aggregates (kgdb_resolve_gene and kgdb_get_gene still serve lookup).",
+  "withheld_tools": [
+    "sysndd_get_curation_comparison_context",
+    "sysndd_get_nddscore_context",
+    "phentrieve_extract_hpo_terms_llm",
+    "kgdb_search_genes"
+  ],
+  "blank_keys": [
+    "clingen",
+    "gencc",
+    "gene2phenotype",
+    "^g2p",
+    "panelapp",
+    "radboud",
+    "sfari",
+    "ndd_?genehub",
+    "omim_ndd",
+    "genomics_england"
+  ],
+  "blank_keys_by_namespace": {
+    "kgdb": [
+      "^evidence_score$",
+      "^evidence_tier$",
+      "^evidence_group$",
+      "^evidence_count$",
+      "^sources$",
+      "percentile",
+      "^tier$",
+      "^score$",
+      "^classification$"
+    ],
+    "sysndd": [
+      "^comparison_sources$",
+      "^comparisons$"
+    ]
+  },
+  "source_fields": [
+    "source",
+    "source_name",
+    "sourceName",
+    "datasourceId",
+    "datasource_id",
+    "datasource",
+    "submitter",
+    "submitter_title",
+    "list"
+  ],
+  "drop_sources": [
+    "clingen",
+    "gencc",
+    "g2p",
+    "gene2phenotype",
+    "panelapp",
+    "panelapp australia",
+    "genomics england panelapp",
+    "genomics_england",
+    "orphanet",
+    "orphanet_rd",
+    "radboudumc",
+    "sfari",
+    "geisinger_dbd",
+    "omim_ndd",
+    "ndd_genehub"
+  ]
+}

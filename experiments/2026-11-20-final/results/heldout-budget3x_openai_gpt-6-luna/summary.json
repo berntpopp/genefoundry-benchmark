@@ -1,0 +1,39 @@
+[
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-6-luna",
+    "arms": {
+      "competitor_marrvel_mcp": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.7733333333333333,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 36.72,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 322901.25333333336,
+        "seconds_mean": 76.41272
+      },
+      "competitor_tooluniverse": {
+        "samples": 75,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.84,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 19.76,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 146674.90666666668,
+        "seconds_mean": 48.859519999999996
+      }
+    }
+  }
+]

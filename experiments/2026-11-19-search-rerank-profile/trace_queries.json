@@ -1,0 +1,3434 @@
+{
+"disease associated genes and chromosome location cytogenetic location gene disease associations": [
+0,
+1
+],
+"GenCC search disease associated genes resolve disease gene associations": [
+0,
+1
+],
+"search disease ontology or disease names for GenCC disease identifiers": [
+0,
+1
+],
+"PanelApp retrieve genes from a panel by panel_id with chromosome location": [
+0,
+1
+],
+"gene details chromosome location cytogenetic band chromosome position Ensembl gene": [
+0,
+1
+],
+"disease associated genes search disease name associated gene list genetic disease": [
+0,
+1
+],
+"Orphanet get genes associated with disease get_disease_genes": [
+0,
+1
+],
+"ClinGen search gene disease validity assertions for distal renal tubular acidosis": [
+0,
+1
+],
+"get chromosome genomic location gene symbol chromosome coordinates human gene": [
+0,
+1
+],
+"search gene disease associations by disease name or phenotype disease-to-gene list": [
+0,
+1
+],
+"search Orphanet disease records by name query disorders search diseases": [
+0,
+1
+],
+"gene details genomic location chromosome cytogenetic band gene symbol Ensembl gene": [
+0,
+1
+],
+"disease associated genes, gene genomic location chromosome coordinates": [
+0,
+1
+],
+"disease to gene associations gene disease relation records disease-associated genes GenCC": [
+0,
+1
+],
+"get gene disease associations for bile acid malabsorption disease genes": [
+0,
+1
+],
+"HGNC gene record chromosomal location gene symbol chromosome location": [
+0,
+1
+],
+"get disease details MONDO disease term cross references OMIM, genes": [
+0,
+1
+],
+"genes associated with disease and chromosome location genomic coordinates gene disease associations": [
+0,
+1
+],
+"search genes associated with disease / disease to gene associations Currarino syndrome": [
+0,
+1
+],
+"get disease curations gene assertions associated with MONDO disease genes": [
+0,
+1
+],
+"gene genomic location chromosome for HGNC gene symbol chromosome cytogenetic location GRCh38": [
+0,
+1
+],
+"genes associated with a disease MONDO disease gene associations list": [
+0,
+1
+],
+"disease associated genes list genes for a disease gene-disease associations resolve disease": [
+0,
+1
+],
+"search gene disease associations causal genes for a disease by disease name or MONDO achromatopsia": [
+0,
+1
+],
+"disease associated genes chromosomal location gene disease associations": [
+0,
+1
+],
+"disease to genes associated genes for MONDO disease identifier list disease gene association": [
+0,
+1
+],
+"HGNC get gene record chromosome location": [
+0,
+1
+],
+"genes associated with disease and chromosomal location, disease gene list lookup by disease name": [
+0,
+1
+],
+"gene details genomic chromosome location coordinates gene by symbol": [
+0,
+1
+],
+"gene details chromosome location cytogenetic band genomic location gene symbol": [
+0,
+1
+],
+"search disease gene associations gene-disease linked genes from disease name ORPHA MONDO": [
+0,
+1
+],
+"GenCC search disease curations by disease title return genes associated": [
+0,
+1
+],
+"get gene details chromosome location cytogenetic band chromosome for gene symbol": [
+0,
+1
+],
+"find genes associated with disease by disease name gene disease associations": [
+0,
+1
+],
+"get gene details genomic location chromosome cytogenetic band human gene by symbol": [
+0,
+1
+],
+"GenCC search disease identifiers by disease name/title, find gene disease curations": [
+0,
+1
+],
+"search disease gene associations for diabetes mellitus type and retrieve gene chromosome location": [
+0,
+1
+],
+"gene details chromosomal location chromosome cytogenetic location gene symbols": [
+0,
+1
+],
+"GenCC get genes curations for disease title disease gene validity list genes": [
+0,
+1
+],
+"MONDO disease details cross references OMIM disease info": [
+0,
+1
+],
+"hgnc_get_gene full gene record location chromosome cytogenetic location": [
+0,
+1
+],
+"bulk retrieve gene chromosome location cytogenetic band for list of human gene symbols": [
+0,
+1
+],
+"Buschke-Ollendorff syndrome associated genes disease gene chromosome cytogenetic location": [
+0,
+1
+],
+"GenCC gene assertions for a disease get disease curations disease MONDO identifier": [
+0,
+1
+],
+"gene disease associations for a disease phenotype list genes and genomic chromosome location": [
+1,
+0
+],
+"search disease associated genes phenotype disease gene validity and gene chromosome location": [
+0,
+1
+],
+"HPO term details get phenotype term annotations genes associated with phenotype": [
+0,
+1
+],
+"retrieve HPO ontology term by identifier term name": [
+0,
+1
+],
+"get gene chromosome location cytogenetic band gene details chromosome coordinates": [
+0,
+1
+],
+"HGNC bulk lookup genes records chromosome location multiple genes": [
+0,
+1
+],
+"HPO term phenotype search for B cell immunodeficiency phenotype, associated genes": [
+0,
+1
+],
+"search HPO phenotype ontology terms by text name": [
+0,
+1
+],
+"gene genomic location chromosome cytogenetic location gene details coordinates chromosome": [
+0,
+1
+],
+"gencc_search_diseases": [
+0,
+1
+],
+"GenCC search disease associated genes gene-disease validity resolve disease query": [
+0,
+1
+],
+"get gene details genomic chromosome location cytogenetic band gene coordinates": [
+0,
+1
+],
+"search disease gene associations disease title gene curation gene-disease associations": [
+0,
+1
+],
+"gene chromosome location cytogenetic location genomic coordinates for genes by symbol": [
+0,
+1
+],
+"HGNC gene group retrieve all genes in a gene group by group ID": [
+0,
+1
+],
+"genes associated with disease and chromosome location cytogenetic location gene disease associations": [
+0,
+1
+],
+"search disease associated genes gene disease association lookup chromosome cytogenetic location": [
+0,
+1
+],
+"GenCC disease gene associations search genes for disease": [
+0,
+1
+],
+"gene disease associations and gene chromosome location genomic cytogenetic band": [
+0,
+1
+],
+"genes associated with disease by MONDO disease identifier get genes for disease": [
+0,
+1
+],
+"gene details chromosome location cytogenetic band chromosome coordinates gene symbol": [
+0,
+1
+],
+"PanelApp get panel genes members by panel id gene list associated disease": [
+0,
+1
+],
+"search disease associated genes by disease label OMIM gene panel renal tubular acidosis distal genes": [
+0,
+1
+],
+"search or resolve disease in GenCC diseases by disease name query": [
+0,
+1
+],
+"search gene disease associations by disease name, list genes associated with disease": [
+0,
+1
+],
+"get gene details including chromosome, start, end, genomic location for gene symbol": [
+0,
+1
+],
+"gencc_search_diseases search disease names for gene disease association GenCC": [
+0,
+1
+],
+"search disease associated genes and gene chromosome location": [
+0,
+1
+],
+"find genes associated with a disease phenotype or disease-gene relationships": [
+0,
+1
+],
+"gene chromosomal cytogenetic location gene details human chromosome band": [
+0,
+1
+],
+"GenCC search disease names terms disease resolver": [
+0,
+1
+],
+"disease associated genes for Currarino syndrome genetic cause genes chromosome cytogenetic locations": [
+0,
+1
+],
+"gene details chromosome location cytogenetic band chromosome coordinates genomic location": [
+0,
+1
+],
+"MONDO disease get disease associated genes gene associations MONDO:0976264": [
+0,
+1
+],
+"genes associated with disease and chromosome location genomic coordinates gene details": [
+0,
+1
+],
+"get gene chromosomal location chromosome cytogenetic location gene details genomic coordinates": [
+0,
+1
+],
+"search disease associated genes for phenotype or disorder and retrieve gene chromosomal location": [
+0,
+1
+],
+"GenCC gene disease validity assertions disease to genes associated records": [
+0,
+1
+],
+"get gene details chromosome cytogenetic location chromosome band of human gene symbol": [
+0,
+1
+],
+"disease associated genes list genes for a disease and gene chromosome location cytogenetic bands": [
+1,
+0
+],
+"search genes associated to disease MONDO disease gene associations": [
+0,
+1
+],
+"get gene details chromosome location cytogenetic location chromosomal band gene symbol": [
+0,
+1
+],
+"Orphanet get disease genes associations tool": [
+0,
+1
+],
+"search Orphanet diseases by name query disease search": [
+0,
+1
+],
+"gene chromosome location cytogenetic location gene details genomic location": [
+0,
+1
+],
+"gene disease associations for disease title genetic related genes query disease": [
+0,
+1
+],
+"find genes associated with disease and their chromosome locations / cytogenetic location": [
+0,
+1
+],
+"GenCC search gene disease validity associations by disease": [
+0,
+1
+],
+"get gene details chromosome location human genome gene symbol location chromosome cytogenetic band": [
+0,
+1
+],
+"genes associated to MONDO disease ID disease to gene associations": [
+0,
+1
+],
+"gene details chromosome location genomic location cytogenetic location gene symbol": [
+0,
+1
+],
+"disease to associated genes retrieve genes for disease MONDO": [
+0,
+1
+],
+"gene genomic chromosome location cytogenetic band gene details": [
+0,
+1
+],
+"disease associated genes genomic location chromosome cytogenetic location gene details": [
+0,
+1
+],
+"search genes associated with disease phenotype disease to gene associations": [
+0,
+1
+],
+"search Orphanet diseases by text term": [
+0,
+1
+],
+"GenCC get disease gene curations disease title or OMIM": [
+0,
+1
+],
+"gene details chromosome location cytogenetic band genomic chromosome position gene symbol": [
+0,
+1
+],
+"GenCC gene disease associations list genes for a disease; gene chromosome location": [
+1,
+0
+],
+"get gene details chromosome location cytogenetic location chromosome start end gene symbol": [
+0,
+1
+],
+"disease gene associations catalog list genes for disease phenotype type 1 diabetes mellitus": [
+0,
+1
+],
+"HGNC get_gene full record location chromosome cytogenetic location": [
+0,
+1
+],
+"genes associated with disease and chromosome cytogenetic location gene details chromosome": [
+0,
+1
+],
+"search genes associated with a disease phenotype disease gene associations": [
+0,
+1
+],
+"gene details chromosome location cytogenetic band gene genomic location": [
+0,
+1
+],
+"search HPO phenotype terms by text vascular malformation": [
+0,
+1
+],
+"HGNC get full gene record gene symbol chromosome location cytogenetic band": [
+0,
+1
+],
+"search disease associated genes for B-cell immunodeficiency with chromosome / genomic location": [
+0,
+1
+],
+"HPO search ontology phenotype terms full text phenotype search": [
+0,
+1
+],
+"gene details gene chromosome location chromosome and cytogenetic band for HGNC gene symbol": [
+0,
+1
+],
+"get gene genomic coordinates chromosome location for human genes gene details": [
+0,
+1
+],
+"Orphanet search diseases by disease name query": [
+0,
+1
+],
+"GenCC gene disease associations for disease MONDO gene disease validity": [
+0,
+1
+],
+"genes associated with disease phenotype and chromosome location gene disease associations": [
+0,
+1
+],
+"gene disease validity associations search disease name associated genes OMIM Orphanet gene-disease": [
+0,
+1
+],
+"HGNC get members of gene group Superoxide dismutases gene group": [
+0,
+1
+],
+"gene genomic chromosome location coordinates chromosome cytoband for gene symbol": [
+0,
+1
+],
+"find genes associated with disease MONDO id disease gene association curated genetic disease": [
+0,
+1
+],
+"gene genomic chromosome location cytogenetic band coordinates chromosome gene details human gene": [
+0,
+1
+],
+"GenCC search gene-disease associations disease query returns associated gene list for disease": [
+0,
+1
+],
+"disease gene association search genes for disease disease to gene associations Orphanet": [
+0,
+1
+],
+"gene details chromosome location chromosome cytogenetic band gene record": [
+0,
+1
+],
+"get genes associated with disease MONDO disease gene list and gene genomic chromosome location": [
+1,
+0
+],
+"gene details chromosome location cytogenetic band chromosome start end": [
+0,
+1
+],
+"OMIM disease associated genes genes for disease HPO disease CURIE or gene disease annotations": [
+0,
+1
+],
+"mondo get disease details cross references OMIM identifiers disease synonyms": [
+0,
+1
+],
+"MONDO disease associated genes gene-disease associations for MONDO identifier disease genes": [
+0,
+1
+],
+"disease to associated genes gene-disease associations and gene chromosome location": [
+0,
+1
+],
+"search disease gene associations for exact disease title / genes associated phenotype disease": [
+0,
+1
+],
+"search Orphanet disease disorders by keyword text": [
+0,
+1
+],
+"gene genomic location chromosome cytogenetic band for gene symbol": [
+0,
+1
+],
+"gene chromosome location cytogenetic band gene details gene summary": [
+0,
+1
+],
+"GenCC disease gene associations curated gene disease validity records search disease genes": [
+0,
+1
+],
+"gencc get disease curations gene assertions disease genes chromosome location": [
+1,
+0
+],
+"get_disease_curations": [
+0,
+1
+],
+"gene details chromosomal location chromosome cytogenetic band gene genomic location": [
+0,
+1
+],
+"gene details gene genomic location chromosome GRCh38 chromosome location gene coordinates Ensembl": [
+0,
+1
+],
+"get genes associated with MONDO disease disease genes curations GenCC": [
+0,
+1
+],
+"disease gene associations genes linked to disease condition query disease to genes associated": [
+0,
+1
+],
+"MONDO disease detail retrieve cross references OMIM disease id disease term": [
+0,
+1
+],
+"get genes associated with disease gene disease curations MONDO disease id": [
+0,
+1
+],
+"gene details chromosome location genomic location cytogenetic band gene symbol": [
+0,
+1
+],
+"Orphanet disease associated genes list genes chromosome location disease": [
+1,
+0
+],
+"genes associated with MONDO disease phenotype disease-gene associations": [
+0,
+1
+],
+"gene genomic location chromosome cytogenetic band gene details chromosome coordinates": [
+0,
+1
+],
+"Find genes associated with a disease and their chromosome locations / cytogenetic location": [
+0,
+1
+],
+"gene-disease associations find disease genes MONDO disease gene related genes chromosome coordinates": [
+0,
+1
+],
+"get gene details with chromosome location cytogenetic band genome coordinates for gene symbol": [
+0,
+1
+],
+"gene details chromosome cytogenetic location chromosome band location gene symbol": [
+0,
+1
+],
+"search disease associated genes and retrieve gene chromosome location cytogenetic coordinates": [
+0,
+1
+],
+"disease to genes known associated disease genes search disease name phenotype associated genes": [
+0,
+1
+],
+"get HGNC full gene record chromosomal location cytogenetic chromosome locus gene symbol": [
+0,
+1
+],
+"search Orphanet disorders disease names query Orofaciodigital syndrome XIV": [
+0,
+1
+],
+"GenCC search diseases by disease name genetic condition disease-gene associations": [
+0,
+1
+],
+"find genes associated with disease / disease-to-gene associations for Medullary thyroid carcinoma": [
+0,
+1
+],
+"disease gene associations retrieve genes for disease and chromosomal location": [
+0,
+1
+],
+"get gene details genomic chromosome location start end cytogenetic band": [
+0,
+1
+],
+"GenCC disease gene assertions genes for MONDO disease curations": [
+0,
+1
+],
+"batch get HGNC gene records location for multiple genes": [
+0,
+1
+],
+"gene details chromosome location cytogenetic location gene symbol": [
+0,
+1
+],
+"PanelApp get list genes in panel panel_id region scores": [
+0,
+1
+],
+"batch multiple HGNC gene records symbols chromosome location cytogenetic location": [
+0,
+1
+],
+"gene chromosome location cytogenetic chromosomal band gene details genomic location gene symbol": [
+0,
+1
+],
+"GenCC disease gene curation associations list genes for disease identifier": [
+0,
+1
+],
+"search genes associated with a disease phenotype disease-to-gene association rare genetic disease": [
+0,
+1
+],
+"search Orphanet disease disorders by name": [
+0,
+1
+],
+"GenCC search diseases genetic condition name associations gene disease": [
+0,
+1
+],
+"gene chromosome cytogenetic location genomic location gene details chromosome position": [
+0,
+1
+],
+"HGNC list genes in gene group Superoxide dismutases group gene group id": [
+0,
+1
+],
+"disease associated genes find genes for disease condition genetic disorder disease-gene associations": [
+0,
+1
+],
+"UniProt retrieve full protein entry domains domain architecture for gene symbol NUTM2G": [
+0,
+1
+],
+"get full UniProt protein record annotations protein domains description": [
+0,
+1
+],
+"uniprot_get_protein": [
+0,
+1
+],
+"protein domain architecture InterPro Pfam domain annotation for gene protein family NUTM2G": [
+0,
+1
+],
+"lookup InterPro identifier IPR024309 or Pfam PF12881 domain name description": [
+1,
+0
+],
+"UniProt SPARQL search example query retrieve protein cross reference Pfam label description": [
+0,
+1
+],
+"HPO get term details by HPO id ontology term name and synonyms": [
+0,
+1
+],
+"retrieve article abstract by PMC ID full text metadata abstract PubMed Central": [
+0,
+1
+],
+"lookup PMC identifier PMC article to PubMed PMID": [
+0,
+1
+],
+"retrieve full text of PMC article by PMC ID, full article text": [
+1,
+0
+],
+"PMC full text article fetch by PMC identifier": [
+1,
+0
+],
+"PubMed Central PMC article full text retrieval": [
+1,
+0
+],
+"search or fetch biomedical literature article full text PMC": [
+1,
+0
+],
+"get PMC article text using pmcid full text XML": [
+1,
+0
+],
+"retrieve article document content by PMID PMC id fulltext": [
+1,
+0
+],
+"literature full text article fetch PMC": [
+1,
+0
+],
+"PMC": [
+2,
+8
+],
+"fetch full text from PubMed Central document XML": [
+1,
+0
+],
+"get publication passages full text by PMID PMC direct passage retrieval": [
+0,
+1
+],
+"PubTator diagnostics recent errors recovery": [
+0,
+1
+],
+"retrieve PMC full text article by PMID and count tables article XML": [
+1,
+0
+],
+"PubMed Central article details full text XML table count PMID": [
+1,
+0
+],
+"PMC article metadata tables full text by PMID": [
+1,
+0
+],
+"fetch PMC article full text by PMID": [
+1,
+0
+],
+"PubMed Central PMC full text article XML fetch NCBI E-utilities": [
+1,
+0
+],
+"article full text tables supplementary table PMC": [
+1,
+0
+],
+"get article content from PubMed Central PMC fulltext tables XML by PMC ID": [
+1,
+0
+],
+"PMC table count article full text": [
+1,
+0
+],
+"publication passages full text retrieve sections tables PMID PMC": [
+0,
+1
+],
+"PubTator diagnostics recent errors": [
+0,
+3
+],
+"PMC article table extraction count number tables article PMID": [
+1,
+0
+],
+"Europe PMC full text search retrieve article by PMID PMC API": [
+1,
+0
+],
+"fetch open access full text PMC article XML metadata body": [
+1,
+0
+],
+"PubMed Central PMC table list table count article": [
+1,
+0
+],
+"retrieve PMC article full text figure captions by PMC ID": [
+2,
+0
+],
+"PubMed Central PMC full text article lookup captions figures XML": [
+1,
+0
+],
+"search biomedical literature article PMC full text": [
+1,
+0
+],
+"fetch full text of PubMed Central article using PMC ID": [
+1,
+0
+],
+"PMC article figures figure caption legends": [
+1,
+0
+],
+"Europe PMC full text XML get article PMC identifier": [
+1,
+0
+],
+"get publication passages full text PMC article figure legends": [
+1,
+0
+],
+"retrieve article sections passages from PMC full text": [
+0,
+1
+],
+"fetch figure captions from open access PMC full text for PMID": [
+1,
+0
+],
+"PMC full text article retrieval BioC figure caption legends captions XML endpoint": [
+1,
+0
+],
+"get publication passages PMID full article passages": [
+0,
+1
+],
+"download PMC manuscript XML get figure legends from PMCID": [
+1,
+0
+],
+"STRING protein interaction between two specific proteins pairwise interaction score MAP3K1 HRAS": [
+0,
+1
+],
+"HGNC gene details approved symbol aliases synonyms NUTM2G": [
+0,
+1
+],
+"gene details approved full gene name HGNC name for ENSG00000012048 BRCA1": [
+0,
+1
+],
+"protein domain architecture domain annotations for gene protein UniProt domains": [
+0,
+1
+],
+"Get HPO term details for canonical HP ID, including related or child terms": [
+0,
+1
+],
+"retrieve PMC article abstract by PMC ID, full text or abstract from PubMed Central": [
+0,
+1
+],
+"resolve PMC ID PMCID to PMID publication identifier": [
+0,
+1
+],
+"retrieve full text of PubMed Central PMC article by PMC ID": [
+1,
+0
+],
+"PMC full text article fetch by PMC ID": [
+1,
+0
+],
+"get full text from Europe PMC / PubMed Central article PMCID": [
+1,
+0
+],
+"article full text PMC XML download": [
+1,
+0
+],
+"retrieve article by PMCID full text": [
+1,
+0
+],
+"get publication passages full article text PMCID PMID": [
+1,
+0
+],
+"retrieve PMC article full text and count tables from PMID or PMC ID": [
+1,
+0
+],
+"PubMed Central PMC article XML fetch full text by PMID tables count": [
+1,
+0
+],
+"retrieve PMC full-text article XML, tables, by PMCID": [
+1,
+0
+],
+"PMC full text XML article tables figure table count": [
+1,
+0
+],
+"get publication passages PubMed Central full text article content table": [
+1,
+0
+],
+"NCBI PMC article metadata table list counts BioC full text": [
+1,
+0
+],
+"fetch article from PubMed Central PMC full text tables": [
+1,
+0
+],
+"PubMed Central PMC article metadata full text XML figures captions": [
+1,
+0
+],
+"fetch full text of an article from PubMed Central PMC identifier figure legend captions": [
+1,
+0
+],
+"PMC full text fetch article by PMCID, return figure legends": [
+1,
+0
+],
+"article figure legends PubMed Central": [
+0,
+1
+],
+"Europe PMC retrieve article full text XML by PMC id": [
+1,
+0
+],
+"get publication passages full text article figure captions PMC": [
+1,
+0
+],
+"get_publication_passages": [
+0,
+14
+],
+"retrieve PMC article figure legends full text passage figure section captions PMID": [
+1,
+0
+],
+"figure caption extraction figure legend biomedical paper PMC": [
+1,
+0
+],
+"pubtator diagnostics recent errors": [
+0,
+2
+],
+"fetch PMC XML article body caption figure legends from PMCID": [
+1,
+0
+],
+"STRING database retrieve interaction score for one pair of proteins two identifiers direct pair edge": [
+0,
+1
+],
+"ClinGen search gene symbol exact gene lookup and gene disease validity search genes": [
+0,
+1
+],
+"gene symbol aliases synonyms previous name NUTM2G gene": [
+0,
+1
+],
+"gene details full approved gene name from Ensembl gene ID or symbol": [
+0,
+1
+],
+"gnomAD lift over variant genomic coordinate between GRCh37 and GRCh38 variant": [
+0,
+1
+],
+"protein domain architecture domains in protein for gene NUTM2G UniProt protein features": [
+0,
+1
+],
+"NUTM2G protein domain family domain type Pfam SMART protein domain annotation": [
+0,
+1
+],
+"get full UniProt protein record sequence function domain family keywords": [
+0,
+1
+],
+"uniprot_get_protein accession protein function comments family domains": [
+0,
+1
+],
+"InterPro Pfam protein sequence domain annotations for gene or protein accession": [
+0,
+1
+],
+"lookup Pfam accession PF12881 family name domain description": [
+1,
+0
+],
+"get article abstract by PMC ID PMC article full text abstract": [
+0,
+1
+],
+"lookup PMC article identifier PMC ID find PMID and abstract PubMed": [
+0,
+1
+],
+"retrieve full text of PubMed Central PMC article by PMC ID, article full text": [
+1,
+0
+],
+"PMC full text article fetch": [
+2,
+0
+],
+"get PMC article full text by PMCID": [
+1,
+0
+],
+"Europe PMC article full text": [
+1,
+0
+],
+"retrieve article content full text from PMC": [
+1,
+0
+],
+"download full text XML from PubMed Central using PMC ID": [
+1,
+0
+],
+"NCBI PMC": [
+1,
+0
+],
+"PubMed Central PMC article full text retrieve article tables count by PMID": [
+1,
+0
+],
+"search PMC full text article by PMID and extract table count": [
+1,
+0
+],
+"retrieve PubMed article PMC full text XML tables": [
+1,
+0
+],
+"PMC Central Open Access API full text XML article table": [
+1,
+0
+],
+"NCBI PMC fetch article XML PMID full text": [
+1,
+0
+],
+"retrieve PMC article tables by PMC ID, full text XML, table count": [
+1,
+0
+],
+"get publication passages full text PMC article article sections": [
+0,
+1
+],
+"PMC article XML retrieve from PubMed Central by PMCID table elements": [
+1,
+0
+],
+"retrieve Europe PMC full text XML document by PMID or PMCID": [
+1,
+0
+],
+"get PMC full text content article by PMID": [
+1,
+0
+],
+"web search internet search for PMC article tables": [
+0,
+1
+],
+"article table count PMC publication": [
+0,
+1
+],
+"retrieve PubMed Central PMC article full text figure captions by PMC ID": [
+1,
+0
+],
+"PMC article figure legends captions full text": [
+1,
+0
+],
+"fetch PMC full text article XML figure caption": [
+1,
+0
+],
+"get publication passage full text figures captions PMC": [
+1,
+0
+],
+"publication passage": [
+0,
+1
+],
+"retrieve PMC figure legends captions full text XML article PMC ID": [
+1,
+0
+],
+"Europe PMC article full text figure legends": [
+1,
+0
+],
+"PubMed Central PMC open access XML article retrieval": [
+1,
+0
+],
+"pubtator_get_publication_passages": [
+0,
+1
+],
+"figure caption article figure legend PMC": [
+1,
+0
+],
+"GenCC gene disease validity assertions for gene NUTM2G dilated cardiomyopathy": [
+0,
+1
+],
+"search gene-disease association NUTM2G dilated cardiomyopathy literature": [
+0,
+1
+],
+"HGNC get full gene record aliases previous symbols synonyms gene symbol": [
+0,
+1
+],
+"HGNC gene full name approved name for gene symbol": [
+0,
+1
+],
+"get full approved gene name by Ensembl gene ID gene symbol HGNC name": [
+0,
+1
+],
+"liftover variant coordinate between GRCh37 and GRCh38": [
+0,
+2
+],
+"list variants in a genomic region interval by coordinates": [
+0,
+1
+],
+"protein domain annotation Pfam InterPro for a protein or gene": [
+0,
+1
+],
+"InterPro entry details domain name IPR024309": [
+1,
+0
+],
+"InterPro protein family domain entry lookup": [
+1,
+0
+],
+"EBI InterPro API entry name lookup": [
+1,
+0
+],
+"NCBI gene information for NUTM2G": [
+0,
+1
+],
+"Pfam domain family PF12881": [
+1,
+0
+],
+"PMC article abstract full text": [
+0,
+1
+],
+"resolve PMC ID to PMID": [
+0,
+1
+],
+"PMC full text article retrieve": [
+2,
+0
+],
+"PubMed Central full text": [
+1,
+0
+],
+"article full text fetch": [
+0,
+1
+],
+"PMC article": [
+0,
+3
+],
+"Europe PMC full text XML": [
+2,
+0
+],
+"PMCID open access article text": [
+1,
+0
+],
+"get publication by PMID": [
+0,
+1
+],
+"PMC ID to PMID convert identifier": [
+0,
+1
+],
+"BioC full text open access": [
+0,
+1
+],
+"PMC article full text tables count PMID": [
+1,
+0
+],
+"PubMed article retrieve full text": [
+1,
+0
+],
+"PMC full text article": [
+1,
+0
+],
+"literature article metadata tables figures": [
+0,
+1
+],
+"Europe PMC article full text XML": [
+1,
+0
+],
+"fetch publication by PMID": [
+0,
+1
+],
+"PMC OA full text XML efetch article body": [
+1,
+0
+],
+"count tables figures in article": [
+0,
+1
+],
+"fetch URL web page HTTP request content": [
+1,
+0
+],
+"NCBI efetch PMC XML": [
+1,
+0
+],
+"full text article retrieval open access": [
+1,
+0
+],
+"pubmed central article sections tables figures count": [
+1,
+0
+],
+"article": [
+1,
+0
+],
+"europepmc": [
+2,
+0
+],
+"bioc full text annotations": [
+0,
+1
+],
+"fetch retrieve document content from URL or API": [
+0,
+1
+],
+"table caption figure legend article": [
+1,
+0
+],
+"PMC article full text figure captions": [
+4,
+0
+],
+"PubMed Central article retrieve": [
+0,
+2
+],
+"PMCID to PMID convert identifier": [
+0,
+1
+],
+"STRING protein-protein interaction score between two specific proteins network": [
+0,
+1
+],
+"STRING protein-protein interaction network between two proteins": [
+0,
+1
+],
+"HGNC get gene aliases previous symbols": [
+0,
+2
+],
+"fetch reference genome sequence base at genomic position": [
+1,
+0
+],
+"liftover variant GRCh37 to GRCh38": [
+0,
+1
+],
+"protein domain annotation InterPro Pfam for gene NUTM2G": [
+0,
+1
+],
+"InterPro entry details IPR024309 IPR024310 Pfam PF12881 domain name": [
+1,
+0
+],
+"NCBI gene summary NUTM2G protein domain": [
+0,
+1
+],
+"fetch PMC article abstract full text": [
+0,
+1
+],
+"PMC ID to PMID convert article": [
+0,
+1
+],
+"PubMed Central article full text": [
+2,
+0
+],
+"get publication full text by PMCID": [
+1,
+0
+],
+"literature article text retrieval": [
+0,
+1
+],
+"PMCID": [
+1,
+0
+],
+"Europe PMC full text XML retrieve article": [
+1,
+0
+],
+"PMC open access full text": [
+1,
+0
+],
+"convert PMCID to PMID identifier mapping": [
+0,
+3
+],
+"article full text fetch by identifier": [
+0,
+1
+],
+"PMC full text article tables count": [
+2,
+0
+],
+"PubMed article full text retrieve": [
+2,
+0
+],
+"literature": [
+0,
+2
+],
+"get publication passages full text by PMID": [
+0,
+3
+],
+"article tables figures metadata": [
+0,
+1
+],
+"Europe PMC full text XML fetch": [
+1,
+0
+],
+"PMCID open access article": [
+0,
+1
+],
+"pubtator article metadata annotations": [
+0,
+1
+],
+"count tables in article": [
+0,
+1
+],
+"fetch PubMed Central article by PMCID": [
+1,
+0
+],
+"PMCID full text retrieval": [
+0,
+1
+],
+"literature article figures": [
+1,
+0
+],
+"Europe PMC article search full text": [
+1,
+0
+],
+"BioC export full text annotations": [
+0,
+1
+],
+"STRING protein-protein interaction between two specific proteins network": [
+0,
+1
+],
+"STRING database interaction between two specific proteins exact pair network score": [
+0,
+1
+],
+"PanelApp get panel genes list": [
+0,
+1
+],
+"OMIM gene disease association NUTM2G": [
+0,
+1
+],
+"GenCC search genes": [
+0,
+1
+],
+"ClinGen search genes": [
+0,
+1
+],
+"gnomad compute variant liftover": [
+0,
+1
+],
+"protein domain annotation InterPro Pfam for gene or protein": [
+0,
+1
+],
+"InterPro entry lookup domain name by accession IPR": [
+0,
+1
+],
+"InterPro protein family domain entry search API": [
+1,
+0
+],
+"Pfam domain family PF12881 NUT domain": [
+1,
+0
+],
+"uniprot get protein full entry comments domain": [
+0,
+1
+],
+"NCBI gene protein conserved domains CDD": [
+0,
+1
+],
+"PMC article abstract fetch full text": [
+1,
+0
+],
+"PubMed article abstract by PMCID": [
+1,
+0
+],
+"literature article metadata abstract": [
+0,
+1
+],
+"PMC open access article full text by PMCID": [
+1,
+0
+],
+"literature fetch article text by PMCID": [
+1,
+0
+],
+"get article": [
+0,
+1
+],
+"publication full text passages fetch": [
+0,
+1
+],
+"Europe PMC full text XML article": [
+1,
+0
+],
+"BioC JSON full text publication": [
+0,
+1
+],
+"efetch PubMed Central XML full text article": [
+1,
+0
+],
+"article full text retrieval by identifier": [
+0,
+1
+],
+"get publication passages full text sections tables": [
+0,
+1
+],
+"article tables figures count PMC open access": [
+1,
+0
+],
+"europepmc full text xml": [
+1,
+0
+],
+"pmcid article metadata journal publication": [
+0,
+1
+],
+"BioC JSON full text article retrieve by pmid": [
+0,
+1
+],
+"count tables figures in paper": [
+1,
+0
+],
+"PMC ID to PMID convert": [
+0,
+1
+],
+"figure legend caption from open access article": [
+1,
+0
+],
+"Europe PMC full text article figures": [
+1,
+0
+],
+"fetch PMC open access full text XML": [
+1,
+0
+],
+"STRING interaction network between two specific proteins": [
+0,
+1
+],
+"STRING protein-protein interaction network between two proteins score": [
+0,
+1
+],
+"GenCC disease curations genes for disease": [
+0,
+3
+],
+"PanelApp get panel genes": [
+0,
+2
+],
+"GenCC get disease curations gene disease associations": [
+0,
+1
+],
+"GenCC get disease curations genes for disease": [
+0,
+6
+],
+"GenCC disease curations genes for a disease": [
+0,
+1
+],
+"gnomAD gene details coordinates cytoband": [
+0,
+1
+],
+"Mondo get disease details xrefs genes": [
+0,
+1
+],
+"Orphanet get disease genes": [
+0,
+1
+],
+"HPO disease get disease genes for phenotype OMIM": [
+0,
+1
+],
+"GenCC search diseases genes associated with disease": [
+0,
+4
+],
+"MONDO get disease term genes phenotypes": [
+0,
+2
+],
+"Orphanet disease genes associated": [
+0,
+4
+],
+"gene chromosome location cytogenetic band HGNC": [
+0,
+5
+],
+"GenCC gene curations diseases for gene": [
+0,
+1
+],
+"Mondo get disease details genes phenotypes": [
+0,
+2
+],
+"OMIM disease gene chromosome location": [
+0,
+1
+],
+"OMIM phenotype MIM number gene map": [
+0,
+1
+],
+"disease associated genes HPO annotations": [
+0,
+1
+],
+"search biomedical entities disease gene": [
+0,
+1
+],
+"disease gene associations for a Mendelian disease list causative genes chromosome location": [
+1,
+0
+],
+"GenCC disease gene validity gene disease associations": [
+0,
+1
+],
+"get disease genes associated with MONDO term": [
+0,
+1
+],
+"OMIM disease record genes chromosome location": [
+0,
+1
+],
+"NCBI gene location chromosome cytogenetic band": [
+0,
+1
+],
+"gene chromosome location cytogenetic band Ensembl gene details": [
+0,
+1
+],
+"GenCC search diseases genes by disease name": [
+0,
+1
+],
+"MONDO get disease term genes associations": [
+0,
+2
+],
+"Orphanet disease genes associated genes for disease": [
+0,
+1
+],
+"GenCC search genes by disease": [
+0,
+1
+],
+"Mondo disease get genes associations": [
+0,
+1
+],
+"gene chromosome location": [
+0,
+12
+],
+"disease associated genes OpenTargets": [
+0,
+1
+],
+"DisGeNET gene disease associations": [
+0,
+1
+],
+"OMIM disease genes medullary thyroid carcinoma": [
+0,
+1
+],
+"ClinGen gene disease validity search disease": [
+0,
+1
+],
+"Mondo get disease record xrefs genes": [
+0,
+1
+],
+"gene chromosome location cytogenetic band bulk list genes": [
+0,
+1
+],
+"genes associated with disease phenotype list with chromosome location": [
+1,
+0
+],
+"GenCC gene disease validity curations for a disease": [
+0,
+1
+],
+"HGNC gene details genomic location chromosome": [
+0,
+1
+],
+"disease associated genes list with genomic coordinates": [
+1,
+0
+],
+"genes for a disease Monarch phenotype gene associations": [
+0,
+1
+],
+"GenCC disease curations genes for a MONDO disease": [
+0,
+1
+],
+"HPO search phenotype term exact label vascular malformation": [
+0,
+1
+],
+"gene chromosome location cytogenetic band": [
+0,
+3
+],
+"HPO search phenotype term by text": [
+0,
+1
+],
+"GenCC search diseases genes for disease": [
+0,
+2
+],
+"OMIM disease gene mapping": [
+0,
+2
+],
+"disease gene associations for a disease or phenotype": [
+0,
+1
+],
+"GenCC search diseases gene disease associations": [
+0,
+1
+],
+"gene chromosome location cytogenetic band coordinates": [
+0,
+2
+],
+"gnomad get gene details coordinates": [
+0,
+1
+],
+"search diseases by name OMIM phenotype": [
+0,
+1
+],
+"gene disease associations search disease": [
+0,
+1
+],
+"search Mondo disease by synonym or label": [
+0,
+1
+],
+"OMIM disease phenotype search": [
+0,
+1
+],
+"MalaCards disease genes": [
+1,
+0
+],
+"get disease details genes associated with a MONDO disease": [
+0,
+1
+],
+"GenCC gene disease associations for a disease": [
+0,
+1
+],
+"HPO genes for phenotype term": [
+0,
+1
+],
+"genes associated with a disease MONDO term": [
+0,
+2
+],
+"OMIM disease entry genes chromosome location": [
+0,
+1
+],
+"search diseases by phenotype or OMIM number": [
+0,
+1
+],
+"MedGen disease genes associated": [
+0,
+1
+],
+"OMIM phenotype map gene": [
+0,
+1
+],
+"NCBI gene disease associations": [
+0,
+1
+],
+"GenCC get disease curations genes associated with disease": [
+0,
+1
+],
+"Orphanet get disease details genes associated": [
+0,
+1
+],
+"HPO get disease details name genes": [
+1,
+0
+],
+"Orphanet search diseases by label": [
+0,
+1
+],
+"MONDO search disease terms": [
+0,
+1
+],
+"GenCC get disease curations": [
+0,
+1
+],
+"get gene details chromosome location cytogenetic band": [
+0,
+1
+],
+"Orphanet disease genes associated with a rare disease": [
+0,
+1
+],
+"GenCC disease gene associations search diseases": [
+0,
+1
+],
+"GenCC search diseases genes for disease MONDO": [
+0,
+1
+],
+"GenCC gene disease associations for medullary thyroid carcinoma": [
+0,
+1
+],
+"HPO genes associated with medullary thyroid carcinoma phenotype": [
+0,
+1
+],
+"gene chromosome location HGNC": [
+0,
+1
+],
+"GenCC gene disease associations list genes for a disease": [
+0,
+1
+],
+"HPO ontology term search phenotype lookup": [
+0,
+1
+],
+"GenCC search diseases genes disease validity": [
+0,
+1
+],
+"GenCC search diseases by text": [
+0,
+2
+],
+"HPO search phenotype terms by text": [
+0,
+1
+],
+"MONDO get disease details genes associated": [
+0,
+1
+],
+"GenCC search diseases genes": [
+0,
+1
+],
+"MONDO disease get genes associations": [
+0,
+1
+],
+"MONDO disease genes associations": [
+0,
+1
+],
+"OMIM disease phenotype gene mapping": [
+0,
+1
+],
+"OMIM disease genes phenotype MIM gene map chromosome location": [
+1,
+0
+],
+"disease to gene associations": [
+0,
+1
+],
+"OMIM": [
+0,
+1
+],
+"gnomad get gene details chromosome location": [
+0,
+1
+],
+"gencc get disease curations genes for disease": [
+0,
+1
+],
+"gene chromosome location cytogenetic band NCBI gene details": [
+0,
+1
+],
+"GenCC search genes diseases gene-disease validity": [
+0,
+1
+],
+"GenCC search diseases gene disease validity": [
+0,
+1
+],
+"GenCC search genes associated with disease": [
+0,
+1
+],
+"genes associated with a disease list disease genes": [
+0,
+1
+],
+"Medullary thyroid carcinoma disease genes chromosome location": [
+0,
+1
+],
+"genes associated with a disease with chromosome location cytogenetic band": [
+0,
+1
+],
+"list genes for a disease and their genomic coordinates": [
+1,
+0
+],
+"PanelApp panel genes list for a panel id": [
+0,
+1
+],
+"PanelApp panel genes list chromosome location": [
+0,
+1
+],
+"GenCC genes associated with disease MONDO": [
+0,
+1
+],
+"HPO search term phenotype genes chromosome location": [
+1,
+0
+],
+"hpo get term": [
+0,
+1
+],
+"ClinVar search variants by condition disease gene": [
+0,
+1
+],
+"mondo get disease": [
+0,
+1
+],
+"HPO get term by id phenotype term details": [
+0,
+1
+],
+"MGI mammalian phenotype term genes associated with phenotype": [
+0,
+1
+],
+"MGI search phenotype terms by label": [
+0,
+1
+],
+"genes associated with a MONDO disease": [
+0,
+1
+],
+"disease gene associations for a MONDO disease": [
+0,
+1
+],
+"gencc get disease curations gene for disease": [
+0,
+1
+],
+"GenCC gene curations for disease": [
+0,
+1
+],
+"OMIM disease gene search by phenotype name": [
+1,
+0
+],
+"genes associated with disease MONDO identifier": [
+0,
+1
+],
+"Mondo disease genes associated with disease": [
+0,
+1
+],
+"genes associated with disease MONDO id": [
+0,
+1
+],
+"GenCC disease gene curations by MONDO identifier": [
+0,
+1
+],
+"GenCC disease curations gene for disease": [
+0,
+1
+],
+"search disease by name deafness renal dysfunction gene list": [
+0,
+1
+],
+"Mondo disease search by name returns genes associated": [
+0,
+1
+],
+"Orphanet disorder search by label returns genes": [
+0,
+1
+],
+"GenCC disease curations gene-disease for disease MONDO": [
+0,
+1
+],
+"gene location chromosome band ensembl": [
+0,
+1
+],
+"genes associated with disease MONDO term": [
+0,
+1
+],
+"GenCC disease gene curations by MONDO disease": [
+0,
+1
+],
+"genes associated with disease MONDO id gene-disease associations": [
+0,
+1
+],
+"genes associated with B-cell immunodeficiency": [
+0,
+2
+],
+"Ablepharon macrostomia syndrome genes": [
+0,
+1
+],
+"search diseases by name Orphanet or MONDO": [
+0,
+1
+],
+"Mondo disease genes associated with disease term": [
+0,
+1
+],
+"Mondo disease associated genes MONDO:0008758": [
+0,
+1
+],
+"genes associated with disease MONDO gene-disease association": [
+0,
+1
+],
+"gencc gene-disease curations for disease MONDO": [
+0,
+1
+],
+"liftover variant GRCh37 GRCh38 coordinate conversion": [
+0,
+1
+],
+"liftover hg19 to hg38 coordinate conversion": [
+0,
+1
+],
+"PubMed Central article abstract by PMC ID": [
+1,
+0
+],
+"fetch PMC full text article abstract": [
+0,
+1
+],
+"PMC full text article retrieval by PMCID": [
+2,
+0
+],
+"fetch full text PubMed Central article": [
+1,
+0
+],
+"PMC3518823": [
+2,
+0
+],
+"pubmed article abstract text by PMID": [
+0,
+1
+],
+"literature full text retrieval": [
+0,
+1
+],
+"PMC article full text tables count by PMID": [
+2,
+0
+],
+"fetch PMC full text article tables": [
+2,
+0
+],
+"get publication passages full text": [
+0,
+2
+],
+"fetch PMC article full text figure captions by PMCID": [
+1,
+0
+],
+"PubMed Central article figures legends": [
+1,
+0
+],
+"PMC full text article retrieval": [
+1,
+0
+],
+"europe PMC full text XML figure caption": [
+1,
+0
+],
+"Europe PMC": [
+1,
+0
+],
+"liftover variant GRCh37 GRCh38 coordinates": [
+0,
+1
+],
+"liftover hg19 to hg38 coordinates": [
+0,
+2
+],
+"fetch PubMed Central article abstract by PMC id": [
+1,
+0
+],
+"PubMed Central full text fetch": [
+1,
+0
+],
+"PMC article full text tables by PMID": [
+1,
+0
+],
+"PubMed Central full text article tables": [
+1,
+0
+],
+"Europe PMC full text XML tables": [
+1,
+0
+],
+"get full text article by PMCID": [
+1,
+0
+],
+"publication passages": [
+0,
+1
+],
+"PMC article figure captions full text": [
+1,
+0
+],
+"PubMed Central article figures captions by PMCID": [
+1,
+0
+],
+"fetch PMC full text article": [
+1,
+0
+],
+"Europe PMC article fetch by identifier": [
+0,
+1
+],
+"UniProt protein domain features by accession": [
+0,
+1
+],
+"PMC article abstract fetch by PMCID": [
+1,
+0
+],
+"PubMed Central article abstract retrieval": [
+0,
+1
+],
+"fetch PMC full text article by PMC ID": [
+1,
+0
+],
+"PubMed Central full text retrieval": [
+1,
+0
+],
+"PMC article full text": [
+2,
+0
+],
+"full text article": [
+0,
+1
+],
+"get publication passages pubtator full text": [
+0,
+1
+],
+"PMC article tables count by PMID full text": [
+1,
+0
+],
+"PubMed Central article full text figures tables": [
+1,
+0
+],
+"PMC open access full text table count": [
+1,
+0
+],
+"get publication passages figure legends by PMCID": [
+1,
+0
+],
+"Europe PMC full text XML fetch article figures": [
+1,
+0
+],
+"variant liftover between genome builds GRCh37 GRCh38": [
+0,
+1
+],
+"liftover genome coordinates hg19 to hg38": [
+0,
+1
+],
+"protein domain annotation for a gene": [
+0,
+1
+],
+"InterPro Pfam domain family lookup protein": [
+0,
+1
+],
+"search HPO terms by name or synonym": [
+0,
+1
+],
+"get abstract for PubMed Central PMC article": [
+0,
+1
+],
+"convert PMC ID to PMID PubMed ID mapping": [
+0,
+1
+],
+"fetch full text PMC article bioC open access": [
+0,
+1
+],
+"fetch full text of a PubMed Central PMC article by PMC id": [
+1,
+0
+],
+"PMC article full text retrieval": [
+1,
+0
+],
+"PubMed Central article text": [
+1,
+0
+],
+"full text article Europe PMC efetch": [
+1,
+0
+],
+"literature publication abstract text fetch": [
+0,
+1
+],
+"convert PMC id to PMID resolve PubMed id": [
+0,
+1
+],
+"BioC XML full text open access article sections": [
+1,
+0
+],
+"get full text of open access paper by PMID or DOI": [
+1,
+0
+],
+"publication passages full text": [
+0,
+1
+],
+"BioC raw document fetch PMID bioc passage offset pagination": [
+0,
+1
+],
+"PubMed Central article metadata fetch": [
+0,
+1
+],
+"get publication passages full text sections": [
+0,
+1
+],
+"PMC ID conversion PMID to PMCID": [
+0,
+1
+],
+"BioC full text XML fetch PMC open access article": [
+1,
+0
+],
+"Europe PMC full text search article": [
+1,
+0
+],
+"fetch article full text tables figures sections count": [
+0,
+1
+],
+"eutils efetch esummary NCBI": [
+1,
+0
+],
+"pmc article bioc passages table caption": [
+1,
+0
+],
+"literature full text retrieval open access": [
+1,
+0
+],
+"text mining document passages annotations": [
+0,
+1
+],
+"fetch url web page http request": [
+1,
+0
+],
+"article annotations entities full text PMC": [
+0,
+1
+],
+"ncbi database query ids": [
+0,
+1
+],
+"publication figures tables structure sections article": [
+0,
+1
+],
+"pubmed article references citations count": [
+0,
+1
+],
+"biocjson bioc xml export": [
+0,
+1
+],
+"open access fulltext article text passages": [
+0,
+1
+],
+"table caption count tables in article": [
+0,
+1
+],
+"get publication passages section text results methods": [
+0,
+1
+],
+"fetch PMC article full text figures captions": [
+1,
+0
+],
+"PubMed Central article content retrieval": [
+0,
+1
+],
+"resolve PMC id to PMID conversion": [
+0,
+1
+],
+"GenCC search genes diseases gene-disease validity curations": [
+0,
+1
+],
+"fetch reference base sequence at genomic position": [
+1,
+0
+],
+"gnomad variant details annotations": [
+0,
+1
+],
+"gene at genomic coordinate region overlap lookup": [
+0,
+1
+],
+"vep liftover variant between genome assemblies": [
+0,
+1
+],
+"liftover genome coordinate conversion hg19 to hg38": [
+0,
+2
+],
+"get protein details domains features UniProt": [
+0,
+1
+],
+"InterPro Pfam protein domain annotation lookup": [
+0,
+1
+],
+"resolve InterPro entry IPR id name lookup": [
+1,
+0
+],
+"InterPro": [
+0,
+1
+],
+"protein family signature entry details description database": [
+1,
+0
+],
+"domain": [
+0,
+1
+],
+"get abstract for PMC article PubMed Central full text": [
+0,
+1
+],
+"convert PMC ID to PMID lookup PubMed ID from PMC accession": [
+0,
+1
+],
+"fetch full text of a PMC article by PMC ID": [
+1,
+0
+],
+"PubMed Central article full text retrieval": [
+1,
+0
+],
+"literature full text passages article text": [
+0,
+1
+],
+"PMC ID fetch article abstract metadata": [
+0,
+1
+],
+"resolve PMC ID to PMID identifier conversion": [
+0,
+1
+],
+"PMC article full text tables PMID": [
+1,
+0
+],
+"PubMed article metadata publication": [
+0,
+1
+],
+"get publication passages full text PMC": [
+1,
+0
+],
+"passages article text annotations": [
+0,
+1
+],
+"NCBI E-utilities efetch BioC XML full text": [
+1,
+0
+],
+"article structure figures tables count sections": [
+0,
+1
+],
+"fetch web page URL content": [
+1,
+0
+],
+"literature evidence retrieval article full text open access": [
+1,
+0
+],
+"PMC open access annotations bioc": [
+0,
+1
+],
+"fetch PMC article full text figure captions": [
+1,
+0
+],
+"full text article retrieval figure caption PMC id": [
+1,
+0
+],
+"Europe PMC annotations passages": [
+0,
+1
+],
+"convert PMC id to PMID lookup article metadata": [
+0,
+1
+],
+"fetch full text open access article BioC XML PMC OA service": [
+1,
+0
+],
+"article sections figures tables captions text": [
+0,
+1
+],
+"pubtator publication annotations full text": [
+0,
+1
+],
+"fetch URL web page http request download": [
+1,
+0
+],
+"NCBI eutils efetch pubmed abstract": [
+0,
+1
+],
+"literature full text body paragraphs open access article": [
+1,
+0
+],
+"biocjson biocxml export passages document": [
+1,
+0
+],
+"article text extraction scrape paper content": [
+0,
+1
+],
+"pubmed central pmc fulltext": [
+1,
+0
+],
+"openalex crossref semantic scholar works metadata": [
+1,
+0
+],
+"passages": [
+0,
+1
+],
+"search PanelApp panels for a gene membership": [
+0,
+1
+],
+"protein domain annotation Pfam InterPro domain type": [
+0,
+1
+],
+"resolve InterPro entry name lookup Pfam accession description": [
+0,
+1
+],
+"get abstract for PubMed Central article PMC ID": [
+0,
+1
+],
+"convert PMC ID to PMID resolve identifier": [
+0,
+1
+],
+"retrieve full text of a PMC article by PMC ID": [
+1,
+0
+],
+"pubtator literature search article": [
+0,
+1
+],
+"get publication passages full text document fetch": [
+0,
+1
+],
+"get publication passages pmids": [
+0,
+1
+],
+"PMC article full text tables count": [
+2,
+0
+],
+"PubMed Central full text article": [
+1,
+0
+],
+"eutils efetch pmcid fetch article XML": [
+1,
+0
+],
+"article metadata tables figures": [
+0,
+1
+],
+"pubmed PMID lookup": [
+0,
+1
+],
+"fetch PMC article by PMCID full text": [
+1,
+0
+],
+"article tables": [
+0,
+1
+],
+"preflight review sources": [
+0,
+1
+],
+"get publication passages full text annotations": [
+0,
+1
+],
+"retrieve PMC article full text figure captions": [
+1,
+0
+],
+"PMC article text": [
+1,
+0
+],
+"pubmed literature article abstract": [
+0,
+1
+],
+"resolve PMC ID to PMID PubMed Central article identifier conversion": [
+0,
+1
+],
+"panelapp search genes in panels by gene symbol": [
+0,
+1
+],
+"gene chromosome location cytogenetic band for a gene symbol": [
+0,
+1
+],
+"genes associated with a disease MONDO gene-disease associations": [
+0,
+1
+],
+"get genes associated with a disease MONDO": [
+0,
+1
+],
+"get genes associated with a disease MONDO id": [
+0,
+1
+],
+"OMIM disease gene lookup by OMIM id": [
+0,
+1
+],
+"get genes associated with a disease": [
+0,
+7
+],
+"get genes associated with an Orphanet disease": [
+0,
+2
+],
+"get genes associated with a disease MONDO term": [
+0,
+1
+],
+"genes associated with a disease MONDO id": [
+0,
+3
+],
+"search HPO phenotype terms by name and find associated genes": [
+1,
+0
+],
+"get chromosome location cytogenetic band of a gene": [
+0,
+1
+],
+"find genes associated with a disease or phenotype term": [
+0,
+1
+],
+"search ontology phenotype terms by name to find term id": [
+0,
+1
+],
+"GenCC gene disease associations for a disease mondo": [
+0,
+1
+],
+"get genes for a MONDO disease id gene list": [
+0,
+1
+],
+"get gene chromosome location cytogenetic band genomic coordinates": [
+0,
+1
+],
+"find genes associated with a disease": [
+0,
+2
+],
+"genes associated with a disease MONDO": [
+0,
+1
+],
+"genes associated with a disease, gene-disease association": [
+0,
+2
+],
+"genes associated with a disease": [
+0,
+2
+],
+"get gene details chromosome location": [
+0,
+4
+],
+"find genes associated with a disease, OMIM phenotype to genes": [
+0,
+1
+],
+"search OMIM disease by name, OMIM phenotype lookup": [
+0,
+1
+],
+"NCBI E-utilities esearch efetch gene database chromosome location": [
+0,
+1
+],
+"get publication passages by PMID full text": [
+0,
+1
+],
+"OMIM mim number disease search esearch": [
+0,
+1
+],
+"disease to gene association genes for a disease": [
+0,
+1
+],
+"find genes associated with a disease, disease-gene associations": [
+0,
+1
+],
+"DisGeNET disease gene associations curated": [
+0,
+1
+],
+"OMIM search disease phenotype gene lookup": [
+0,
+1
+],
+"search diseases by name in HPO disease ontology annotations": [
+1,
+0
+],
+"MedGen concept lookup disease genes chromosome location": [
+0,
+1
+],
+"gene chromosome location cytogenetic band lookup": [
+0,
+1
+],
+"HPO disease search by disease name find disease id": [
+1,
+0
+],
+"disease search ontology term lookup MONDO Orphanet": [
+0,
+1
+],
+"search NCBI genes by disease name and return chromosome location": [
+1,
+0
+],
+"gene search chromosome band location": [
+0,
+1
+],
+"NCBI gene esearch esummary disease genes": [
+0,
+1
+],
+"HGNC batch resolve multiple gene symbols locations": [
+0,
+1
+],
+"convert NCBI gene id to gene symbol lookup": [
+0,
+1
+],
+"NCBI E-utilities esummary gene record chromosome": [
+0,
+1
+],
+"get genes associated with a disease or phenotype term": [
+0,
+1
+],
+"gene chromosome location genomic position": [
+0,
+1
+],
+"get genes associated with a disease MONDO gene-disease associations": [
+0,
+1
+],
+"gene disease associations curated list for a disease name": [
+0,
+1
+],
+"genes associated with a disease, chromosome location of gene": [
+0,
+1
+],
+"get genes for a disease, disease gene associations, mondo disease details": [
+0,
+1
+],
+"get gene details": [
+0,
+1
+],
+"hgnc_get_gene": [
+0,
+2
+],
+"get protein location or gene location": [
+0,
+1
+],
+"get gene details chromosome": [
+0,
+1
+],
+"get panel genes": [
+0,
+1
+],
+"get full text of PMC article or publication passages": [
+0,
+1
+],
+"get full text of PMC article or count tables in PMC article": [
+2,
+0
+],
+"get publication passages": [
+0,
+4
+],
+"get publication abstract or passages": [
+0,
+1
+],
+"get protein details uniprot": [
+0,
+1
+],
+"uniprot get protein features": [
+0,
+1
+],
+"pubtator get publication passages": [
+0,
+1
+],
+"get PubMed or PMC article abstract by ID": [
+0,
+1
+],
+"get full text of PMC article": [
+3,
+0
+],
+"PMC article PubMed full text": [
+1,
+0
+],
+"PMC article tables count": [
+3,
+0
+],
+"PubMed PMC": [
+0,
+2
+],
+"PMC article figure captions": [
+3,
+0
+],
+"PMC PubMed article content": [
+0,
+2
+],
+"HGNC gene aliases details": [
+0,
+1
+],
+"uniprot get protein": [
+0,
+1
+],
+"get PMC article abstract by ID": [
+0,
+2
+],
+"PubMed full text": [
+2,
+0
+],
+"literature article": [
+0,
+2
+],
+"PubMed PMC article": [
+0,
+1
+],
+"PMID article": [
+0,
+1
+],
+"PMC content": [
+0,
+1
+],
+"article table count": [
+0,
+1
+],
+"PMC table count": [
+1,
+0
+],
+"gene aliases HGNC": [
+0,
+1
+],
+"PMC article content fetch": [
+0,
+1
+],
+"PMCID PMC3518823": [
+0,
+1
+],
+"count tables article": [
+0,
+1
+],
+"get genes for disease": [
+0,
+1
+],
+"get gene chromosome location": [
+0,
+2
+],
+"genes for disease": [
+0,
+2
+],
+"gnomad get gene details": [
+0,
+1
+],
+"gene chromosome location coordinates": [
+0,
+3
+],
+"orphanet get disease": [
+0,
+1
+],
+"gencc": [
+0,
+2
+],
+"gene coordinates chromosome location": [
+0,
+1
+],
+"gene location": [
+0,
+2
+],
+"gene location chromosome": [
+0,
+3
+],
+"NUTM2G protein domain": [
+0,
+3
+],
+"hpo_get_term": [
+0,
+1
+],
+"PMC article fetch": [
+0,
+4
+],
+"figure captions": [
+0,
+1
+],
+"ClinGen gene validity": [
+0,
+1
+],
+"dilated cardiomyopathy gene": [
+0,
+1
+],
+"clingen gene search": [
+0,
+1
+],
+"gene details aliases": [
+0,
+2
+],
+"protein domain": [
+0,
+1
+],
+"HPO search term": [
+0,
+2
+],
+"abstract PMID": [
+0,
+1
+],
+"PMC full text": [
+1,
+0
+],
+"NUTM2G dilated cardiomyopathy": [
+0,
+1
+],
+"search_genes": [
+0,
+1
+],
+"gene aliases hgnc": [
+0,
+1
+],
+"gene full name lookup symbol": [
+0,
+1
+],
+"UniProt protein details": [
+0,
+1
+],
+"metadome protein domains": [
+0,
+1
+],
+"fetch article abstract pmc": [
+0,
+1
+],
+"gencc_search_genes": [
+0,
+1
+],
+"clingen_search_genes": [
+0,
+1
+],
+"Distal renal tubular acidosis genes": [
+0,
+3
+],
+"distal renal tubular acidosis OMIM": [
+0,
+1
+],
+"genes associated with distal renal tubular acidosis": [
+0,
+1
+],
+"Currarino syndrome gene": [
+0,
+2
+],
+"Currarino syndrome Orphanet": [
+0,
+2
+],
+"genes associated with disease": [
+0,
+7
+],
+"gencc disease genes": [
+0,
+1
+],
+"gnomad_search_genes": [
+0,
+4
+],
+"Mitochondrial DNA depletion syndrome 4A Alpers type gene": [
+0,
+3
+],
+"Mitochondrial DNA depletion syndrome 4A": [
+0,
+2
+],
+"CFHR5 gene chromosome location": [
+0,
+2
+],
+"Corneal fleck dystrophy gene": [
+0,
+3
+],
+"Corneal fleck dystrophy Orphanet": [
+0,
+3
+],
+"Orofaciodigital syndrome XIV gene": [
+0,
+1
+],
+"gencc disease": [
+0,
+4
+],
+"gencc disease curations": [
+0,
+6
+],
+"Medullary thyroid carcinoma genes": [
+0,
+1
+],
+"Medullary thyroid carcinoma Orphanet": [
+0,
+1
+],
+"gene location tool": [
+0,
+2
+],
+"Medullary thyroid carcinoma gene": [
+0,
+1
+],
+"disease gene association diabetes": [
+0,
+1
+],
+"Buschke-Ollendorff syndrome gene": [
+0,
+3
+],
+"vascular malformation genes": [
+0,
+1
+],
+"orphanet vascular malformation": [
+0,
+1
+],
+"vascular malformation hpo": [
+0,
+1
+],
+"gene disease associations": [
+0,
+1
+],
+"Split-foot malformation with mesoaxial polydactyly gene": [
+0,
+3
+],
+"Split-foot malformation with mesoaxial polydactyly": [
+0,
+2
+],
+"Split-foot malformation with mesoaxial polydactyly disease": [
+0,
+2
+],
+"OMIM split foot malformation mesoaxial polydactyly": [
+0,
+1
+],
+"Pigmented nodular adrenocortical disease genes": [
+0,
+3
+],
+"Distal renal tubular acidosis Orphanet": [
+0,
+1
+],
+"genes related to Pseudohypoparathyroidism type Ic": [
+0,
+1
+],
+"Chronic atrial and intestinal dysrhythmia gene": [
+0,
+1
+],
+"SLC10A2 gene location": [
+0,
+1
+],
+"genes associated with bile acid malabsorption": [
+0,
+1
+],
+"bile acid malabsorption MONDO": [
+0,
+1
+],
+"CFHR5 gene location": [
+0,
+1
+],
+"NEU1 gene chromosome location": [
+0,
+1
+],
+"disease gene association": [
+0,
+2
+],
+"genes associated with diabetes mellitus": [
+0,
+2
+],
+"Buschke-Ollendorff syndrome MONDO": [
+0,
+1
+],
+"genes associated with vascular malformation": [
+0,
+2
+],
+"gene chromosome coordinates": [
+0,
+1
+],
+"Split-foot malformation with mesoaxial polydactyly gene GLI3": [
+0,
+1
+],
+"Pigmented nodular adrenocortical disease MONDO": [
+0,
+1
+],
+"gene details": [
+0,
+1
+],
+"Distal renal tubular acidosis OMIM": [
+0,
+1
+],
+"disease curations": [
+0,
+1
+],
+"POLG gene chromosome location": [
+0,
+1
+],
+"disease gene associations": [
+0,
+3
+],
+"orphanet disease": [
+0,
+1
+],
+"Split foot malformation mesoaxial polydactyly OMIM": [
+0,
+1
+],
+"MAP3K20 gene": [
+0,
+1
+],
+"ClinGen gene disease validity": [
+0,
+1
+],
+"search gene by symbol": [
+0,
+1
+]
+}

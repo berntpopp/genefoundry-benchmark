@@ -1,0 +1,1 @@
+ For causal-gene ranking from a patient's phenotypes, first load the workflow with the `skill` tool: skill(command="phenotype-to-candidate-genes").

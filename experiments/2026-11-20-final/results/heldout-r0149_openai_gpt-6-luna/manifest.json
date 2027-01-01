@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-23T21:04:09+00:00",
+  "analysis_commit": "82fb215",
+  "log_dirs": [
+    "logs/ho149/openai_gpt-6-luna"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-20T08-48-09-00-00_geneturing-closed-book_3e7XvrJnQ7dSZ43WfQyzGC.eval",
+      "sha256": "0fca13f15c1b6967e548baec6f1437b1b910f578527091e6c87842e936f9e262",
+      "task": "geneturing_closed_book",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T08:48:09+00:00",
+      "status": "success",
+      "harness_commit": "b867cdc",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T14-45-36-00-00_geneturing-competitor_8Uzrt4saySwSRg45AAkkHw.eval",
+      "sha256": "ff3e43d158d268bbeee1abda66a50044072aca7f1f7891743b91f07fb0fc0497",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-22T14:45:36+00:00",
+      "status": "success",
+      "harness_commit": "5107715",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-22T14-53-03-00-00_geneturing-competitor_8aDp3ExSgwFH42RNJEixjx.eval",
+      "sha256": "700d670707dadcc61ece3dc66c65d5022f3385aef24f9923cbc8465a8a664f97",
+      "task": "geneturing_competitor",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-22T14:53:03+00:00",
+      "status": "success",
+      "harness_commit": "5107715",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-23T20-39-48-00-00_geneturing-genefoundry_FjxFLn7FfMNYKV2YJ2FeJN.eval",
+      "sha256": "fa93dd8674bd1915845b21d85ae11a694698244d64d71a51fe99de37295d8f9d",
+      "task": "geneturing_genefoundry",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-23T20:39:48+00:00",
+      "status": "success",
+      "harness_commit": "83efc0c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "_doc": "E1 scoring synonyms (rule-based, no LLM judge). An answer is lower-cased, stripped of punctuation other than hyphens, and mapped to a class when it equals a listed form or contains it as a whole phrase. More than one class found: scored wrong. inheritance: AD, AR, XL, other (semidominant, mitochondrial, digenic). evidence: yes, no. group: the E1 kidney disease groups (e1_kidney_groups.json).",
+  "inheritance": {
+    "AD": ["ad", "autosomal dominant", "dominant", "autosomal-dominant", "autosomal dominant inheritance"],
+    "AR": ["ar", "autosomal recessive", "recessive", "autosomal-recessive", "autosomal recessive inheritance"],
+    "XL": ["xl", "x-linked", "x linked", "xlr", "xld", "x-linked recessive", "x-linked dominant", "x-linked inheritance"],
+    "other": ["semidominant", "semi-dominant", "mitochondrial", "digenic", "mt"]
+  },
+  "evidence": {
+    "yes": ["yes", "true", "supported", "at least moderate"],
+    "no": ["no", "false", "not supported", "insufficient"]
+  },
+  "group": {
+    "cystic_ciliopathy": ["cystic and ciliopathy", "cystic kidney disease", "ciliopathy", "cystic", "polycystic"],
+    "glomerulopathy": ["glomerulopathy", "glomerular disease", "glomerular", "nephrotic syndrome", "fsgs"],
+    "tubulopathy": ["tubulopathy", "tubular disorder", "tubular disease", "tubular"],
+    "complement": ["complement-mediated", "complement mediated", "complement", "ahus"],
+    "cakut": ["cakut", "congenital anomalies of the kidney and urinary tract", "congenital anomaly of the kidney"]
+  }
+}

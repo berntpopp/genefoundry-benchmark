@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-19T20:56:08+00:00",
+  "analysis_commit": "966db96",
+  "log_dirs": [
+    "logs/2026-11-19-postdeploy-hosted/mistralai_mistral-large-4-0"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-19T20-34-33-00-00_marrvel-closed-book_oM4fHcbSN8XZghEReDAGZo.eval",
+      "sha256": "ee417f79869ab7112889b840c275ff8c10cf9b528201e327967440fd94c3f3e5",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/mistralai/mistral-large-4-0",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T20:34:33+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-37-34-00-00_genehop-closed-book_8Yct2eFjZfcVMwbnvQgLM4.eval",
+      "sha256": "b8bbc5dba7e99907cb13cb0f8e119f6db4dbb7ff628d71cb16b9686d0043a214",
+      "task": "genehop_closed_book",
+      "model": "openrouter/mistralai/mistral-large-4-0",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T20:37:34+00:00",
+      "status": "success",
+      "harness_commit": "f377f2c",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-43-29-00-00_marrvel-genefoundry_AXiFJDN38hb46GbanszqC8.eval",
+      "sha256": "8c1d6c58cf2bfd2423328ba622ff3ef5819533e96fea2ab8c7cc3b26a84c1ae8",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/mistralai/mistral-large-4-0",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T20:43:29+00:00",
+      "status": "success",
+      "harness_commit": "2b0d38b",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    },
+    {
+      "log": "2026-11-19T20-49-24-00-00_genehop-genefoundry_fHEJbHjnd2cxzFqZ5nPbJX.eval",
+      "sha256": "97a88389c59c868366e1a871b2aa20daa760b8648596f069dd558ac1365a8c41",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/mistralai/mistral-large-4-0",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T20:49:24+00:00",
+      "status": "success",
+      "harness_commit": "966db96",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 1
+    }
+  ]
+}

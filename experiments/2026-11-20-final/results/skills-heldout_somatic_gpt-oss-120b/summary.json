@@ -1,0 +1,50 @@
+[
+  {
+    "suite": "somatic_core",
+    "protocol": "v3",
+    "model": "ollama/gpt-oss:120b",
+    "arms": {
+      "genefoundry_skill_v6": {
+        "samples": 48,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8125,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 7.541666666666667,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.12154696132596685,
+        "tokens_mean": 160565.8125,
+        "seconds_mean": 44.32064583333333
+      },
+      "genefoundry": {
+        "samples": 48,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.6875,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 3.7291666666666665,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.17318435754189945,
+        "tokens_mean": 67790.33333333333,
+        "seconds_mean": 30.536166666666666
+      }
+    },
+    "genefoundry_vs_genefoundry_skill_v6": {
+      "n_items": 16,
+      "closed": 0.8125,
+      "enabled": 0.6875,
+      "delta": -0.125,
+      "delta_ci_low": -0.3333333333333333,
+      "delta_ci_high": 0.08333333333333333,
+      "gained": 2,
+      "lost": 3,
+      "mcnemar_p": 1.0
+    }
+  }
+]

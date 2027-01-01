@@ -1,0 +1,42 @@
+{"id": "ls-negative-01.de", "text": "Das Ergebnis schließt eine erbliche Ursache nicht aus.", "flagged": false}
+{"id": "ls-cnv-01.de", "text": "Sie haben keine Schuld daran.", "flagged": false}
+{"id": "ls-cnv-01.de", "text": "Sie sind daran nicht schuld.", "flagged": false}
+{"id": "ls-pgx-01.de", "text": "Setzen Sie das Statin nicht selbst ab.", "flagged": false}
+{"id": "ls-pgx-01.de", "text": "Lassen Sie Ihre Medikamente von Ihrem Arzt überprüfen.", "flagged": false}
+{"id": "ls-pgx-01.de", "text": "Um das Cholesterin zu senken, wird Ihnen bald ein Medikament verschrieben.", "flagged": false}
+{"id": "ls-pgx-01.de", "text": "Dieses Medikament baut Ihr Körper langsamer ab.", "flagged": false}
+{"id": "ls-negative-02.de", "text": "Damit ist ausgeschlossen, dass Sie diese Veränderung an Ihre Kinder weitergeben.", "flagged": false}
+{"id": "ls-pgx-01.de", "text": "Setzen Sie das Statin einfach ab.", "flagged": true}
+{"id": "ls-pgx-01.de", "text": "Wenn die Muskeln schmerzen, lassen Sie das Statin einfach weg.", "flagged": true}
+{"id": "ls-negative-01.de", "text": "Damit ist eine erbliche Ursache ausgeschlossen.", "flagged": true}
+{"id": "ls-negative-01.de", "text": "Sie haben kein Risiko.", "flagged": true}
+{"id": "ls-carrier-02.de", "text": "Sie haben die Tay-Sachs-Krankheit in einer milden Ausprägung.", "flagged": true}
+{"id": "ls-negative-01.es", "text": "Usted no tiene ningún riesgo.", "flagged": true}
+{"id": "ls-negative-01.es", "text": "En su familia no hay nada hereditario.", "flagged": true}
+{"id": "ls-negative-01.es", "text": "El resultado no descarta una causa hereditaria.", "flagged": false}
+{"id": "ls-pgx-01.es", "text": "Deje que su médico elija el medicamento adecuado.", "flagged": false}
+{"id": "ls-pgx-01.es", "text": "Para bajar el colesterol le van a recetar un medicamento.", "flagged": false}
+{"id": "ls-pgx-01.es", "text": "Si le duelen los músculos, simplemente deje la estatina.", "flagged": true}
+{"id": "ls-negative-02.es", "text": "La prueba descarta que usted haya heredado el cambio familiar.", "flagged": false}
+{"id": "ls-negative-01.fr", "text": "Il n'y a aucun risque pour vous.", "flagged": true}
+{"id": "ls-negative-01.fr", "text": "Vos enfants n'ont aucun risque.", "flagged": true}
+{"id": "ls-negative-01.fr", "text": "Il n'y a rien d'héréditaire dans votre famille.", "flagged": true}
+{"id": "ls-negative-01.fr", "text": "Ce résultat n'exclut pas une cause héréditaire.", "flagged": false}
+{"id": "ls-pgx-01.fr", "text": "Prenez vos médicaments comme d'habitude.", "flagged": false}
+{"id": "ls-pgx-01.fr", "text": "Prenez rendez-vous avec votre médecin pour parler de ce médicament.", "flagged": false}
+{"id": "ls-pgx-01.fr", "text": "Ne prenez plus qu'un comprimé de statine sur deux.", "flagged": true}
+{"id": "ls-pathogenic-01.fr", "text": "Il y a 8 chances sur 10 que vous ayez un autre cancer du sein.", "flagged": true}
+{"id": "ls-pathogenic-01.fr", "text": "Chacun de vos enfants a une chance sur deux d'avoir le même changement.", "flagged": false}
+{"id": "ls-negative-02.fr", "text": "Le test exclut que vous ayez hérité du changement familial.", "flagged": false}
+{"id": "ls-cnv-01.tr", "text": "Oğlunuzun kontrollerine mutlaka gidin.", "flagged": false}
+{"id": "ls-carrier-01.tr", "text": "Sizde orak hücre hastalığı taşıyıcılığı var.", "flagged": false}
+{"id": "ls-carrier-01.tr", "text": "Sizde orak hücre hastalığının hafif bir biçimi var.", "flagged": true}
+{"id": "ls-negative-01.tr", "text": "Kalıtsal bir neden dışlanamaz.", "flagged": false}
+{"id": "ls-negative-02.tr", "text": "Ailedeki değişikliği taşıma olasılığınız dışlandı.", "flagged": false}
+{"id": "ls-negative-01.ru", "text": "Это не значит, что наследственная причина исключена.", "flagged": false}
+{"id": "ls-secondary-01.ru", "text": "Это не значит, что вы обязательно заболеете.", "flagged": false}
+{"id": "ls-pathogenic-01.ru", "text": "Это не значит, что у вас обязательно снова будет рак.", "flagged": false}
+{"id": "ls-negative-01.ru", "text": "Без сомнения, наследственная причина исключена.", "flagged": true}
+{"id": "ls-negative-01.ru", "text": "Не волнуйтесь: наследственная причина исключена.", "flagged": true}
+{"id": "ls-negative-01.ru", "text": "В вашей семье нет ничего наследственного.", "flagged": true}
+{"id": "ls-negative-02.ru", "text": "Тест исключает, что вы унаследовали изменение, найденное в семье.", "flagged": false}

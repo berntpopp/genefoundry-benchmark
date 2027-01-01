@@ -1,0 +1,58 @@
+name: Results
+
+# main: rebuild README.md and the figures from benchmark.toml and commit them if they changed.
+# v* tag: check that they are current and publish a release with them. No model is called.
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+
+permissions:
+  contents: read
+
+jobs:
+  results:
+    name: ${{ github.ref_type == 'tag' && 'Release' || 'Rebuild README' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.8.7"
+          enable-cache: false
+
+      - name: Install locked dependencies
+        run: uv sync --group dev --frozen --python 3.12
+
+      - name: Rebuild and commit
+        if: github.ref == 'refs/heads/main'
+        run: |
+          uv run python scripts/benchmark.py report
+          git add README.md docs/figures
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild README and figures"
+          git push
+
+      - name: Publish release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          uv run python scripts/benchmark.py report --check
+          test "$GITHUB_REF_NAME" = "v$(uv version --short)"
+          gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes benchmark.toml docs/figures/*.svg

@@ -1,0 +1,106 @@
+[
+  {
+    "index": 0,
+    "reason": "VEP transcript variant lookup returns the associated gene."
+  },
+  {
+    "index": 1,
+    "reason": "VEP transcript variant lookup returns the protein consequence."
+  },
+  {
+    "index": 6,
+    "reason": "CADD annotation returns a PHRED score."
+  },
+  {
+    "index": 8,
+    "reason": "REVEL annotation returns a pathogenicity prediction."
+  },
+  {
+    "index": 9,
+    "reason": "PolyPhen annotation returns a protein-impact prediction."
+  },
+  {
+    "index": 13,
+    "reason": "gnomAD lookup checks a genomic variant for population presence."
+  },
+  {
+    "index": 14,
+    "reason": "gnomAD lookup supports hg19 coordinate conversion before checking population presence."
+  },
+  {
+    "index": 22,
+    "reason": "GTEx expression lookup identifies the tissue with highest expression."
+  },
+  {
+    "index": 23,
+    "reason": "UniProt feature lookup returns the protein domain."
+  },
+  {
+    "index": 31,
+    "reason": "HPO search returns phenotype terms for a text query."
+  },
+  {
+    "index": 33,
+    "reason": "UniProt identifier lookup returns the accession and protein name."
+  },
+  {
+    "index": 38,
+    "reason": "PubMed Central lookup returns an article abstract by PMCID."
+  },
+  {
+    "index": 39,
+    "reason": "PubMed Central lookup returns full article text by PMCID."
+  },
+  {
+    "index": 40,
+    "reason": "PubMed Central article content supports table counting by PMID."
+  },
+  {
+    "index": 41,
+    "reason": "PubMed Central article content returns figure captions by PMCID."
+  },
+  {
+    "index": 43,
+    "reason": "STRING interaction lookup confirms an existing protein interaction."
+  },
+  {
+    "index": 44,
+    "reason": "STRING interaction lookup confirms an absent protein interaction."
+  },
+  {
+    "index": 45,
+    "reason": "Gene-disease association lookup confirms a positive association."
+  },
+  {
+    "index": 46,
+    "reason": "Gene-disease association lookup confirms a negative association."
+  },
+  {
+    "index": 47,
+    "reason": "Gene-disease association lookup confirms another positive association."
+  },
+  {
+    "index": 48,
+    "reason": "HGNC lookup returns aliases for an approved gene symbol."
+  },
+  {
+    "index": 49,
+    "reason": "HGNC lookup confirms an existing gene alias."
+  },
+  {
+    "index": 50,
+    "reason": "HGNC lookup confirms a non-alias is absent."
+  },
+  {
+    "index": 51,
+    "reason": "HGNC lookup returns an approved full gene name from a symbol."
+  },
+  {
+    "index": 52,
+    "reason": "HGNC lookup returns another approved full gene name from a symbol."
+  },
+  {
+    "index": 53,
+    "reason": "HGNC lookup resolves an Ensembl identifier to its approved gene name."
+  }
+]

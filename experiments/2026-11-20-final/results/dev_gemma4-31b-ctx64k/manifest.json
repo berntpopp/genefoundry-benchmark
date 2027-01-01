@@ -1,0 +1,226 @@
+{
+  "generated": "2026-11-20T21:23:11+00:00",
+  "analysis_commit": "987e0fb",
+  "log_dirs": [
+    "logs/2026-11-20-final-dev/gemma4-31b-ctx64k"
+  ],
+  "split": "dev",
+  "logs": [
+    {
+      "log": "2026-11-20T10-43-22-00-00_marrvel-genefoundry_WXF8eesfQ58mSd5EuBAbhN.eval",
+      "sha256": "f6ccdf70cd1d6f9c486d5ba4f0a989e88e5000811ba6bdeb1c39e0d5d2d26371",
+      "task": "marrvel_genefoundry",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T10:43:22+00:00",
+      "status": "success",
+      "harness_commit": "2c86b18",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T11-04-06-00-00_genehop-genefoundry_JSrNaVuFzYTu4eG6rySsqG.eval",
+      "sha256": "6099854dfa7080c5e465164b9fabd3d19b2b0f6b0b781d4a4a746657768ec9d3",
+      "task": "genehop_genefoundry",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T11:04:06+00:00",
+      "status": "success",
+      "harness_commit": "2c86b18",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T11-49-01-00-00_rare-genefoundry_hyjNEcTJ4wfnwuSooyEGQz.eval",
+      "sha256": "96a6f6e8ce11e9fa28962ebcf55c3a5b0bbb9f9ba29aa5dfa22f332b5c618ad4",
+      "task": "rare_genefoundry",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-20T11:49:01+00:00",
+      "status": "success",
+      "harness_commit": "fa2c127",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T13-03-20-00-00_marrvel-competitor_2vC9McnbKH2VDVgD4tG25P.eval",
+      "sha256": "550adf2ad449df567f685b8fc06733d8928e356c5ec96b1c0d0602f9ecfac579",
+      "task": "marrvel_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-20T13:03:20+00:00",
+      "status": "success",
+      "harness_commit": "fa2c127",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T13-24-30-00-00_genehop-competitor_T3ndkS9scXWhwyVfxkG4ck.eval",
+      "sha256": "6a88194c3170ed6ba7e56666f73fe35f566e8b56e7cf69040eac5a6cd13ae9cb",
+      "task": "genehop_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-20T13:24:30+00:00",
+      "status": "success",
+      "harness_commit": "fa2c127",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T14-24-40-00-00_rare-competitor_3esEGNtZ9YGxiXUjjb8dHg.eval",
+      "sha256": "34d432a8503bd5aa3e5625d82530124629a0af57c224bdaa6d3303913277c284",
+      "task": "rare_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-20T14:24:40+00:00",
+      "status": "success",
+      "harness_commit": "3ef6e14",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T15-47-11-00-00_marrvel-competitor_Rs2gi4MNhhmXzgZBhvEDrM.eval",
+      "sha256": "6195efd6471c6ac115e868d1dedb40375faccb17d795ee65736adb828dd53b77",
+      "task": "marrvel_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T15:47:11+00:00",
+      "status": "success",
+      "harness_commit": "4433028",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T16-31-49-00-00_genehop-competitor_CiEzZX7BJwU4TKacyCbkDi.eval",
+      "sha256": "e06d59fab7e4f72f3ec4879ce06464672372186884784bb82bac14fcbf1b6e22",
+      "task": "genehop_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T16:31:49+00:00",
+      "status": "success",
+      "harness_commit": "9751d56",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T17-32-12-00-00_rare-competitor_FFQXvcvANpQzvs6HMYJ2oN.eval",
+      "sha256": "f488ce7272c7d7c5ee0e6ef9aaa5a4eace940b98a4eeb376caf2b73ec4e1caea",
+      "task": "rare_competitor",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-20T17:32:12+00:00",
+      "status": "success",
+      "harness_commit": "04d7cd3",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T19-34-23-00-00_marrvel-closed-book_hS6SVaGxzznFBsYD6nr4oq.eval",
+      "sha256": "25a77f81b86f8941c3abd38ddbd31e5c4e40cce7bdc4bdef3b08407af33b4d55",
+      "task": "marrvel_closed_book",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T19:34:23+00:00",
+      "status": "success",
+      "harness_commit": "987e0fb",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T19-58-51-00-00_genehop-closed-book_QyTt6y7urZvr3mf25GzVDQ.eval",
+      "sha256": "71f9591920faf612754b0b1891334bdfbe70219ce0af9541335c7a140b958290",
+      "task": "genehop_closed_book",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T19:58:51+00:00",
+      "status": "success",
+      "harness_commit": "987e0fb",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-20T20-27-08-00-00_rare-closed-book_VQ2rv3UWFzEiUzQ6PjJxEn.eval",
+      "sha256": "05dcfbf1ee744787990f612db0af3879a346d2836dd9882cb609fcb82ee2d1c8",
+      "task": "rare_closed_book",
+      "model": "ollama/gemma4-31b-ctx64k",
+      "task_args": {
+        "protocol": "v3",
+        "split": "dev"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-20T20:27:08+00:00",
+      "status": "success",
+      "harness_commit": "987e0fb",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

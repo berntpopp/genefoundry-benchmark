@@ -1,0 +1,50 @@
+[
+  {
+    "suite": "somatic_core",
+    "protocol": "v3",
+    "model": "ollama/gemma4:31b",
+    "arms": {
+      "genefoundry": {
+        "samples": 48,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.875,
+        "not_attempted_rate": 0.020833333333333332,
+        "limit_rate": 0.020833333333333332,
+        "blank_rate": 0.020833333333333332,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 6.8125,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.07339449541284404,
+        "tokens_mean": 170670.97916666666,
+        "seconds_mean": 105.820875
+      },
+      "genefoundry_skill_v6": {
+        "samples": 48,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8958333333333334,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 8.208333333333334,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.07106598984771574,
+        "tokens_mean": 123668.45833333333,
+        "seconds_mean": 88.20341666666667
+      }
+    },
+    "genefoundry_vs_genefoundry_skill_v6": {
+      "n_items": 16,
+      "closed": 0.8958333333333334,
+      "enabled": 0.875,
+      "delta": -0.02083333333333334,
+      "delta_ci_low": -0.10416666666666669,
+      "delta_ci_high": 0.0625,
+      "gained": 1,
+      "lost": 0,
+      "mcnemar_p": 1.0
+    }
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "generated": "2026-11-19T09:59:55+00:00",
+  "analysis_commit": "6363e5a",
+  "log_dirs": [
+    "logs/2026-11-19-phase0-hosted/google_gemma-4-31b-it"
+  ],
+  "logs": [
+    {
+      "log": "2026-11-19T06-44-39-00-00_marrvel-closed-book_KEX38snFCzVvqYcB9yt7SH.eval",
+      "sha256": "104825e4f26f5c2174fe0ae51c8b4a1a70458243d935866f1c100c3a5ca84ff7",
+      "task": "marrvel_closed_book",
+      "model": "openrouter/google/gemma-4-31b-it",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T06:44:39+00:00",
+      "status": "success",
+      "harness_commit": "d5a330b",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T06-49-13-00-00_marrvel-genefoundry_nRz2Lvxy6u5XGLWWnXvqMY.eval",
+      "sha256": "1c7470f7bb6bc3fac8c96a97544f0bfc841cce45a007f8528bcd02421c47b1ad",
+      "task": "marrvel_genefoundry",
+      "model": "openrouter/google/gemma-4-31b-it",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T06:49:13+00:00",
+      "status": "success",
+      "harness_commit": "d5a330b",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T07-08-27-00-00_genehop-closed-book_SDGJwPT3naT93yQfhmsScB.eval",
+      "sha256": "ee1ee710df7923c3e077da6a7168d993b4fb4ad2af3dbae01ccfcd173e255d57",
+      "task": "genehop_closed_book",
+      "model": "openrouter/google/gemma-4-31b-it",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "closed_book",
+      "created": "2026-11-19T07:08:27+00:00",
+      "status": "success",
+      "harness_commit": "d5a330b",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-19T07-15-12-00-00_genehop-genefoundry_gpvqBeWcuf34VTD8GoWSmL.eval",
+      "sha256": "18702c3a59c6dc4c6848c922d0862bb1ec84f6996a9476e9bc2bb1a6642f5f5e",
+      "task": "genehop_genefoundry",
+      "model": "openrouter/google/gemma-4-31b-it",
+      "task_args": {
+        "protocol": "v3",
+        "split": "all"
+      },
+      "condition": "genefoundry",
+      "created": "2026-11-19T07:15:12+00:00",
+      "status": "success",
+      "harness_commit": "77b3e85",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

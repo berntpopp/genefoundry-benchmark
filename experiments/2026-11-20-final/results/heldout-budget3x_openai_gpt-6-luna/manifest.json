@@ -1,0 +1,48 @@
+{
+  "generated": "2026-11-26T01:45:06+00:00",
+  "analysis_commit": "318582d",
+  "log_dirs": [
+    "logs/2026-11-20-final-heldout-budget3x/openai_gpt-6-luna"
+  ],
+  "split": "heldout",
+  "logs": [
+    {
+      "log": "2026-11-26T00-51-50-00-00_rare-competitor_ApSRBfZsLvxUAsfWQR2ds5.eval",
+      "sha256": "9d683ec26910e280fcec4b477f209b8c3cb74dae27313a5a29f2e822a5007d75",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "competitor_marrvel_mcp",
+      "created": "2026-11-26T00:51:50+00:00",
+      "status": "success",
+      "harness_commit": "9d13bea",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    },
+    {
+      "log": "2026-11-26T01-24-05-00-00_rare-competitor_Nse6TeqGPrW52ibrxzAoFk.eval",
+      "sha256": "81474d709b85c1a72630a9fbd72e0054260c5a19559426472a84e69842d84a4a",
+      "task": "rare_competitor",
+      "model": "openrouter/openai/gpt-6-luna",
+      "task_args": {
+        "protocol": "v3",
+        "split": "heldout",
+        "ids": "ensembl"
+      },
+      "condition": "competitor_tooluniverse",
+      "created": "2026-11-26T01:24:05+00:00",
+      "status": "success",
+      "harness_commit": "318582d",
+      "packages": {
+        "inspect_ai": "0.3.260"
+      },
+      "epochs": 3
+    }
+  ]
+}

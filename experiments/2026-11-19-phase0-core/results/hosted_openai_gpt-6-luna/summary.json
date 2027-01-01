@@ -1,0 +1,238 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-6-luna",
+    "arms": {
+      "genefoundry": {
+        "samples": 150,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.7666666666666667,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.1,
+        "blank_rate": 0.08666666666666667,
+        "tool_calls_mean": 10.346666666666666,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.09858247422680412,
+        "tokens_mean": 152130.46,
+        "seconds_mean": 37.92632
+      },
+      "closed_book": {
+        "samples": 150,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.6233333333333333,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 816.84,
+        "seconds_mean": 10.159306666666668
+      },
+      "web_search": {
+        "samples": 150,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.9466666666666667,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 13920.346666666666,
+        "seconds_mean": 11.282973333333333
+      },
+      "web_search_blocked": {
+        "samples": 150,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8433333333333334,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 2820.68,
+        "seconds_mean": 8.20232
+      }
+    },
+    "paired": {
+      "n_items": 50,
+      "closed": 0.6233333333333333,
+      "enabled": 0.7666666666666667,
+      "delta": 0.14333333333333334,
+      "delta_ci_low": 0.02,
+      "delta_ci_high": 0.27,
+      "gained": 9,
+      "lost": 3,
+      "mcnemar_p": 0.14599609375
+    },
+    "web_vs_closed": {
+      "n_items": 50,
+      "closed": 0.6233333333333333,
+      "enabled": 0.9466666666666667,
+      "delta": 0.32333333333333336,
+      "delta_ci_low": 0.21666666666666667,
+      "delta_ci_high": 0.43666666666666665,
+      "gained": 15,
+      "lost": 0,
+      "mcnemar_p": 6.103515625e-05
+    },
+    "genefoundry_vs_web": {
+      "n_items": 50,
+      "closed": 0.9466666666666667,
+      "enabled": 0.7666666666666667,
+      "delta": -0.18,
+      "delta_ci_low": -0.26666666666666666,
+      "delta_ci_high": -0.10333333333333333,
+      "gained": 0,
+      "lost": 9,
+      "mcnemar_p": 0.00390625
+    },
+    "web_blocked_vs_closed": {
+      "n_items": 50,
+      "closed": 0.6233333333333333,
+      "enabled": 0.8433333333333334,
+      "delta": 0.22,
+      "delta_ci_low": 0.1,
+      "delta_ci_high": 0.3466666666666667,
+      "gained": 12,
+      "lost": 1,
+      "mcnemar_p": 0.00341796875
+    },
+    "genefoundry_vs_web_blocked": {
+      "n_items": 50,
+      "closed": 0.8433333333333334,
+      "enabled": 0.7666666666666667,
+      "delta": -0.07666666666666667,
+      "delta_ci_low": -0.19333333333333333,
+      "delta_ci_high": 0.03333333333333334,
+      "gained": 2,
+      "lost": 7,
+      "mcnemar_p": 0.1796875
+    }
+  },
+  {
+    "suite": "marrvel_core",
+    "protocol": "v3",
+    "model": "openrouter/openai/gpt-6-luna",
+    "arms": {
+      "genefoundry": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8095238095238095,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.09523809523809523,
+        "blank_rate": 0.047619047619047616,
+        "tool_calls_mean": 5.7936507936507935,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.1178082191780822,
+        "tokens_mean": 99040.09523809524,
+        "seconds_mean": 21.457698412698413
+      },
+      "closed_book": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.5396825396825397,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 474.6666666666667,
+        "seconds_mean": 8.095174603174604
+      },
+      "web_search": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.8888888888888888,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 13633.650793650793,
+        "seconds_mean": 10.086301587301588
+      },
+      "web_search_blocked": {
+        "samples": 63,
+        "unscored": 0,
+        "epochs": 3,
+        "accuracy": 0.5079365079365079,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 2517.5555555555557,
+        "seconds_mean": 10.135793650793651
+      }
+    },
+    "paired": {
+      "n_items": 21,
+      "closed": 0.5396825396825397,
+      "enabled": 0.8095238095238095,
+      "delta": 0.2698412698412698,
+      "delta_ci_low": 0.1111111111111111,
+      "delta_ci_high": 0.4603174603174603,
+      "gained": 6,
+      "lost": 0,
+      "mcnemar_p": 0.03125
+    },
+    "web_vs_closed": {
+      "n_items": 21,
+      "closed": 0.5396825396825397,
+      "enabled": 0.8888888888888888,
+      "delta": 0.3492063492063492,
+      "delta_ci_low": 0.14285714285714285,
+      "delta_ci_high": 0.5555555555555556,
+      "gained": 8,
+      "lost": 0,
+      "mcnemar_p": 0.0078125
+    },
+    "genefoundry_vs_web": {
+      "n_items": 21,
+      "closed": 0.8888888888888888,
+      "enabled": 0.8095238095238095,
+      "delta": -0.07936507936507937,
+      "delta_ci_low": -0.25396825396825395,
+      "delta_ci_high": 0.06349206349206349,
+      "gained": 1,
+      "lost": 3,
+      "mcnemar_p": 0.625
+    },
+    "web_blocked_vs_closed": {
+      "n_items": 21,
+      "closed": 0.5396825396825397,
+      "enabled": 0.5079365079365079,
+      "delta": -0.03174603174603175,
+      "delta_ci_low": -0.20634920634920637,
+      "delta_ci_high": 0.15873015873015872,
+      "gained": 2,
+      "lost": 3,
+      "mcnemar_p": 1.0
+    },
+    "genefoundry_vs_web_blocked": {
+      "n_items": 21,
+      "closed": 0.5079365079365079,
+      "enabled": 0.8095238095238095,
+      "delta": 0.30158730158730157,
+      "delta_ci_low": 0.07936507936507937,
+      "delta_ci_high": 0.5238095238095238,
+      "gained": 8,
+      "lost": 1,
+      "mcnemar_p": 0.0390625
+    }
+  }
+]

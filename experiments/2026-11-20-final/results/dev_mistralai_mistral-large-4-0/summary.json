@@ -1,0 +1,194 @@
+[
+  {
+    "suite": "genehop_core",
+    "protocol": "v3",
+    "model": "openrouter/mistralai/mistral-large-4-0",
+    "arms": {
+      "closed_book": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.5,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.07407407407407407,
+        "truncated_rate": 0.037037037037037035,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 3784.925925925926,
+        "seconds_mean": 67.16514814814815
+      },
+      "genefoundry": {
+        "samples": 27,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.7777777777777778,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.1111111111111111,
+        "blank_rate": 0.1111111111111111,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 14.11111111111111,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.06299212598425197,
+        "tokens_mean": 184959.07407407407,
+        "seconds_mean": 72.39214814814815
+      }
+    },
+    "paired": {
+      "n_items": 27,
+      "closed": 0.5,
+      "enabled": 0.7777777777777778,
+      "delta": 0.2777777777777778,
+      "delta_ci_low": 0.12962962962962962,
+      "delta_ci_high": 0.42592592592592593,
+      "gained": 5,
+      "lost": 0,
+      "mcnemar_p": 0.0625
+    }
+  },
+  {
+    "suite": "geneturing_core",
+    "protocol": "v3",
+    "model": "openrouter/mistralai/mistral-large-4-0",
+    "arms": {
+      "closed_book": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.31857142857142856,
+        "not_attempted_rate": 0.29714285714285715,
+        "limit_rate": 0.05142857142857143,
+        "blank_rate": 0.05142857142857143,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 1829.5828571428572,
+        "seconds_mean": 62.74800571428572
+      },
+      "genefoundry": {
+        "samples": 175,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9085714285714286,
+        "not_attempted_rate": 0.08,
+        "limit_rate": 0.09142857142857143,
+        "blank_rate": 0.08,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 7.6971428571428575,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.15738678544914625,
+        "tokens_mean": 108606.26285714285,
+        "seconds_mean": 42.44396571428572
+      }
+    },
+    "paired": {
+      "n_items": 175,
+      "closed": 0.31857142857142856,
+      "enabled": 0.9085714285714286,
+      "delta": 0.59,
+      "delta_ci_low": 0.5014285714285714,
+      "delta_ci_high": 0.6757142857142857,
+      "gained": 112,
+      "lost": 10,
+      "mcnemar_p": 5.681958337942574e-23
+    }
+  },
+  {
+    "suite": "marrvel_core",
+    "protocol": "v3",
+    "model": "openrouter/mistralai/mistral-large-4-0",
+    "arms": {
+      "closed_book": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.42857142857142855,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.0,
+        "blank_rate": 0.0,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 1640.2380952380952,
+        "seconds_mean": 34.65042857142857
+      },
+      "genefoundry": {
+        "samples": 21,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.9523809523809523,
+        "not_attempted_rate": 0.0,
+        "limit_rate": 0.047619047619047616,
+        "blank_rate": 0.047619047619047616,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 6.190476190476191,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.05384615384615385,
+        "tokens_mean": 109688.80952380953,
+        "seconds_mean": 53.645714285714284
+      }
+    },
+    "paired": {
+      "n_items": 21,
+      "closed": 0.42857142857142855,
+      "enabled": 0.9523809523809523,
+      "delta": 0.5238095238095238,
+      "delta_ci_low": 0.3333333333333333,
+      "delta_ci_high": 0.7142857142857143,
+      "gained": 11,
+      "lost": 0,
+      "mcnemar_p": 0.0009765625
+    }
+  },
+  {
+    "suite": "rare_core",
+    "protocol": "v3",
+    "model": "openrouter/mistralai/mistral-large-4-0",
+    "arms": {
+      "closed_book": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.04,
+        "not_attempted_rate": 0.96,
+        "limit_rate": 0.44,
+        "blank_rate": 0.96,
+        "truncated_rate": 0.52,
+        "tool_calls_mean": 0,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.0,
+        "tokens_mean": 8847.16,
+        "seconds_mean": 260.1704
+      },
+      "genefoundry": {
+        "samples": 25,
+        "unscored": 0,
+        "epochs": 1,
+        "accuracy": 0.44,
+        "not_attempted_rate": 0.52,
+        "limit_rate": 0.56,
+        "blank_rate": 0.52,
+        "truncated_rate": 0.0,
+        "tool_calls_mean": 24.44,
+        "gateway_reject_samples": 0,
+        "tool_error_rate": 0.031096563011456628,
+        "tokens_mean": 161309.4,
+        "seconds_mean": 156.13768
+      }
+    },
+    "paired": {
+      "n_items": 25,
+      "closed": 0.04,
+      "enabled": 0.44,
+      "delta": 0.4,
+      "delta_ci_low": 0.2,
+      "delta_ci_high": 0.6,
+      "gained": 10,
+      "lost": 0,
+      "mcnemar_p": 0.001953125
+    }
+  }
+]
